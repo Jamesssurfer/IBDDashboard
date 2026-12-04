@@ -1,5 +1,469 @@
 [
   {
+    "timestamp": "2026-12-03T20:00:00+00:00",
+    "header": "Thursday, December 3, 2026's Report",
+    "headline": "Equity markets demonstrated exceptional technical resilience during the December 3rd session, recovering from early pre-market futures weakness to secure strong closing levels across major benchmarks.",
+    "summary": "Equity markets demonstrated exceptional technical resilience during the December 3rd session, recovering from early pre-market futures weakness to secure strong closing levels across major benchmarks. Analyzing the day's market action, Investor's Business Daily news editor Ed Carson and host Ken Shreve emphasized that while the overall market remains in the early stages of a nascent uptrend following a confirmed Follow-Through Day, major index benchmarks successfully defended critical moving average guardrails. Despite an early morning downturn sparked by a steep drop in cryptocurrency assets and rising Treasury yields, institutional buying emerged near intraday lows, allowing key indexes to close in the upper portion of their daily ranges. This report provides an in-depth analysis of broad market technical levels, macroeconomic catalysts, sector ETF dynamics, individual stock setups, and actionable portfolio risk management protocols.",
+    "indexes": [
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP)",
+        "pct": "+0.3%",
+        "action": "Eked Gain\tBroad Market Advance/Decline\tPrior Consolidation Highs Technical Benchmark Performance The NASDAQ Composite led benchmark performance, gaining 0.3% on the day after opening down only 0.7% at its worst intraday point. Technical analysis confirms that the NASDAQ successfully held support above its 21-day exponential moving average line, extending a resilient multi-day bounce off recent lows. The S&P 500 displayed similar structural strength, dipping below its 200-day moving average line in early trading before aggressive institutional buying lifted the index back above both its 200-day and 21-day moving average lines. The benchmark closed in the upper portion of its session range, though it still faces primary technical resistance at its 50-day moving average line. The Dow Jones Industrial Average slipped 0.2%, but successfully defended key structural support at its 200-day moving average line and 21-day line after rebounding off intraday lows. The Dow's next technical hurdle remains its 60-day moving average line. The Russell 2000 small-cap index rallied off session lows to close right at its 50-day moving average line, finishing down just slightly. Meanwhile, the Invesco S&P 500 Equal Weight ETF (RSP) eked out a small gain after breadth on the New York Stock Exchange recovered from a 2-to-1 negative ratio early in the session to finish nearly flat by the close."
+      },
+      {
+        "name": "NASDAQ Composite",
+        "pct": "+0.3%",
+        "action": "+0.3% daily change: +0.3% | primary support defended: 21-Day Exponential Moving Avg | key overhead resistance: Overhead Moving Avg Repair."
+      },
+      {
+        "name": "S&P 500",
+        "pct": "",
+        "action": "daily change: Edged Higher | primary support defended: 200-Day & 21-Day Moving Avg | key overhead resistance: 50-Day Moving Average Line."
+      },
+      {
+        "name": "Dow Jones Industrial Average",
+        "pct": "-0.2%",
+        "action": "-0.2% daily change: -0.2% | primary support defended: 200-Day & 21-Day Moving Avg | key overhead resistance: 60-Day Moving Average Line."
+      },
+      {
+        "name": "Russell 2000",
+        "pct": "",
+        "action": "daily change: Small Loss | primary support defended: 50-Day Moving Average Line | key overhead resistance: Retaking 50-Day Line Cleanly."
+      }
+    ],
+    "macro": [
+      {
+        "title": "",
+        "text": "Macroeconomic crosscurrents created substantial pre-market volatility, but equity markets absorbed unfavorable news flows without breaking key technical support levels. Economic / Market Metric\tSession Movement\tStructural & Policy Significance 10-Year Treasury Yield\tPushed Higher\tUnwinding of AI safe-haven bond flows out of stocks/debt Crude Oil (WTI Proxy USO)\t-3.6% (Settled ~$84/bbl)\tSupply relief; gasoline price tailwind for consumers."
+      },
+      {
+        "title": "Energy Select Sector ETF (XLE)",
+        "text": "1.2%\tPulled back after 6 consecutive winning sessions iShares Bitcoin Trust ETF (IBIT)\t-12.0%\tNSA quantum encryption threat warning on crypto Fed Policy Expectations\t25 bps Hike Priced In\tFederal Reserve decision scheduled next week Interest Rate Dynamics & Federal Reserve Policy The 10-year Treasury yield reversed higher during the session, pushing upward in tandem with equity prices. Analysis from Investor's Business Daily indicates that the recent decline in bond yields was driven primarily by safe-haven capital flows out of stocks and debt into Treasuries during AI tech distribution. Consequently, the rise in yields represents a healthy retreat of safe-haven flows as equity market sentiment stabilizes. Financial markets remain comfortably aligned on a 25-basis-point (quarter-point) interest rate hike at the upcoming Federal Reserve meeting next week, with market participants looking ahead to Friday morning's official U.S. Jobs Report (scheduled for release at 5:30 AM Pacific / 8:30 AM Eastern). Energy Market Relief Crude oil prices experienced a precipitous drop, with crude proxy USO falling 3.6% to settle near $84 per barrel after gaining over the prior two sessions. The S&P Energy Select Sector ETF (XLE) slipped 1.2%, breaking a six-day winning streak. Lower crude prices are feeding directly into retail fuel relief, where gasoline prices are falling even faster than crude oil due to heavy refinery output focused on meeting urgent diesel demand, generating gasoline as an abundant byproduct. Quantum Encryption Threat & Cryptocurrency Shock Pre-market equity futures were severely spooked by intelligence agency warnings advising organizations to accelerate their long-term transition toward post-quantum computing encryption standards. Intelligence reports highlighted that rapid advances in artificial intelligence could accelerate the timeline under which quantum systems compromise conventional cryptographic algorithms. This announcement triggered a sharp panic in digital assets, causing the iShares Bitcoin Trust ETF (IBIT) to drop 12% to its lowest level in two years. However, equity markets shook off the crypto scare, demonstrating broader underlying structural health."
+      },
+      {
+        "title": "Economic / Market Metric",
+        "text": "Session Movement | Structural & Policy Significance."
+      },
+      {
+        "title": "10-Year Treasury Yield",
+        "text": "Pushed Higher | Unwinding of AI safe-haven bond flows out of stocks/debt."
+      },
+      {
+        "title": "Crude Oil (WTI Proxy USO)",
+        "text": "-3.6% -3.6% (Settled ~$84/bbl) | Supply relief; gasoline price tailwind for consumers."
+      },
+      {
+        "title": "iShares Bitcoin Trust ETF (IBIT)",
+        "text": "-12.0% energy select sector etf xle: iShares Bitcoin Trust ETF (IBIT) | 1 2: -12.0% | pulled back after 6 consecutive winning sessions: NSA quantum encryption threat warning on crypto."
+      },
+      {
+        "title": "Fed Policy Expectations",
+        "text": "energy select sector etf xle: Fed Policy Expectations | 1 2: 25 bps Hike Priced In | pulled back after 6 consecutive winning sessions: Federal Reserve decision scheduled next week."
+      }
+    ],
+    "sectors": [
+      {
+        "name": "",
+        "tickers": [],
+        "pct": "",
+        "action": "Sector performance highlighted a pronounced rotation into defensive, non-AI tech areas and cybersecurity software, while semiconductor equipment plays attempted base-repair work. Sector / Theme ETF\tDaily Change\tTechnical Character & Group Ranking."
+      },
+      {
+        "name": "Global X Cybersecurity ETF (BUG)",
+        "tickers": [
+          "BUG"
+        ],
+        "pct": "+11.0%",
+        "action": "+11.0% to 12.0%\tGapped up to all-time highs on massive trading volume."
+      },
+      {
+        "name": "First Trust Cybersecurity ETF (CIBR)",
+        "tickers": [
+          "CIBR"
+        ],
+        "pct": "+8.0%",
+        "action": "+8.0%\tReached top of cup base (110.68 buy point entry)."
+      },
+      {
+        "name": "VanEck Semiconductor ETF (SMH)",
+        "tickers": [
+          "SMH"
+        ],
+        "pct": "+3.0%",
+        "action": "+3.0%\tPeeked above 21-day line; below 50-day and 200-day lines."
+      },
+      {
+        "name": "SPDR S&P Biotech ETF (XBI)",
+        "tickers": [
+          "XBI"
+        ],
+        "pct": "",
+        "action": "Upward Trend\tContinued outperformance in non-AI healthcare sector."
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight (RSP)",
+        "tickers": [
+          "RSP"
+        ],
+        "pct": "+11%",
+        "action": "Eked Gain\tBroad participation outside mega-cap technology Cybersecurity Sector Surge The national security warning surrounding post-quantum encryption acted as a massive bullish catalyst for cybersecurity software stocks, propelling the Global Cybersecurity Industry Group to number five in overall IBD industry rankings. The Global X Cybersecurity ETF (BUG) gapped up 11% to 12% to reach new all-time highs on heavy trading volume, while the First Trust NASDAQ Cybersecurity ETF (CIBR) surged 8.0%, closing just above its 110.68 cup-base pivot entry. Semiconductor Technical Repair."
+      },
+      {
+        "name": "The VanEck Semiconductor ETF (SMH)",
+        "tickers": [
+          "SMH"
+        ],
+        "pct": "+3.0%",
+        "action": "advanced 3.0%, peeking above its 21-day moving average line. Outperformance occurred as Nvidia CEO Jensen Huang testified before the Senate Banking Committee regarding chip export controls. Nvidia (NVDA) ended down 0.7% after recovering from a 3.0% pre-market loss. While chip equipment names like Teradyne, Lam Research, KLA, ASML, and TSMC rebounded off lows, most remain far below their 50-day and 200-day moving averages, requiring extensive chart repair work before presenting actionable entry points. Texas Instruments (TXN) remains above its 50-day line, while Amphenol (APH) stands out as one of the cleaner chart setups within AI hardware. Non-AI Group Diversification Market strategists strongly advise against concentrating capital excessively in a single hot sector like cybersecurity. To protect portfolios against high-octane sector drawdowns (where a 2% index drop can trigger an 8% sector decline), investors should seek group diversity across strong non-AI leadership areas, including the SPDR S&P Biotech ETF (XBI), medical products, financial payment processing networks, and resilient retail plays."
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "CRWD",
+        "tickers": [
+          "CRWD"
+        ],
+        "company": "CrowdStrike",
+        "pct": "+13.5%",
+        "action": "+13.5% Surge; RS Blue Dot\tCleared 50-day line and trendline (272.29 pivot area)."
+      },
+      {
+        "ticker": "PANW",
+        "tickers": [
+          "PANW"
+        ],
+        "company": "Palo Alto Networks",
+        "pct": "+14.0%",
+        "action": "+14.0% Gap Up Breakout\tDouble bottom undercut (301.28 low); cleared $400 level."
+      },
+      {
+        "ticker": "ENT",
+        "tickers": [
+          "ENT"
+        ],
+        "company": "Anthropic",
+        "pct": "2.5%",
+        "action": "IPO Base Breakout (>115.10)\t5-day rally to record highs; 2.5% Leaderboard nibble."
+      },
+      {
+        "ticker": "CHYM",
+        "tickers": [
+          "CHYM"
+        ],
+        "company": "Chime Financial",
+        "pct": "+12.0%",
+        "action": "Reversal Above Buy Point\tGen Z fee-free banking; FY26 EPS $0.52, FY27 $1.18. | SentinelOne (S): +12.0% After-Hours Surge\tStrong Q3 earnings beat, guidance, and buyback authorization."
+      },
+      {
+        "ticker": "DOCU",
+        "tickers": [
+          "DOCU"
+        ],
+        "company": "DocuSign",
+        "pct": "",
+        "action": "Held 50-Day Line Support\tEnterprise digital workflow; watching $80 level breakout."
+      },
+      {
+        "ticker": "ULTA",
+        "tickers": [
+          "ULTA"
+        ],
+        "company": "Ulta Beauty",
+        "pct": "",
+        "action": "After-Hours Earnings Bounce\tDeep cup-with-handle base near handle high entry Security Software Market Leaders."
+      },
+      {
+        "ticker": "CRWD",
+        "tickers": [
+          "CRWD"
+        ],
+        "company": "CrowdStrike",
+        "pct": "13.5%",
+        "action": "vaulted 13.5%, registering an RS line \"blue dot\" (indicating new relative strength highs). The stock reclaimed its 50-day moving average line and trendline resistance near the 272.29 level, bouncing back vigorously from sell-off pressure caused by its recent Zscaler acquisition announcement."
+      },
+      {
+        "ticker": "PANW",
+        "tickers": [
+          "PANW"
+        ],
+        "company": "Palo Alto Networks",
+        "pct": "+14.0%",
+        "action": "surged 14.0% in a powerful double-bottom breakout. The chart pattern featured a classic second-leg undercut down to $301.28, followed by a heavy-volume gap-up that cleared the $400 level earlier in the week when it was added to the IBD Leaderboard portfolio. | SentinelOne (S): spiked 12.0% in after-hours trading following a solid Q3 earnings report, in-line/strong forward guidance, and a new share buyback authorization, confirming broad fundamental strength across cybersecurity software. Emerging AI & Fintech Breakouts."
+      },
+      {
+        "ticker": "ENT",
+        "tickers": [
+          "ENT"
+        ],
+        "company": "Anthropic",
+        "pct": "2.5%",
+        "action": "executed a high-momentum IPO base breakout, clearing its $115.10 buy point to reach all-time highs after five consecutive up sessions. Given the rapid move off lows, portfolio managers added a small 2.5% \"nibble\" position to Leaderboard to capture upside while mitigating whipsaw risks common to young IPO setups."
+      },
+      {
+        "ticker": "CHYM",
+        "tickers": [
+          "CHYM"
+        ],
+        "company": "Chime Financial",
+        "pct": "",
+        "action": "demonstrated exceptional price action, reversing higher on heavy volume to close firmly above its buy point. Chime offers fee-free mobile banking and cash advances targeting Gen Z and Gen Y consumers. Fundamentally, Chime is projected to achieve profitability of $0.52 per share in 2026 and double earnings to $1.18 per share in 2027. The stock's relative strength line reached its highest level in several months. Enterprise & Retail Earnings Watch."
+      },
+      {
+        "ticker": "DOCU",
+        "tickers": [
+          "DOCU"
+        ],
+        "company": "DocuSign",
+        "pct": "",
+        "action": "tested technical support at its 50-day moving average line during regular trading before bouncing after-hours on earnings. A breakout above last week's high near $80 would provide an early entry within its flat base."
+      },
+      {
+        "ticker": "ULTA",
+        "tickers": [
+          "ULTA"
+        ],
+        "company": "Ulta Beauty",
+        "pct": "",
+        "action": "posted favorable Q3 earnings and guidance, triggering an after-hours bounce. Ulta is building a deep cup-with-handle base, where a move above recent handle highs offers an actionable early entry point, also benefiting beauty peers like e.l.f. Beauty (ELF)."
+      }
+    ],
+    "strategy": [
+      {
+        "title": "",
+        "text": "Managing capital effectively during early market turnarounds requires strict execution discipline, objective technical rules, and incremental risk scaling. Execution Rule\tTechnical / Strategic Parameter Incremental Exposure\tIncrease capital allocation gradually following post-Thanksgiving FTD Position Sizing Protocols\tUse small 2.5% \"nibble\" sizes on extended breakouts (e.g., Anthropic) Concentration Limits\tAvoid over-concentrating in single high-octane groups (Cybersecurity) Moving Average Defense\tRespect 50-day and 200-day lines as definitive lines in the sand Watchlist Preparation\tFocus on non-AI growth leaders in payments, biotech, and retail Incremental Capital Scaling Following the confirmed Follow-Through Day, investors should increase equity exposure incrementally rather than deploying full capital immediately. Taking small pilot positions (such as the 2.5% allocation in Anthropic) allows investors to participate in high-potential breakouts while insulating the portfolio against unexpected market reversals. Sector Concentration Guardrails While cybersecurity software represents a top-performing group, placing all capital into one industry exposes portfolios to severe drawdowns if sentiment shifts. Diversifying capital across non-AI growth themes—such as payment networks (Toast, Visa, Mastercard), biotech (XBI), and specialty retail—creates a resilient foundation. Technical Moving Average Discipline Major moving averages provide clear, objective boundaries for risk management. For index benchmarks and individual equities alike, holding above 21-day, 50-day, and 200-day lines confirms institutional support. If market conditions deteriorate and key moving average support levels fail, investors must scale back exposure rapidly to preserve capital."
+      },
+      {
+        "title": "Execution Rule",
+        "text": "Technical / Strategic Parameter."
+      },
+      {
+        "title": "Incremental Exposure",
+        "text": "Increase capital allocation gradually following post-Thanksgiving FTD."
+      },
+      {
+        "title": "Position Sizing Protocols",
+        "text": "2.5% Use small 2.5% \"nibble\" sizes on extended breakouts (e.g., Anthropic)."
+      },
+      {
+        "title": "Concentration Limits",
+        "text": "Avoid over-concentrating in single high-octane groups (Cybersecurity)."
+      },
+      {
+        "title": "Moving Average Defense",
+        "text": "Respect 50-day and 200-day lines as definitive lines in the sand."
+      },
+      {
+        "title": "Watchlist Preparation",
+        "text": "Focus on non-AI growth leaders in payments, biotech, and retail."
+      }
+    ],
+    "sections": [
+      {
+        "number": 1,
+        "title": "Broad Market Index Action & Moving Average Support",
+        "kind": "indexes",
+        "items": [
+          {
+            "title": "",
+            "text": "The trading session opened under technical duress as futures across the Dow Jones Industrial Average, S&P 500, and NASDAQ 100 traded down roughly 1.0% approximately one hour before the official opening bell. However, market participants absorbed early selling pressure, driving a steady intraday reversal that pushed benchmarks back toward key moving averages. Index Benchmark\tDaily Change\tPrimary Support Defended\tKey Overhead Resistance NASDAQ Composite\t+0.3%\t21-Day Exponential Moving Avg\tOverhead Moving Avg Repair S&P 500\tEdged Higher\t200-Day & 21-Day Moving Avg\t50-Day Moving Average Line Dow Jones Industrial Average\t-0.2%\t200-Day & 21-Day Moving Avg\t60-Day Moving Average Line Russell 2000\tSmall Loss\t50-Day Moving Average Line\tRetaking 50-Day Line Cleanly."
+          },
+          {
+            "title": "Invesco S&P 500 Equal Weight (RSP)",
+            "text": "Eked Gain\tBroad Market Advance/Decline\tPrior Consolidation Highs Technical Benchmark Performance The NASDAQ Composite led benchmark performance, gaining 0.3% on the day after opening down only 0.7% at its worst intraday point. Technical analysis confirms that the NASDAQ successfully held support above its 21-day exponential moving average line, extending a resilient multi-day bounce off recent lows. The S&P 500 displayed similar structural strength, dipping below its 200-day moving average line in early trading before aggressive institutional buying lifted the index back above both its 200-day and 21-day moving average lines. The benchmark closed in the upper portion of its session range, though it still faces primary technical resistance at its 50-day moving average line. The Dow Jones Industrial Average slipped 0.2%, but successfully defended key structural support at its 200-day moving average line and 21-day line after rebounding off intraday lows. The Dow's next technical hurdle remains its 60-day moving average line. The Russell 2000 small-cap index rallied off session lows to close right at its 50-day moving average line, finishing down just slightly. Meanwhile, the Invesco S&P 500 Equal Weight ETF (RSP) eked out a small gain after breadth on the New York Stock Exchange recovered from a 2-to-1 negative ratio early in the session to finish nearly flat by the close."
+          },
+          {
+            "title": "NASDAQ Composite",
+            "text": "+0.3% daily change: +0.3% | primary support defended: 21-Day Exponential Moving Avg | key overhead resistance: Overhead Moving Avg Repair."
+          },
+          {
+            "title": "S&P 500",
+            "text": "daily change: Edged Higher | primary support defended: 200-Day & 21-Day Moving Avg | key overhead resistance: 50-Day Moving Average Line."
+          },
+          {
+            "title": "Dow Jones Industrial Average",
+            "text": "-0.2% daily change: -0.2% | primary support defended: 200-Day & 21-Day Moving Avg | key overhead resistance: 60-Day Moving Average Line."
+          },
+          {
+            "title": "Russell 2000",
+            "text": "daily change: Small Loss | primary support defended: 50-Day Moving Average Line | key overhead resistance: Retaking 50-Day Line Cleanly."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Macroeconomic Catalysts, Federal Reserve Policy & Crypto Volatility",
+        "kind": "macro",
+        "items": [
+          {
+            "title": "",
+            "text": "Macroeconomic crosscurrents created substantial pre-market volatility, but equity markets absorbed unfavorable news flows without breaking key technical support levels. Economic / Market Metric\tSession Movement\tStructural & Policy Significance 10-Year Treasury Yield\tPushed Higher\tUnwinding of AI safe-haven bond flows out of stocks/debt Crude Oil (WTI Proxy USO)\t-3.6% (Settled ~$84/bbl)\tSupply relief; gasoline price tailwind for consumers."
+          },
+          {
+            "title": "Energy Select Sector ETF (XLE)",
+            "text": "1.2%\tPulled back after 6 consecutive winning sessions iShares Bitcoin Trust ETF (IBIT)\t-12.0%\tNSA quantum encryption threat warning on crypto Fed Policy Expectations\t25 bps Hike Priced In\tFederal Reserve decision scheduled next week Interest Rate Dynamics & Federal Reserve Policy The 10-year Treasury yield reversed higher during the session, pushing upward in tandem with equity prices. Analysis from Investor's Business Daily indicates that the recent decline in bond yields was driven primarily by safe-haven capital flows out of stocks and debt into Treasuries during AI tech distribution. Consequently, the rise in yields represents a healthy retreat of safe-haven flows as equity market sentiment stabilizes. Financial markets remain comfortably aligned on a 25-basis-point (quarter-point) interest rate hike at the upcoming Federal Reserve meeting next week, with market participants looking ahead to Friday morning's official U.S. Jobs Report (scheduled for release at 5:30 AM Pacific / 8:30 AM Eastern). Energy Market Relief Crude oil prices experienced a precipitous drop, with crude proxy USO falling 3.6% to settle near $84 per barrel after gaining over the prior two sessions. The S&P Energy Select Sector ETF (XLE) slipped 1.2%, breaking a six-day winning streak. Lower crude prices are feeding directly into retail fuel relief, where gasoline prices are falling even faster than crude oil due to heavy refinery output focused on meeting urgent diesel demand, generating gasoline as an abundant byproduct. Quantum Encryption Threat & Cryptocurrency Shock Pre-market equity futures were severely spooked by intelligence agency warnings advising organizations to accelerate their long-term transition toward post-quantum computing encryption standards. Intelligence reports highlighted that rapid advances in artificial intelligence could accelerate the timeline under which quantum systems compromise conventional cryptographic algorithms. This announcement triggered a sharp panic in digital assets, causing the iShares Bitcoin Trust ETF (IBIT) to drop 12% to its lowest level in two years. However, equity markets shook off the crypto scare, demonstrating broader underlying structural health."
+          },
+          {
+            "title": "Economic / Market Metric",
+            "text": "Session Movement | Structural & Policy Significance."
+          },
+          {
+            "title": "10-Year Treasury Yield",
+            "text": "Pushed Higher | Unwinding of AI safe-haven bond flows out of stocks/debt."
+          },
+          {
+            "title": "Crude Oil (WTI Proxy USO)",
+            "text": "-3.6% -3.6% (Settled ~$84/bbl) | Supply relief; gasoline price tailwind for consumers."
+          },
+          {
+            "title": "iShares Bitcoin Trust ETF (IBIT)",
+            "text": "-12.0% energy select sector etf xle: iShares Bitcoin Trust ETF (IBIT) | 1 2: -12.0% | pulled back after 6 consecutive winning sessions: NSA quantum encryption threat warning on crypto."
+          },
+          {
+            "title": "Fed Policy Expectations",
+            "text": "energy select sector etf xle: Fed Policy Expectations | 1 2: 25 bps Hike Priced In | pulled back after 6 consecutive winning sessions: Federal Reserve decision scheduled next week."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Sector ETF Dynamics & Tactical Group Diversification",
+        "kind": "sectors",
+        "items": [
+          {
+            "title": "",
+            "text": "Sector performance highlighted a pronounced rotation into defensive, non-AI tech areas and cybersecurity software, while semiconductor equipment plays attempted base-repair work. Sector / Theme ETF\tDaily Change\tTechnical Character & Group Ranking."
+          },
+          {
+            "title": "Global X Cybersecurity ETF (BUG)",
+            "text": "+11.0% to 12.0%\tGapped up to all-time highs on massive trading volume."
+          },
+          {
+            "title": "First Trust Cybersecurity ETF (CIBR)",
+            "text": "+8.0%\tReached top of cup base (110.68 buy point entry)."
+          },
+          {
+            "title": "VanEck Semiconductor ETF (SMH)",
+            "text": "+3.0%\tPeeked above 21-day line; below 50-day and 200-day lines."
+          },
+          {
+            "title": "SPDR S&P Biotech ETF (XBI)",
+            "text": "Upward Trend\tContinued outperformance in non-AI healthcare sector."
+          },
+          {
+            "title": "Invesco S&P 500 Equal Weight (RSP)",
+            "text": "Eked Gain\tBroad participation outside mega-cap technology Cybersecurity Sector Surge The national security warning surrounding post-quantum encryption acted as a massive bullish catalyst for cybersecurity software stocks, propelling the Global Cybersecurity Industry Group to number five in overall IBD industry rankings. The Global X Cybersecurity ETF (BUG) gapped up 11% to 12% to reach new all-time highs on heavy trading volume, while the First Trust NASDAQ Cybersecurity ETF (CIBR) surged 8.0%, closing just above its 110.68 cup-base pivot entry. Semiconductor Technical Repair."
+          },
+          {
+            "title": "The VanEck Semiconductor ETF (SMH)",
+            "text": "advanced 3.0%, peeking above its 21-day moving average line. Outperformance occurred as Nvidia CEO Jensen Huang testified before the Senate Banking Committee regarding chip export controls. Nvidia (NVDA) ended down 0.7% after recovering from a 3.0% pre-market loss. While chip equipment names like Teradyne, Lam Research, KLA, ASML, and TSMC rebounded off lows, most remain far below their 50-day and 200-day moving averages, requiring extensive chart repair work before presenting actionable entry points. Texas Instruments (TXN) remains above its 50-day line, while Amphenol (APH) stands out as one of the cleaner chart setups within AI hardware. Non-AI Group Diversification Market strategists strongly advise against concentrating capital excessively in a single hot sector like cybersecurity. To protect portfolios against high-octane sector drawdowns (where a 2% index drop can trigger an 8% sector decline), investors should seek group diversity across strong non-AI leadership areas, including the SPDR S&P Biotech ETF (XBI), medical products, financial payment processing networks, and resilient retail plays."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Individual Equity Analysis & Featured Market Setups",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "",
+            "text": "Individual stock breakouts emerged across security software, fresh initial public offerings, and digital financial services. Company Name (Ticker)\tMarket Action / Setup\tKey Fundamental & Technical Highlights."
+          },
+          {
+            "title": "CrowdStrike (CRWD)",
+            "text": "+13.5% Surge; RS Blue Dot\tCleared 50-day line and trendline (272.29 pivot area)."
+          },
+          {
+            "title": "Palo Alto Networks (PANW)",
+            "text": "+14.0% Gap Up Breakout\tDouble bottom undercut (301.28 low); cleared $400 level."
+          },
+          {
+            "title": "Anthropic (ENT)",
+            "text": "IPO Base Breakout (>115.10)\t5-day rally to record highs; 2.5% Leaderboard nibble."
+          },
+          {
+            "title": "Chime Financial (CHYM)",
+            "text": "Reversal Above Buy Point\tGen Z fee-free banking; FY26 EPS $0.52, FY27 $1.18."
+          },
+          {
+            "title": "SentinelOne (S)",
+            "text": "+12.0% After-Hours Surge\tStrong Q3 earnings beat, guidance, and buyback authorization."
+          },
+          {
+            "title": "DocuSign (DOCU)",
+            "text": "Held 50-Day Line Support\tEnterprise digital workflow; watching $80 level breakout."
+          },
+          {
+            "title": "Ulta Beauty (ULTA)",
+            "text": "After-Hours Earnings Bounce\tDeep cup-with-handle base near handle high entry Security Software Market Leaders."
+          },
+          {
+            "title": "CrowdStrike (CRWD)",
+            "text": "vaulted 13.5%, registering an RS line \"blue dot\" (indicating new relative strength highs). The stock reclaimed its 50-day moving average line and trendline resistance near the 272.29 level, bouncing back vigorously from sell-off pressure caused by its recent Zscaler acquisition announcement."
+          },
+          {
+            "title": "Palo Alto Networks (PANW)",
+            "text": "surged 14.0% in a powerful double-bottom breakout. The chart pattern featured a classic second-leg undercut down to $301.28, followed by a heavy-volume gap-up that cleared the $400 level earlier in the week when it was added to the IBD Leaderboard portfolio."
+          },
+          {
+            "title": "SentinelOne (S)",
+            "text": "spiked 12.0% in after-hours trading following a solid Q3 earnings report, in-line/strong forward guidance, and a new share buyback authorization, confirming broad fundamental strength across cybersecurity software. Emerging AI & Fintech Breakouts."
+          },
+          {
+            "title": "Anthropic (ENT)",
+            "text": "executed a high-momentum IPO base breakout, clearing its $115.10 buy point to reach all-time highs after five consecutive up sessions. Given the rapid move off lows, portfolio managers added a small 2.5% \"nibble\" position to Leaderboard to capture upside while mitigating whipsaw risks common to young IPO setups."
+          },
+          {
+            "title": "Chime Financial (CHYM)",
+            "text": "demonstrated exceptional price action, reversing higher on heavy volume to close firmly above its buy point. Chime offers fee-free mobile banking and cash advances targeting Gen Z and Gen Y consumers. Fundamentally, Chime is projected to achieve profitability of $0.52 per share in 2026 and double earnings to $1.18 per share in 2027. The stock's relative strength line reached its highest level in several months. Enterprise & Retail Earnings Watch."
+          },
+          {
+            "title": "DocuSign (DOCU)",
+            "text": "tested technical support at its 50-day moving average line during regular trading before bouncing after-hours on earnings. A breakout above last week's high near $80 would provide an early entry within its flat base."
+          },
+          {
+            "title": "Ulta Beauty (ULTA)",
+            "text": "posted favorable Q3 earnings and guidance, triggering an after-hours bounce. Ulta is building a deep cup-with-handle base, where a move above recent handle highs offers an actionable early entry point, also benefiting beauty peers like e.l.f. Beauty (ELF)."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Follow-Through Day Mechanics & Portfolio Risk Management",
+        "kind": "strategy",
+        "items": [
+          {
+            "title": "",
+            "text": "Managing capital effectively during early market turnarounds requires strict execution discipline, objective technical rules, and incremental risk scaling. Execution Rule\tTechnical / Strategic Parameter Incremental Exposure\tIncrease capital allocation gradually following post-Thanksgiving FTD Position Sizing Protocols\tUse small 2.5% \"nibble\" sizes on extended breakouts (e.g., Anthropic) Concentration Limits\tAvoid over-concentrating in single high-octane groups (Cybersecurity) Moving Average Defense\tRespect 50-day and 200-day lines as definitive lines in the sand Watchlist Preparation\tFocus on non-AI growth leaders in payments, biotech, and retail Incremental Capital Scaling Following the confirmed Follow-Through Day, investors should increase equity exposure incrementally rather than deploying full capital immediately. Taking small pilot positions (such as the 2.5% allocation in Anthropic) allows investors to participate in high-potential breakouts while insulating the portfolio against unexpected market reversals. Sector Concentration Guardrails While cybersecurity software represents a top-performing group, placing all capital into one industry exposes portfolios to severe drawdowns if sentiment shifts. Diversifying capital across non-AI growth themes—such as payment networks (Toast, Visa, Mastercard), biotech (XBI), and specialty retail—creates a resilient foundation. Technical Moving Average Discipline Major moving averages provide clear, objective boundaries for risk management. For index benchmarks and individual equities alike, holding above 21-day, 50-day, and 200-day lines confirms institutional support. If market conditions deteriorate and key moving average support levels fail, investors must scale back exposure rapidly to preserve capital."
+          },
+          {
+            "title": "Execution Rule",
+            "text": "Technical / Strategic Parameter."
+          },
+          {
+            "title": "Incremental Exposure",
+            "text": "Increase capital allocation gradually following post-Thanksgiving FTD."
+          },
+          {
+            "title": "Position Sizing Protocols",
+            "text": "2.5% Use small 2.5% \"nibble\" sizes on extended breakouts (e.g., Anthropic)."
+          },
+          {
+            "title": "Concentration Limits",
+            "text": "Avoid over-concentrating in single high-octane groups (Cybersecurity)."
+          },
+          {
+            "title": "Moving Average Defense",
+            "text": "Respect 50-day and 200-day lines as definitive lines in the sand."
+          },
+          {
+            "title": "Watchlist Preparation",
+            "text": "Focus on non-AI growth leaders in payments, biotech, and retail."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-02T20:00:00+00:00",
     "header": "Wednesday, December 2, 2026's Report",
     "headline": "The equity markets delivered a split performance as institutional investors digested a surge in Treasury yields, strong economic data releases, and imminent Federal Reserve policy decisions.",

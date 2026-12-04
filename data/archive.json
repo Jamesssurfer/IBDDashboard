@@ -1377,7 +1377,9 @@
           ]
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-19T20:00:00+00:00",
       "header": "Thursday, November 19, 2026's Report",
@@ -1765,9 +1767,7 @@
           ]
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-18T20:00:00+00:00",
       "header": "Wednesday, November 18, 2026's Report",
@@ -4911,7 +4911,9 @@
           ]
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-03T20:00:00+00:00",
       "header": "Tuesday, November 3, 2026's Report",
@@ -5205,9 +5207,7 @@
           ]
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-02T20:00:00+00:00",
       "header": "Monday, November 2, 2026's Report",
