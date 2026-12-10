@@ -1,5 +1,240 @@
 [
   {
+    "timestamp": "2026-12-09T20:00:00+00:00",
+    "header": "Wednesday, December 9, 2026's Report",
+    "headline": "The equity markets experienced significant volatility following the Federal Reserve's monetary policy announcement, transforming initial intraday losses into late-day upside reversals across major indexes.",
+    "summary": "The equity markets experienced significant volatility following the Federal Reserve's monetary policy announcement, transforming initial intraday losses into late-day upside reversals across major indexes. While equity markets demonstrated resilience by paring losses of nearly 1% to finish near session highs, broad market benchmarks remain constrained beneath key moving average resistance. According to market commentary from Investor's Business Daily, institutional investors must navigate an environment characterized by a hawkish central bank dot plot, upcoming inflation catalysts, and selective sector rotation into high-rated biotech, technology services, and consumer names.",
+    "indexes": [
+      {
+        "name": "S&P 500 Index",
+        "pct": "",
+        "action": "The benchmark index finished essentially flat on the session, forming an outside-day price range that closed near session highs on higher volume. Having recently pulled back from an all-time high of 7,800 to an intraday low of 6,800 (just below 6,900), the S&P 500 continues to hold critical technical support at its 50-day moving average. However, the index remains stuck below its 10-day moving average, requiring additional volume expansion to reclaim short-term trendlines."
+      },
+      {
+        "name": "NASDAQ Composite",
+        "pct": "+0.2%",
+        "action": "Advanced 0.2% on the session, reclaiming the key 24,000 round-number level while closing near session highs. The composite faces considerable overhead supply, contending with sequential technical resistance at its 10-day, 21-day, 50-day, and 200-day moving averages. Despite these technical hurdles, the NASDAQ's follow-through day rally attempt remains structurally intact."
+      },
+      {
+        "name": "Dow Jones Industrial Average",
+        "pct": "",
+        "action": "Closed fractionally lower, trading directly at the convergence of its 200-day and 21-day moving averages. The blue-chip index continues to demonstrate relative stability compared to growth benchmarks while attempting to establish a higher low above key long-term moving averages."
+      },
+      {
+        "name": "Russell 2000 Index",
+        "pct": "",
+        "action": "Small-cap equities, representing the most rate-sensitive segment of the market, traded lower as investors digested higher interest rate projections. The Russell 2000 remains constrained beneath converged 10-day and 21-day moving average resistance, requiring a decisive upside breakout to clear its current short-term downtrend."
+      },
+      {
+        "name": "Equal-Weight S&P 500 (RSP) & Breadth",
+        "pct": "+0.2%",
+        "action": "The RSP ETF gained 0.2% on the session, closing right at its 21-day moving average while successfully defending support at its 50-day moving average. Market breadth turned slightly positive on both the New York Stock Exchange and NASDAQ into the close, mirroring the broader market's afternoon recovery."
+      }
+    ],
+    "macro": [
+      {
+        "title": "",
+        "text": "Macroeconomic dynamics were dominated by the Federal Reserve's policy decision and monetary projections, introducing new interest rate expectations that equities and fixed-income markets must absorb. 1. Federal Reserve Rate Decision: The Federal Open Market Committee delivered a widely expected quarter-point (25 basis points) interest rate hike while issuing an explicitly hawkish policy statement. 2. Dot Plot Hawkish Shift: Projections released in the Fed's dot plot revealed a significant shift from September's meeting. While September projections anticipated a Fed funds rate between 4.00% and 4.25% with no rate hikes projected for 2027, the updated dot plot reveals that a majority of committee members now expect two quarter-point rate hikes next year. Eight committee members forecast two to three rate hikes, with a handful envisioning additional tightening. 3. Futures Market Pricing & Curve Assessment: Fed funds futures markets are currently pricing in three rate hikes next year, suggesting the central bank may be trailing market expectations. In the post-meeting press conference, Fed officials dismissed concerns regarding policy lag, asserting the central bank remains appropriately positioned. Futures markets currently assign a 70% probability to another quarter-point hike at the late January meeting, with additional tightening anticipated in March. 4. Bond Yield Reaction & Safe-Haven Flows: Despite the hawkish policy stance, fixed-income markets experienced an influx of capital. The 10-Year Treasury yield (TNX) fell approximately five basis points to settle near 4.96% after trading as low as 4.94%. Simultaneously, two-year Treasury yields eased, reflecting a flight-to-safety capital allocation into government bonds as investors weigh potential economic growth moderation against elevated interest rates. 5. Macroeconomic Catalysts & Growth Outlook: Equity markets face immediate macroeconomic scrutiny with the upcoming release of October Consumer Price Index (CPI) data, where core inflation is projected at an elevated 2.9% year-over-year. While declining crude oil prices offer disinflationary relief, slowing GDP growth from recent paces above 3% raises questions regarding whether the economy can achieve a \"Goldilocks\" soft landing or enter a mild economic deceleration."
+      }
+    ],
+    "sectors": [
+      {
+        "name": "",
+        "tickers": [],
+        "pct": "",
+        "action": "Sector performance exhibited notable divergence, characterized by institutional profit-taking in high-ranking medical groups alongside resilience across select software and biotech categories."
+      },
+      {
+        "name": "Health Care Sector Pressure (XLV)",
+        "tickers": [
+          "XLV"
+        ],
+        "pct": "-1.3%",
+        "action": "The Health Care SPDR ETF declined 1.3%, ranking among the weakest S&P 500 sectors. Selling was concentrated in top-rated industry groups, including the Medical Research group (down 2%, led by Thermo Fisher Scientific), Medical Systems, and Medical Services."
+      },
+      {
+        "name": "Cybersecurity Software Pullback (BUG)",
+        "tickers": [
+          "BUG"
+        ],
+        "pct": "-4.6%",
+        "action": "The Global X Cybersecurity ETF dropped 4.6% on heavy trading volume. Despite the sharp single-day decline, the ETF preserved the majority of its multi-week gains. CrowdStrike (CRWD) slipped 4%, successfully holding technical support at its 50-day moving average as it constructs the right side of a double-bottom base."
+      },
+      {
+        "name": "Industry Group Leadership Rankings",
+        "tickers": [],
+        "pct": "",
+        "action": "Outperforming industry groups continue to reflect institutional accumulation in select pockets. The Profitable Biotech group ranks 4th out of 145 industry groups in IBD's database, followed by Computer Tech Services at 15th and Restaurants at 22nd."
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "CMG",
+        "tickers": [
+          "CMG"
+        ],
+        "company": "Chipotle Mexican Grill",
+        "pct": "7%",
+        "action": "Staged a powerful 7% breakout over a $30.82 buy point on volume 11% above average (trading over 20.5 million shares), clearing multi-year resistance from late 2025 across consecutive up weeks. | After-Hours Earnings Reactions: Adobe (ADBE) fell 3.5% in post-market trading following its quarterly report under new leadership. Broadcom (AVGO) exhibited a muted initial response despite reporting 96% year-over-year quarterly earnings growth and a 94% revenue surge."
+      }
+    ],
+    "strategy": [
+      {
+        "title": "",
+        "text": "Given the persistent overhead moving average resistance and hawkish monetary policy backdrop, systematic risk management remains paramount for capital preservation. 1. Recommended Exposure Ceiling: Maintain an invested posture between 20% and 40%, holding elevated cash reserves while major index benchmarks trade below their respective short-term moving averages. 2. Follow-Through Day Guardrail: Preserve the Black Friday follow-through day low (the pre-Thanksgiving Wednesday close/low gap) as the definitive structural line in the sand. A breach below this level invalidates the current rally attempt and mandates defensive position reductions. 3. Position Sizing & Entry Discipline: Limit new purchases to small pilot positions in stocks exhibiting Blue Dot relative strength and dry-volume base pullbacks. Require volume expansion on pivot breakouts before scaling capital."
+      }
+    ],
+    "sections": [
+      {
+        "number": 1,
+        "title": "Broad Market Index Reversals & Technical Structure",
+        "kind": "indexes",
+        "items": [
+          {
+            "title": "",
+            "text": "Major equity indexes underwent a classic post-Fed price discovery sequence, enduring sharp initial selling before institutional buying emerged into the closing bell. Although the market defended key intraday support levels, all major benchmarks continue to trade underneath short-term moving average resistance."
+          },
+          {
+            "title": "S&P 500 Index",
+            "text": "The benchmark index finished essentially flat on the session, forming an outside-day price range that closed near session highs on higher volume. Having recently pulled back from an all-time high of 7,800 to an intraday low of 6,800 (just below 6,900), the S&P 500 continues to hold critical technical support at its 50-day moving average. However, the index remains stuck below its 10-day moving average, requiring additional volume expansion to reclaim short-term trendlines."
+          },
+          {
+            "title": "NASDAQ Composite",
+            "text": "Advanced 0.2% on the session, reclaiming the key 24,000 round-number level while closing near session highs. The composite faces considerable overhead supply, contending with sequential technical resistance at its 10-day, 21-day, 50-day, and 200-day moving averages. Despite these technical hurdles, the NASDAQ's follow-through day rally attempt remains structurally intact."
+          },
+          {
+            "title": "Dow Jones Industrial Average",
+            "text": "Closed fractionally lower, trading directly at the convergence of its 200-day and 21-day moving averages. The blue-chip index continues to demonstrate relative stability compared to growth benchmarks while attempting to establish a higher low above key long-term moving averages."
+          },
+          {
+            "title": "Russell 2000 Index",
+            "text": "Small-cap equities, representing the most rate-sensitive segment of the market, traded lower as investors digested higher interest rate projections. The Russell 2000 remains constrained beneath converged 10-day and 21-day moving average resistance, requiring a decisive upside breakout to clear its current short-term downtrend."
+          },
+          {
+            "title": "Equal-Weight S&P 500 (RSP) & Breadth",
+            "text": "The RSP ETF gained 0.2% on the session, closing right at its 21-day moving average while successfully defending support at its 50-day moving average. Market breadth turned slightly positive on both the New York Stock Exchange and NASDAQ into the close, mirroring the broader market's afternoon recovery."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Hawkish Fed Policy, Dot Plot Shift & Bond Yield Dynamics",
+        "kind": "macro",
+        "items": [
+          {
+            "title": "",
+            "text": "Macroeconomic dynamics were dominated by the Federal Reserve's policy decision and monetary projections, introducing new interest rate expectations that equities and fixed-income markets must absorb. 1. Federal Reserve Rate Decision: The Federal Open Market Committee delivered a widely expected quarter-point (25 basis points) interest rate hike while issuing an explicitly hawkish policy statement. 2. Dot Plot Hawkish Shift: Projections released in the Fed's dot plot revealed a significant shift from September's meeting. While September projections anticipated a Fed funds rate between 4.00% and 4.25% with no rate hikes projected for 2027, the updated dot plot reveals that a majority of committee members now expect two quarter-point rate hikes next year. Eight committee members forecast two to three rate hikes, with a handful envisioning additional tightening. 3. Futures Market Pricing & Curve Assessment: Fed funds futures markets are currently pricing in three rate hikes next year, suggesting the central bank may be trailing market expectations. In the post-meeting press conference, Fed officials dismissed concerns regarding policy lag, asserting the central bank remains appropriately positioned. Futures markets currently assign a 70% probability to another quarter-point hike at the late January meeting, with additional tightening anticipated in March. 4. Bond Yield Reaction & Safe-Haven Flows: Despite the hawkish policy stance, fixed-income markets experienced an influx of capital. The 10-Year Treasury yield (TNX) fell approximately five basis points to settle near 4.96% after trading as low as 4.94%. Simultaneously, two-year Treasury yields eased, reflecting a flight-to-safety capital allocation into government bonds as investors weigh potential economic growth moderation against elevated interest rates. 5. Macroeconomic Catalysts & Growth Outlook: Equity markets face immediate macroeconomic scrutiny with the upcoming release of October Consumer Price Index (CPI) data, where core inflation is projected at an elevated 2.9% year-over-year. While declining crude oil prices offer disinflationary relief, slowing GDP growth from recent paces above 3% raises questions regarding whether the economy can achieve a \"Goldilocks\" soft landing or enter a mild economic deceleration."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Sector Rotation & ETF Performance Dynamics",
+        "kind": "sectors",
+        "items": [
+          {
+            "title": "",
+            "text": "Sector performance exhibited notable divergence, characterized by institutional profit-taking in high-ranking medical groups alongside resilience across select software and biotech categories."
+          },
+          {
+            "title": "Health Care Sector Pressure (XLV)",
+            "text": "The Health Care SPDR ETF declined 1.3%, ranking among the weakest S&P 500 sectors. Selling was concentrated in top-rated industry groups, including the Medical Research group (down 2%, led by Thermo Fisher Scientific), Medical Systems, and Medical Services."
+          },
+          {
+            "title": "Cybersecurity Software Pullback (BUG)",
+            "text": "The Global X Cybersecurity ETF dropped 4.6% on heavy trading volume. Despite the sharp single-day decline, the ETF preserved the majority of its multi-week gains. CrowdStrike (CRWD) slipped 4%, successfully holding technical support at its 50-day moving average as it constructs the right side of a double-bottom base."
+          },
+          {
+            "title": "Industry Group Leadership Rankings",
+            "text": "Outperforming industry groups continue to reflect institutional accumulation in select pockets. The Profitable Biotech group ranks 4th out of 145 industry groups in IBD's database, followed by Computer Tech Services at 15th and Restaurants at 22nd."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Detailed Technical & Fundamental Analysis of Featured Equities",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "",
+            "text": "Institutional order flow is increasingly concentrating in liquid, highly rated growth equities that exhibit relative price strength and constructive chart architecture."
+          }
+        ]
+      },
+      {
+        "number": 1,
+        "title": "BioMarin Pharmaceutical (BMRN):",
+        "kind": "other",
+        "items": [
+          {
+            "title": "Technical Setup",
+            "text": "Shares surged 4.8% on the session, forming the handle portion of a cup-with-handle base. The stock is approaching a traditional handle buy point of $69.61. A weekly Blue Dot indicator underscores relative price outperformance against the S&P 500, with the Relative Strength (RS) line hitting new high ground prior to a price breakout."
+          },
+          {
+            "title": "Fundamental Drivers",
+            "text": "Operating within the top-ranked Profitable Biotech group, BioMarin specializes in therapies for rare genetic diseases, skeletal conditions, metabolic disorders, and gene therapies for hemophilia. While Q3 earnings reflected a one-time loss of $0.63 per share, quarterly revenue expanded 32% year-over-year, supported by an established record of annual profitability since 2022."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Insight Enterprises (NSIT):",
+        "kind": "other",
+        "items": [
+          {
+            "title": "Technical Setup",
+            "text": "Advanced 2.4% on the session, displaying a daily and weekly Blue Dot relative strength indicator as its RS line reached new high ground. The stock is building a shallow, six-week consolidation base with a depth of 21%, holding firmly above its 10-week moving average. An entry is actionable above Friday's high as it approaches a pivot level of $182.12."
+          },
+          {
+            "title": "Fundamental Drivers",
+            "text": "A midcap IT solutions provider with a $5 billion market cap and $80 million in daily dollar volume, Insight Enterprises competes against CDW and TD SYNNEX within the Computer Tech Services group. The company holds an IBD Composite Rating of 95, backed by consistent quarterly top- and bottom-line growth."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Restaurant Brands International (QSR):",
+        "kind": "other",
+        "items": [
+          {
+            "title": "Technical Setup",
+            "text": "Re-tested its $78.91 handle buy point following a prior breakout, closing at $79.32. The pullback occurred on significantly lighter, drying-up volume while holding support directly above its 50-day moving average."
+          },
+          {
+            "title": "Fundamental Drivers",
+            "text": "Parent company of Burger King, Popeyes, Tim Hortons, and Firehouse Subs, QSR boasts an IBD Composite Rating of 95, an A Accumulation/Distribution rating, and an elite Earnings Stability rank of 3 (on a 1-to-99 scale). The company generates a 27% Return on Equity (ROE) and pre-tax profit margins approaching 18%."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Additional Equity Developments:",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "Chipotle Mexican Grill (CMG)",
+            "text": "Staged a powerful 7% breakout over a $30.82 buy point on volume 11% above average (trading over 20.5 million shares), clearing multi-year resistance from late 2025 across consecutive up weeks."
+          },
+          {
+            "title": "After-Hours Earnings Reactions",
+            "text": "Adobe (ADBE) fell 3.5% in post-market trading following its quarterly report under new leadership. Broadcom (AVGO) exhibited a muted initial response despite reporting 96% year-over-year quarterly earnings growth and a 94% revenue surge."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Portfolio Risk Management & Exposure Protocols",
+        "kind": "strategy",
+        "items": [
+          {
+            "title": "",
+            "text": "Given the persistent overhead moving average resistance and hawkish monetary policy backdrop, systematic risk management remains paramount for capital preservation. 1. Recommended Exposure Ceiling: Maintain an invested posture between 20% and 40%, holding elevated cash reserves while major index benchmarks trade below their respective short-term moving averages. 2. Follow-Through Day Guardrail: Preserve the Black Friday follow-through day low (the pre-Thanksgiving Wednesday close/low gap) as the definitive structural line in the sand. A breach below this level invalidates the current rally attempt and mandates defensive position reductions. 3. Position Sizing & Entry Discipline: Limit new purchases to small pilot positions in stocks exhibiting Blue Dot relative strength and dry-volume base pullbacks. Require volume expansion on pivot breakouts before scaling capital."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-08T20:00:00+00:00",
     "header": "Tuesday, December 8, 2026's Report",
     "headline": "The domestic equity market experienced a technical relief bounce following two consecutive sessions of pronounced institutional distribution.",
