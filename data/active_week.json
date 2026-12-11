@@ -1,5 +1,349 @@
 [
   {
+    "timestamp": "2026-12-10T20:00:00+00:00",
+    "header": "Thursday, December 10, 2026's Report",
+    "headline": "The global equity landscape experienced severe distribution during the December 10 session, marked by synchronized, high-volume selling across major market benchmarks, the technical invalidation of the recent follow-through day (FTD) rally attempt, and a systemic breakdown that extended beyond growth tech into heretofore resilient defensive safe havens.",
+    "summary": "The global equity landscape experienced severe distribution during the December 10 session, marked by synchronized, high-volume selling across major market benchmarks, the technical invalidation of the recent follow-through day (FTD) rally attempt, and a systemic breakdown that extended beyond growth tech into heretofore resilient defensive safe havens. Accelerated distribution across large-cap tech, semiconductors, payment processors, and small-cap indexes coincided with stubborn core inflation metrics and lingering policy friction following Federal Reserve communications, signaling a broad-based market environment where institutional risk mitigation mandates defensive capital preservation.",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (SPX)",
+        "pct": "-2.9%",
+        "action": "Dropped 2.9% in a heavy distribution session, extending its decline significantly below its 21-day exponential moving average and approaching its previous market rally lows."
+      },
+      {
+        "name": "Dow Jones Industrial Average (DJIA)",
+        "pct": "-3.1%",
+        "action": "Plunged nearly 1,600 points in its worst single-session performance in recent months, declining 3.1% and breaking below intermediate support levels."
+      },
+      {
+        "name": "Russell 2000 Index (IWM)",
+        "pct": "3.0%",
+        "action": "Retreated 3.0%, completely unwinding its recent reclamation of the 50-day moving average and re-establishing a lower-low sequence."
+      },
+      {
+        "name": "Equal-Weight S&P 500 Index (RSP)",
+        "pct": "-3.0%",
+        "action": "Experienced a violent breakdown, reversing sharply only days after threatening all-time high territory, underscoring that current market damage is non-confining and extends well beyond mega-cap technology. Market breadth metrics registered their most damaged readings of the current market correction. Decliners overwhelmed advancers by approximately 4-to-1 on the NASDAQ Exchange, while the New York Stock Exchange (NYSE) recorded severe internal deterioration with decliners outpacing advancers by a 5-to-1 to 6-to-1 margin. Index / Benchmark\tSession Change (%)\tKey Technical Level Action\tMarket Breadth Ratio NASDAQ Composite\t-3.0%\tUndercut Nov 25 FTD close & Day 3 rally low; breached 24,000\t~4:1 Negative."
+      },
+      {
+        "name": "S&P 500 (SPX)",
+        "pct": "-3.1%",
+        "action": "2.9%\tClosed well below 21-day EMA; testing prior rally lows\t~5.5:1 Negative (NYSE) Dow Jones Industrial Average\t-3.1% (-1,600 pts)\tSevere single-session breakdown; key support lost\t~5.5:1 Negative (NYSE)."
+      },
+      {
+        "name": "Russell 2000 (IWM)",
+        "pct": "3.0%",
+        "action": "3.0%\tFailed at 50-day moving average; technical structure broken\t~4:1 Negative."
+      },
+      {
+        "name": "NASDAQ Composite",
+        "pct": "-3.0%",
+        "action": "-3.0% session change: -3.0% | key technical level action: Undercut Nov 25 FTD close & Day 3 rally low; breached 24,000 | market breadth ratio: ~4:1 Negative."
+      },
+      {
+        "name": "Dow Jones Industrial Average",
+        "pct": "-3.1%",
+        "action": "-3.1% session change: -3.1% (-1,600 pts) | key technical level action: Severe single-session breakdown; key support lost | market breadth ratio: ~5.5:1 Negative (NYSE)."
+      }
+    ],
+    "macro": [
+      {
+        "title": "",
+        "text": "Macroeconomic catalysts during the session centered on the pre-market release of the November Consumer Price Index (CPI) report. Although headline and core month-over-month figures aligned with consensus expectations, the year-over-year Core CPI printed at 2.9%. This reading marked the highest year-over-year core inflation level in over twelve months, squashing market hopes for a rapid cooling in underlying price pressures despite recent declines in retail gasoline prices. The stubborn core inflation metric triggered a secondary, \"day-two\" negative reaction to recent Federal Reserve interest rate guidance. Investors digested the reality that sticky service and shelter inflation will constrain the Federal Reserve's capacity to deliver aggressive monetary easing. Intermarket pricing across fixed income and commodities reflected this hawkish policy backdrop:."
+      },
+      {
+        "title": "10-Year Treasury Yield",
+        "text": "The benchmark 10-year Treasury yield held firm at approximately 4.92%, maintaining upward pressure on discount rates and equity valuation multiples."
+      },
+      {
+        "title": "Crude Oil Futures",
+        "text": "Energy prices exhibited muted price action, drifting slightly lower but failing to relieve broader macro margin concerns for consumer-facing industries."
+      },
+      {
+        "title": "Inflation Dynamics",
+        "text": "The persistence of 2.9% year-over-year core CPI highlighted that disinflation progress has stalled, leaving equity markets vulnerable to elevated real yields and constrained central bank support."
+      }
+    ],
+    "sectors": [
+      {
+        "name": "",
+        "tickers": [],
+        "pct": "",
+        "action": "A defining characteristic of the December 10 sell-off was the transformation from a localized technology correction into a comprehensive, cross-sector liquidation. While semiconductor and software equities led the initial downward thrust, previous defensive safe havens experienced severe profit-taking, indicating that institutional funds are de-risking indiscriminately. Sector ETF price action across growth and defensive categories revealed systemic market pressure:."
+      },
+      {
+        "name": "Semiconductor ETF (SMH)",
+        "tickers": [
+          "SMH"
+        ],
+        "pct": "-5.0%",
+        "action": "Plunged 5.0% in an outside-day downside reversal, as hardware and chip capital equipment stocks extended their established downward trends under heavy institutional selling."
+      },
+      {
+        "name": "Software ETF (IGV)",
+        "tickers": [
+          "IGV"
+        ],
+        "pct": "+3.5%",
+        "action": "Rebounded modestly intraday relative to chips but still closed down 3.5%, marking a critical technical breakdown for enterprise software architecture."
+      },
+      {
+        "name": "Cybersecurity ETF (BUG)",
+        "tickers": [
+          "BUG"
+        ],
+        "pct": "",
+        "action": "Retreated to its 10-day moving average. Although the group has displayed superior relative strength following recent National Security Agency (NSA) quantum encryption warnings, recent gap-up breakouts undercut buy points, inflicting losses on late momentum buyers."
+      },
+      {
+        "name": "Healthcare ETF (XLV)",
+        "tickers": [
+          "XLV"
+        ],
+        "pct": "2.0%",
+        "action": "Dropped over 2.0% in a direct test of its 50-day moving average. XLV had previously served as a primary capital destination during initial AI capital expenditure liquidation, but broad market selling forced profit-taking across medical devices and services."
+      },
+      {
+        "name": "Consumer Staples ETF (XLP)",
+        "tickers": [
+          "XLP"
+        ],
+        "pct": "",
+        "action": "Recorded its fourth to fifth consecutive down session, pulling back sharply from record high levels set the prior week."
+      },
+      {
+        "name": "Insurance ETF (KIE)",
+        "tickers": [
+          "KIE"
+        ],
+        "pct": "",
+        "action": "Experienced severe price erosion, breaking down from multi-month highs and confirming that traditional non-tech safe havens offer no structural immunity during broad institutional liquidations."
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "NVDA",
+        "tickers": [
+          "NVDA"
+        ],
+        "company": "Nvidia",
+        "pct": "31.5%",
+        "action": "The AI hardware anchor closed near session lows, perilously close to round-tripping its entire 31.5% breakout gain from November 23. Market sentiment was hampered by scrutiny over its recent 10-Q filing and Capitol Hill testimony by CEO Jensen Huang."
+      },
+      {
+        "ticker": "CHME",
+        "tickers": [
+          "CHME"
+        ],
+        "company": "Chime Financial",
+        "pct": "",
+        "action": "Demonstrating \"escalator up, elevator down\" price mechanics, the high-valuation fintech broke out above $35 and advanced in 10 out of 11 sessions before surrendering nearly two weeks of gains in a single day. The stock sliced below its 21-day exponential moving average, forcing a disciplined exit in model portfolios to preserve capital. Resilient Setups & Base Development."
+      },
+      {
+        "ticker": "CDNA",
+        "tickers": [
+          "CDNA"
+        ],
+        "company": "CareDx",
+        "pct": "",
+        "action": "The diagnostic testing provider demonstrated exceptional relative strength, pulling back on below-average volume to test its 21-day line on the daily chart while maintaining support above its 10-week moving average on the weekly frame. CareDx is constructing a prospective handle on a multi-month base, supported by robust clinical adoption in organ transplant monitoring."
+      },
+      {
+        "ticker": "LSCC",
+        "tickers": [
+          "LSCC"
+        ],
+        "company": "Lattice Semiconductor",
+        "pct": "",
+        "action": "The specialty chipmaker for data center security gapped up on recent encryption directives and successfully defended those gains during Thursday's sell-off. LSCC manufactures field-programmable gate arrays (FPGAs) that allow data centers to upgrade encryption protocols without replacing physical hardware architecture. The stock is forming a valid double-bottom/handle consolidation near its primary buy point."
+      },
+      {
+        "ticker": "COST",
+        "tickers": [
+          "COST"
+        ],
+        "company": "Costco Wholesale",
+        "pct": "31.5%",
+        "action": "The consumer membership retailer defended its technical structure despite surrendering its 21-day line during regular hours. Costco reported a strong GAAP earnings-per-share beat in after-hours trading, holding its relative strength line near record highs and setting up a potential multi-week base. Ticker\tCompany Name\tIndustry Focus\tKey Technical Action & Setup\tFundamental & Strategic Catalysts NVDA\tNvidia Corp.\tAI Semiconductors\tNear round-tripping 31.5% Nov 23 gain; testing key moving average\t10-Q filing scrutiny; CEO Capitol Hill testimony CHME\tChime Financial\tPayment Processing\tBroke below $35 buy point & 21-day EMA; forced loss-cut exit\tHigh-P/E multiple expansion collapse CDNA\tCareDx Inc.\tDiagnostic Services\tHeld 21-day & 10-week EMAs on below-average volume; forming handle\tDiagnostic testing growth in transplant health LSCC\tLattice Semiconductor\tSecurity FPGAs\tDefended gap-up gains; forming double-bottom handle near buy point\tProgrammable security chips for data centers COST\tCostco Wholesale\tMega-Cap Retail\tPost-earnings GAAP EPS beat; RS line near highs; base building\tStrong member retention; consistent comp sales. | NVDA: 31.5% ticker: NVDA | company name: Nvidia Corp. | industry focus: AI Semiconductors | key technical action setup: Near round-tripping 31.5% Nov 23 gain; testing key moving average | fundamental strategic catalysts: 10-Q filing scrutiny; CEO Capitol Hill testimony. | CHME: ticker: CHME | company name: Chime Financial | industry focus: Payment Processing | key technical action setup: Broke below $35 buy point & 21-day EMA; forced loss-cut exit | fundamental strategic catalysts: High-P/E multiple expansion collapse. | CDNA: ticker: CDNA | company name: CareDx Inc. | industry focus: Diagnostic Services | key technical action setup: Held 21-day & 10-week EMAs on below-average volume; forming handle | fundamental strategic catalysts: Diagnostic testing growth in transplant health. | LSCC: ticker: LSCC | company name: Lattice Semiconductor | industry focus: Security FPGAs | key technical action setup: Defended gap-up gains; forming double-bottom handle near buy point | fundamental strategic catalysts: Programmable security chips for data centers. | COST: ticker: COST | company name: Costco Wholesale | industry focus: Mega-Cap Retail | key technical action setup: Post-earnings GAAP EPS beat; RS line near highs; base building | fundamental strategic catalysts: Strong member retention; consistent comp sales."
+      }
+    ],
+    "strategy": [
+      {
+        "title": "",
+        "text": "The institutional invalidation of the follow-through day and the breakdown across defensive sector ETFs necessitate an immediate shift to an aggressive capital-preservation posture. Equity portfolio management during confirmed distribution regimes relies on strict position sizing, rapid loss execution, and patience. Systematic execution directives for current market conditions include: 1. Reduce Recommended Equity Exposure: Maintain portfolio invested capital strictly between 20% and 40%. Cash represents the primary defense against systemic market distribution. 2. Respect the 90% FTD Failure Rule: Acknowledge that undercutting the low of a follow-through day (the November 25 close) results in ultimate rally failure 90% of the time. Refrain from initiating aggressive new long positions until a fresh rally attempt generates a valid, volume-backed FTD. 3. Enforce Mandatory Loss Cuts: Execute rapid loss-cutting protocols when breakout stocks fail (e.g., Chime Financial breaking below its 21-day line). Never allow a modest profit or small loss to convert into a major drawdown during \"elevator down\" liquidations. 4. Monitor Constructive Watchlist Candidates: Track resilient relative strength leaders (e.g., CareDx, Lattice Semiconductor, Costco) as prospective candidates for future market cycles, requiring confirmed base breakouts and market stabilization before capital deployment."
+      }
+    ],
+    "sections": [
+      {
+        "number": 1,
+        "title": "Broad Market Index Violations & Technical Invalidation",
+        "kind": "indexes",
+        "items": [
+          {
+            "title": "",
+            "text": "The December 10 session delivered a decisive technical blow to major equity benchmarks, characterized by higher volume selling that triggered confirmed distribution across the exchange floor. The NASDAQ Composite tumbled 3.0%, crossing above the 24,000 level early in the session before reversing lower to close at session lows. Crucially, the NASDAQ undercut both the close of its November 25 session—the session immediately preceding the Thanksgiving holiday that served as the anchor for the recent half-day follow-through day—and the absolute intraday low of the third day of the rally attempt. Institutional technical analysis indicates that when an index undercuts the low of its follow-through day, the rally attempt ultimately fails in approximately 90% of historical instances, signaling a high-probability return to underlying primary downtrends. Broad market indexes suffered equal technical damage, reflecting widespread institutional liquidation across market capitalizations and investment styles:."
+          },
+          {
+            "title": "S&P 500 Index (SPX)",
+            "text": "Dropped 2.9% in a heavy distribution session, extending its decline significantly below its 21-day exponential moving average and approaching its previous market rally lows."
+          },
+          {
+            "title": "Dow Jones Industrial Average (DJIA)",
+            "text": "Plunged nearly 1,600 points in its worst single-session performance in recent months, declining 3.1% and breaking below intermediate support levels."
+          },
+          {
+            "title": "Russell 2000 Index (IWM)",
+            "text": "Retreated 3.0%, completely unwinding its recent reclamation of the 50-day moving average and re-establishing a lower-low sequence."
+          },
+          {
+            "title": "Equal-Weight S&P 500 Index (RSP)",
+            "text": "Experienced a violent breakdown, reversing sharply only days after threatening all-time high territory, underscoring that current market damage is non-confining and extends well beyond mega-cap technology. Market breadth metrics registered their most damaged readings of the current market correction. Decliners overwhelmed advancers by approximately 4-to-1 on the NASDAQ Exchange, while the New York Stock Exchange (NYSE) recorded severe internal deterioration with decliners outpacing advancers by a 5-to-1 to 6-to-1 margin. Index / Benchmark\tSession Change (%)\tKey Technical Level Action\tMarket Breadth Ratio NASDAQ Composite\t-3.0%\tUndercut Nov 25 FTD close & Day 3 rally low; breached 24,000\t~4:1 Negative."
+          },
+          {
+            "title": "S&P 500 (SPX)",
+            "text": "2.9%\tClosed well below 21-day EMA; testing prior rally lows\t~5.5:1 Negative (NYSE) Dow Jones Industrial Average\t-3.1% (-1,600 pts)\tSevere single-session breakdown; key support lost\t~5.5:1 Negative (NYSE)."
+          },
+          {
+            "title": "Russell 2000 (IWM)",
+            "text": "3.0%\tFailed at 50-day moving average; technical structure broken\t~4:1 Negative."
+          },
+          {
+            "title": "Equal-Weight S&P 500 Index (RSP)",
+            "text": "Severe Decline\tFailed near record highs; broad-market distribution\t~5.5:1 Negative (NYSE)."
+          },
+          {
+            "title": "NASDAQ Composite",
+            "text": "-3.0% session change: -3.0% | key technical level action: Undercut Nov 25 FTD close & Day 3 rally low; breached 24,000 | market breadth ratio: ~4:1 Negative."
+          },
+          {
+            "title": "Dow Jones Industrial Average",
+            "text": "-3.1% session change: -3.1% (-1,600 pts) | key technical level action: Severe single-session breakdown; key support lost | market breadth ratio: ~5.5:1 Negative (NYSE)."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Macroeconomic Drivers, Inflation Metrics & Interest Rates",
+        "kind": "macro",
+        "items": [
+          {
+            "title": "",
+            "text": "Macroeconomic catalysts during the session centered on the pre-market release of the November Consumer Price Index (CPI) report. Although headline and core month-over-month figures aligned with consensus expectations, the year-over-year Core CPI printed at 2.9%. This reading marked the highest year-over-year core inflation level in over twelve months, squashing market hopes for a rapid cooling in underlying price pressures despite recent declines in retail gasoline prices. The stubborn core inflation metric triggered a secondary, \"day-two\" negative reaction to recent Federal Reserve interest rate guidance. Investors digested the reality that sticky service and shelter inflation will constrain the Federal Reserve's capacity to deliver aggressive monetary easing. Intermarket pricing across fixed income and commodities reflected this hawkish policy backdrop:."
+          },
+          {
+            "title": "10-Year Treasury Yield",
+            "text": "The benchmark 10-year Treasury yield held firm at approximately 4.92%, maintaining upward pressure on discount rates and equity valuation multiples."
+          },
+          {
+            "title": "Crude Oil Futures",
+            "text": "Energy prices exhibited muted price action, drifting slightly lower but failing to relieve broader macro margin concerns for consumer-facing industries."
+          },
+          {
+            "title": "Inflation Dynamics",
+            "text": "The persistence of 2.9% year-over-year core CPI highlighted that disinflation progress has stalled, leaving equity markets vulnerable to elevated real yields and constrained central bank support."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Sector ETF Rotations & Safe-Haven Liquidations",
+        "kind": "sectors",
+        "items": [
+          {
+            "title": "",
+            "text": "A defining characteristic of the December 10 sell-off was the transformation from a localized technology correction into a comprehensive, cross-sector liquidation. While semiconductor and software equities led the initial downward thrust, previous defensive safe havens experienced severe profit-taking, indicating that institutional funds are de-risking indiscriminately. Sector ETF price action across growth and defensive categories revealed systemic market pressure:."
+          },
+          {
+            "title": "Semiconductor ETF (SMH)",
+            "text": "Plunged 5.0% in an outside-day downside reversal, as hardware and chip capital equipment stocks extended their established downward trends under heavy institutional selling."
+          },
+          {
+            "title": "Software ETF (IGV)",
+            "text": "Rebounded modestly intraday relative to chips but still closed down 3.5%, marking a critical technical breakdown for enterprise software architecture."
+          },
+          {
+            "title": "Cybersecurity ETF (BUG)",
+            "text": "Retreated to its 10-day moving average. Although the group has displayed superior relative strength following recent National Security Agency (NSA) quantum encryption warnings, recent gap-up breakouts undercut buy points, inflicting losses on late momentum buyers."
+          },
+          {
+            "title": "Healthcare ETF (XLV)",
+            "text": "Dropped over 2.0% in a direct test of its 50-day moving average. XLV had previously served as a primary capital destination during initial AI capital expenditure liquidation, but broad market selling forced profit-taking across medical devices and services."
+          },
+          {
+            "title": "Consumer Staples ETF (XLP)",
+            "text": "Recorded its fourth to fifth consecutive down session, pulling back sharply from record high levels set the prior week."
+          },
+          {
+            "title": "Insurance ETF (KIE)",
+            "text": "Experienced severe price erosion, breaking down from multi-month highs and confirming that traditional non-tech safe havens offer no structural immunity during broad institutional liquidations."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Individual Stock Technical Setups & Fundamental Growth",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "",
+            "text": "Evaluating single-stock chart structures during market liquidations provides critical insights into institutional order flow. High-beta growth leaders experienced severe price compression, while select medical services and specialty semiconductor firms established constructive bases that warrant close monitoring for prospective market turnarounds. High-Beta Growth & Tech Distortions."
+          },
+          {
+            "title": "Nvidia (NVDA)",
+            "text": "The AI hardware anchor closed near session lows, perilously close to round-tripping its entire 31.5% breakout gain from November 23. Market sentiment was hampered by scrutiny over its recent 10-Q filing and Capitol Hill testimony by CEO Jensen Huang."
+          },
+          {
+            "title": "Chime Financial (CHME)",
+            "text": "Demonstrating \"escalator up, elevator down\" price mechanics, the high-valuation fintech broke out above $35 and advanced in 10 out of 11 sessions before surrendering nearly two weeks of gains in a single day. The stock sliced below its 21-day exponential moving average, forcing a disciplined exit in model portfolios to preserve capital. Resilient Setups & Base Development."
+          },
+          {
+            "title": "CareDx (CDNA)",
+            "text": "The diagnostic testing provider demonstrated exceptional relative strength, pulling back on below-average volume to test its 21-day line on the daily chart while maintaining support above its 10-week moving average on the weekly frame. CareDx is constructing a prospective handle on a multi-month base, supported by robust clinical adoption in organ transplant monitoring."
+          },
+          {
+            "title": "Lattice Semiconductor (LSCC)",
+            "text": "The specialty chipmaker for data center security gapped up on recent encryption directives and successfully defended those gains during Thursday's sell-off. LSCC manufactures field-programmable gate arrays (FPGAs) that allow data centers to upgrade encryption protocols without replacing physical hardware architecture. The stock is forming a valid double-bottom/handle consolidation near its primary buy point."
+          },
+          {
+            "title": "Costco Wholesale (COST)",
+            "text": "The consumer membership retailer defended its technical structure despite surrendering its 21-day line during regular hours. Costco reported a strong GAAP earnings-per-share beat in after-hours trading, holding its relative strength line near record highs and setting up a potential multi-week base. Ticker\tCompany Name\tIndustry Focus\tKey Technical Action & Setup\tFundamental & Strategic Catalysts NVDA\tNvidia Corp.\tAI Semiconductors\tNear round-tripping 31.5% Nov 23 gain; testing key moving average\t10-Q filing scrutiny; CEO Capitol Hill testimony CHME\tChime Financial\tPayment Processing\tBroke below $35 buy point & 21-day EMA; forced loss-cut exit\tHigh-P/E multiple expansion collapse CDNA\tCareDx Inc.\tDiagnostic Services\tHeld 21-day & 10-week EMAs on below-average volume; forming handle\tDiagnostic testing growth in transplant health LSCC\tLattice Semiconductor\tSecurity FPGAs\tDefended gap-up gains; forming double-bottom handle near buy point\tProgrammable security chips for data centers COST\tCostco Wholesale\tMega-Cap Retail\tPost-earnings GAAP EPS beat; RS line near highs; base building\tStrong member retention; consistent comp sales."
+          },
+          {
+            "title": "NVDA",
+            "text": "31.5% ticker: NVDA | company name: Nvidia Corp. | industry focus: AI Semiconductors | key technical action setup: Near round-tripping 31.5% Nov 23 gain; testing key moving average | fundamental strategic catalysts: 10-Q filing scrutiny; CEO Capitol Hill testimony."
+          },
+          {
+            "title": "CHME",
+            "text": "ticker: CHME | company name: Chime Financial | industry focus: Payment Processing | key technical action setup: Broke below $35 buy point & 21-day EMA; forced loss-cut exit | fundamental strategic catalysts: High-P/E multiple expansion collapse."
+          },
+          {
+            "title": "CDNA",
+            "text": "ticker: CDNA | company name: CareDx Inc. | industry focus: Diagnostic Services | key technical action setup: Held 21-day & 10-week EMAs on below-average volume; forming handle | fundamental strategic catalysts: Diagnostic testing growth in transplant health."
+          },
+          {
+            "title": "LSCC",
+            "text": "ticker: LSCC | company name: Lattice Semiconductor | industry focus: Security FPGAs | key technical action setup: Defended gap-up gains; forming double-bottom handle near buy point | fundamental strategic catalysts: Programmable security chips for data centers."
+          },
+          {
+            "title": "COST",
+            "text": "ticker: COST | company name: Costco Wholesale | industry focus: Mega-Cap Retail | key technical action setup: Post-earnings GAAP EPS beat; RS line near highs; base building | fundamental strategic catalysts: Strong member retention; consistent comp sales."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Portfolio Exposure Rules & Systematic Risk Control",
+        "kind": "strategy",
+        "items": [
+          {
+            "title": "",
+            "text": "The institutional invalidation of the follow-through day and the breakdown across defensive sector ETFs necessitate an immediate shift to an aggressive capital-preservation posture. Equity portfolio management during confirmed distribution regimes relies on strict position sizing, rapid loss execution, and patience. Systematic execution directives for current market conditions include: 1. Reduce Recommended Equity Exposure: Maintain portfolio invested capital strictly between 20% and 40%. Cash represents the primary defense against systemic market distribution. 2. Respect the 90% FTD Failure Rule: Acknowledge that undercutting the low of a follow-through day (the November 25 close) results in ultimate rally failure 90% of the time. Refrain from initiating aggressive new long positions until a fresh rally attempt generates a valid, volume-backed FTD. 3. Enforce Mandatory Loss Cuts: Execute rapid loss-cutting protocols when breakout stocks fail (e.g., Chime Financial breaking below its 21-day line). Never allow a modest profit or small loss to convert into a major drawdown during \"elevator down\" liquidations. 4. Monitor Constructive Watchlist Candidates: Track resilient relative strength leaders (e.g., CareDx, Lattice Semiconductor, Costco) as prospective candidates for future market cycles, requiring confirmed base breakouts and market stabilization before capital deployment."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-09T20:00:00+00:00",
     "header": "Wednesday, December 9, 2026's Report",
     "headline": "The equity markets experienced significant volatility following the Federal Reserve's monetary policy announcement, transforming initial intraday losses into late-day upside reversals across major indexes.",
