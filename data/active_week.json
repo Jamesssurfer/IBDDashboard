@@ -1,5 +1,226 @@
 [
   {
+    "timestamp": "2026-12-11T20:00:00+00:00",
+    "header": "Friday, December 11, 2026's Report",
+    "headline": "The equity markets closed a volatile trading week with a mixed session on Friday, December 11th, highlighted by relative strength in technology benchmarks alongside persistent distribution in broader market components.",
+    "summary": "The equity markets closed a volatile trading week with a mixed session on Friday, December 11th, highlighted by relative strength in technology benchmarks alongside persistent distribution in broader market components. While top-tier tech names propelled a modest snapback in the NASDAQ Composite, equal-weighted indexes and small-cap benchmarks experienced continued intraday selling, reflecting an underlying market structure under technical duress. Navigating this environment requires institutional market participants to separate short-term tactical rallies from confirmed market trend changes by utilizing systematic follow-through day rules, moving average guardrails, and historical market correction analogues.",
+    "indexes": [
+      {
+        "name": "S&P 500 (SPY)",
+        "pct": "+0.25%",
+        "action": "+0.25%\tOff intraday highs; constrained directly beneath the 200-day moving average line. Dow Jones Industrial\t-0.30%\tReversed lower intraday; failing to hold short-term moving average support."
+      },
+      {
+        "name": "Russell 2000 (IWM)",
+        "pct": "0.30%",
+        "action": "0.30%\tUnderperforming small-cap index; retreating below key moving averages."
+      },
+      {
+        "name": "Equal-Weight S&P (RSP)",
+        "pct": "+1.3%",
+        "action": "0.20%\tBroke 50-day line by 2.8% on Thursday; confirms severe underlying breadth decay. The formal market status remains locked in a correction phase following the failure of prior follow-through day (FTD) signals. The initial rally attempt began off the absolute low, established by a massive gap-up session (Day 1 of the rally attempt). Under standard Investor's Business Daily methodology, the low of the rally attempt serves as a hard floor on an intraday basis; undercutting this level invalidates the entire structure and requires establishing a new rally day. Although a follow-through day in spirit occurred during the holiday-shortened Black Friday session—matching historical exceptions made by William O'Neil in 2012 and on Columbus Day when bond markets alter standard volume expectations—and a formal volume-confirmed FTD occurred the following Monday with a subsequent +1.3% gain on Tuesday, both signals were subsequently invalidated. The technical \"line in the sand\"—defined by the natural low close of the Wednesday prior to Thanksgiving—was decisively breached on a closing basis during Thursday's liquidation. Because market volatility has expanded, the minimum percentage gain threshold required to qualify a valid follow-through day currently stands at 1.25% (calculated via a 200-day lookback of positive session daily changes). While Friday's intraday bounce briefly approached FTD territory, the NASDAQ failed to achieve the necessary 1.25% gain by the close. Furthermore, the index's structural position—trading far beneath its declining 21-day exponential moving average and in the lower half of its rally attempt range—renders any unconfirmed snapback highly vulnerable to further chop. RALLY ATTEMPT & FOLLOW-THROUGH DAY EVALUATION PROTOCOL [ Absolute Low / Wednesday Close ] <-- Hard Line in the Sand (Breached Dec 10) | +--> Intraday Undercut --> Invalidates Signal on Closing Basis | [ Follow-Through Day Threshold ] --> 1.25% Gain Required (Volatility-Adjusted) | +--> Failure to Reach Threshold + Sub-21-Day Position = No Action The 200-day moving average line on the S&P 500 represents the premier institutional line of demarcation. Large institution managers utilize the 200-day line as their primary benchmark; trading below it establishes a defensive, negative regime, whereas reclaiming it shifts the environment to positive territory."
+      },
+      {
+        "name": "NASDAQ Composite",
+        "pct": "+1.05%",
+        "action": "+1.05% benchmark index: NASDAQ Composite | friday session performance: +1.05% | key technical level structural context: Leading upside; remaining below 21-day EMA and 200-day SMA guardrails."
+      },
+      {
+        "name": "Dow Jones Industrial",
+        "pct": "-0.30%",
+        "action": "-0.30% benchmark index: Dow Jones Industrial | friday session performance: -0.30% | key technical level structural context: Reversed lower intraday; failing to hold short-term moving average support."
+      },
+      {
+        "name": "[ Absolute Low / Wednesday Close ]",
+        "pct": "",
+        "action": "benchmark index: [ Absolute Low / Wednesday Close ] | friday session performance: <-- Hard Line in the Sand (Breached Dec 10)."
+      },
+      {
+        "name": "[ Follow-Through Day Threshold ]",
+        "pct": "1.25%",
+        "action": "1.25% benchmark index: [ Follow-Through Day Threshold ] | friday session performance: --> 1.25% Gain Required (Volatility-Adjusted)."
+      }
+    ],
+    "macro": [
+      {
+        "title": "",
+        "text": "Market sentiment continues to digest the Federal Reserve's latest policy stance. The Federal Open Market Committee demonstrated unanimous backing for a disciplined focus on returning inflation to its 2% target. Financial markets have rapidly priced in additional interest rate hikes in Fed Funds futures contracts for January and subsequent meetings. While short-term equity markets reacted negatively to hawkish rate expectations, elevated interest rates execute a crucial long-term balancing function for the broader bull market. Over the past 18 months, mega-cap technology corporations engaged in an escalating capital expenditure arms race surrounding artificial intelligence infrastructure, with annual spending projections rising rapidly from $10 billion to $30 billion and upwards of $50 billion. Higher borrowing costs restrict easy access to fixed-income capital markets, forcing corporate management teams to moderate hyper-aggressive capital expenditure plans. By curbing speculative valuation expansion and moderating capital deployment, monetary policy tightening effectively prevents an unsustainable asset bubble, extending the durability of the overarching secular bull market cycle. FED RATE HIKES --> Higher Fixed-Income Borrowing Costs -> Moderated AI Capital Expenditure ($10B -> $30B -> $50B) -> Deflates Valuation Bubbles & Extends Secular Bull Market In addition to interest rate dynamics, macro energy movements provided sector-specific relief. A sharp decline in crude oil prices spurred a major 7% single-session rally in the U.S. Global Jets ETF (JETS), demonstrating how input cost reductions directly stimulate transportation equities even amidst broader market consolidation."
+      }
+    ],
+    "sectors": [],
+    "stocks": [
+      {
+        "ticker": "META",
+        "tickers": [
+          "META",
+          "NVDA",
+          "GOOGL",
+          "LSCC",
+          "MSFT",
+          "PSMT"
+        ],
+        "company": "",
+        "pct": "9%",
+        "action": "While broad market indexes remain constrained, specific equities outside of vulnerable mega-cap hardware plays are developing constructive technical bases and relative strength characteristics. 4.1. Meta Platforms (META) — Reclaiming Moving Average Resistance As institutional capital rotates out of mega-cap technology leaders under structural distribution—such as Nvidia (NVDA), which exhibits severe chart damage, and Google (GOOGL)—capital is flowing selectively into Meta Platforms. Meta has closed back above its 50-day moving average line, offering a prospective tactical trade setup. To manage risk effectively in a volatile market environment, position exits should utilize a staggered stop-loss discipline rather than a single liquidation threshold. Execution Parameter\tTechnical Level / Price Trigger\tRisk Management Objective Primary Entry Zone\tReclaim of 50-day Moving Average Line\tCapitalize on mega-cap rotation out of damaged AI leaders. Staggered Stop 1\tSession Low of Entry Day\tTrims position early if immediate intraday reversal occurs. Staggered Stop 2\tBreach of 50-day Moving Average Line\tReduces exposure upon loss of intermediate support. Staggered Stop 3\tLow of Prior Session (Dec 10 Low)\tFinal liquidation threshold to prevent major capital drawdown. 4.2. Lattice Semiconductor (LSCC) — Blue Dot Relative Strength & Cyclical Turnaround Lattice Semiconductor registered a powerful 9% single-session advance, accompanied by an IBD \"Blue Dot\" indicator signaling that its Relative Strength (RS) line achieved a new high while the stock remains inside a broader consolidation base. Examining LSCC on a 20x logarithmic earnings scale reveals a classic cyclical turnaround profile. The stock's fundamental earnings curve displays a sharp upward slope following a cyclical trough. LSCC's chart pattern—characterized by extensive left-side base work followed by a rapid right-side ascent—mirrors the historical precedent established by Microsoft (MSFT) during its first major base breakout in 1990. Because right-side V-shaped base ascents carry elevated volatility, capital allocation should be restricted to small 1% to 2% pilot position sizes, utilizing recent swing lows as strict stop-loss points. 4.3. PriceSmart (PSMT) — Non-AI Consumer Growth & Earnings Trajectory PriceSmart represents a defensive, non-AI growth business model breaking out of a consolidated base structure. Operating a warehouse club retail model in international markets—reminiscent of William O'Neil's historical analysis of Price Company and Warren Buffett's investment in Costco—PSMT exhibits steady, consistent earnings trajectory on a 20x log scale. While PSMT does not possess the explosive earnings slope of high-beta technology turnarounds, its low-volatility price action offers a stable trade entry, utilizing the breakout session low as a rigid risk control level."
+      }
+    ],
+    "strategy": [
+      {
+        "title": "",
+        "text": "A primary cognitive vulnerability facing investors during market corrections is recency bias—the tendency to expect every pullback to mirror rapid V-shaped recoveries such as the April 2025 rebound or the swift tariff-tantrum rally. Historical market analysis reveals that major corrections during secular bull markets more frequently involve extended sideways consolidation and rotational chop beneath declining moving averages. The market environment of 1994–1995 provides a high-probability historical analogue for the current market structure. Occurring in the midst of the major 1982–2000 technology expansion, the 1994 correction featured a sharp initial breakdown below the 200-day moving average line, followed by weak rally attempts toward the 21-day line and repeated failures beneath a declining 50-day moving average line. HISTORICAL ANALOGUE: THE 1994-1995 CORRECTION SEQUENCE [ Phase 1 ] Breakdown through 200-Day SMA during Major Tech Expansion | [ Phase 2 ] Failed Rally Attempts beneath Declining 50-Day Moving Average | [ Phase 3 ] Multiple Undercuts & Shakeouts around 200-Day Line (Chop & Slop) | [ Phase 4 ] 200-Day Line Reclaimed + Trend Change Checklist Satisfied | [ Phase 5 ] Launch of Multi-Year Secular Bull Market (1995-2000 Expansion) During the 1994 structure, the market experienced repeated undercut-and-rally sequences, temporarily reclaiming the 200-day line before suffering secondary breakdowns that shook out unprepared traders. Investors who insisted on aggressive capital deployment while indexes remained below their 200-day line suffered severe capital depletion. Conversely, institutional traders who waited for the index to establish a valid trend change checklist—closing above the 200-day line, holding daily lows above the line, and maintaining three consecutive positive sessions above the 200-day line—preserved capital to participate fully in the historic 1995–2000 bull market."
+      },
+      {
+        "title": "",
+        "text": "To eliminate emotional bias during market correction phases, institutional managers rely on quantitative technical indicators to measure market health and dictate portfolio position-sizing rules. 5.1. Webbonacci, Webby RSI, and Bob Marley ATR Metrics A multi-tiered indicator suite provides clear diagnostic feedback on current market trends:."
+      },
+      {
+        "title": "Webbonacci Moving Average Alignment",
+        "text": "Utilizes Fibonacci-sequenced exponential moving averages (3, 5, 8, 13, 21) to calculate structural alignment scores. While healthy bull market regimes lock at maximum reading (+45), the NASDAQ Composite currently registers a weak +4 score, reflecting severe short-term trend decay."
+      },
+      {
+        "title": "Webby RSI (ATR Distance from 21-Day EMA)",
+        "text": "Measures the distance between daily session lows and the 21-day EMA in Average True Range (ATR) units. The indicator currently displays a \"wall of burnt orange\"—signifying that session highs remain suppressed below the 21-day line—warning of potential volatility spikes."
+      },
+      {
+        "title": "Bob Marley Off-High Pullback Metric",
+        "text": "Tracks pullback depth in ATRs relative to all-time highs. Normal, orderly pullbacks hold within 4.5 ATRs (the green zone). The current market correction has broken through normal support bands, increasing structural vulnerability."
+      },
+      {
+        "title": "50-Day Regression Channel",
+        "text": "Evaluates price deviation from the 50-day line of best fit (\"Home Base\"). The S&P 500 currently trades near -1 standard deviation, requiring a minimum of three consecutive days above +1 standard deviation to confirm structural recovery. 5.2. Trend Change Checklist & Position-Sizing Rules To preserve capital until broad market conditions improve, portfolio managers must enforce strict governance rules based on moving average thresholds: PORTFOLIO EXPOSURE SPEED LIMITS [ Sub-200-Day SMA ] --> SPEED LIMIT: 0% to 10% Exposure (Cash Preservation / Defense) [ Sub-50-Day SMA ] --> SPEED LIMIT: 10% to 25% Exposure (Small Pilot Positions) [ Above 21-Day EMA ] --> SPEED LIMIT: 25% to 50% Exposure (Incremental Scaling) [ Trend Checklist ] --> SPEED LIMIT: 100% Exposure (Full Capital Deployment) 1. Underneath the 200-Day Moving Average Line: Restrict overall portfolio exposure to cash or minimal pilot positions (0% to 10%). Focus exclusively on capital preservation and defense. 2. Underneath the 50-Day Moving Average Line: Limit position sizing to 1% or 2% tracking allocations across diversified, non-correlated industry groups (e.g., retail, aerospace/travel, healthcare). 3. Execution of Webby's Trend Change Checklist: Delay full institutional capital deployment until the S&P 500 satisfies all three checklist criteria: A closing price above the 200-day moving average line. A daily session low above the 200-day line accompanied by a positive daily close. Three consecutive trading sessions maintaining daily lows above the 200-day line with positive closes. By adhering to objective technical guardrails, conducting bar-by-bar historical studies of past market cycles (such as 1994–1995 and 1998), and maintaining curated watchlists of relative strength leaders, market participants ensure they remain protected during corrective phases and fully prepared to capitalize on the next confirmed bull market expansion."
+      },
+      {
+        "title": "[ Sub-50-Day SMA ]",
+        "text": "10% --> SPEED LIMIT: 10% to 25% Exposure (Small Pilot Positions)."
+      }
+    ],
+    "sections": [
+      {
+        "number": 1,
+        "title": "Broad Index Dynamics & Technical Line in the Sand",
+        "kind": "indexes",
+        "items": [
+          {
+            "title": "",
+            "text": "The major benchmark indexes exhibited sharp internal divergence during the Friday session. The NASDAQ Composite led performance on the upside, gaining over 1.0% as select mega-cap technology names attracted capital. In contrast, the S&P 500 surrendered earlier intraday highs to finish with a modest gain of 0.25%. Small-cap equities and industrial benchmarks faced ongoing selling pressure, with both the Dow Jones Industrial Average and the Russell 2000 reversing lower to close down 0.3%. A critical indicator of market breadth under performance emerged in the S&P 500 Equal-Weight Index (RSP). Following a severe 2.8% distribution breakdown below its 50-day moving average line on Thursday—a single-day decline reminiscent of systemic liquidation days—the RSP dropped an additional 0.2% on Friday. This persistent underperformance by the average stock underscores that recent index advances remain narrowly concentrated rather than broad-based. Benchmark Index\tFriday Session Performance\tKey Technical Level & Structural Context NASDAQ Composite\t+1.05%\tLeading upside; remaining below 21-day EMA and 200-day SMA guardrails."
+          },
+          {
+            "title": "S&P 500 (SPY)",
+            "text": "+0.25%\tOff intraday highs; constrained directly beneath the 200-day moving average line. Dow Jones Industrial\t-0.30%\tReversed lower intraday; failing to hold short-term moving average support."
+          },
+          {
+            "title": "Russell 2000 (IWM)",
+            "text": "0.30%\tUnderperforming small-cap index; retreating below key moving averages."
+          },
+          {
+            "title": "Equal-Weight S&P (RSP)",
+            "text": "0.20%\tBroke 50-day line by 2.8% on Thursday; confirms severe underlying breadth decay. The formal market status remains locked in a correction phase following the failure of prior follow-through day (FTD) signals. The initial rally attempt began off the absolute low, established by a massive gap-up session (Day 1 of the rally attempt). Under standard Investor's Business Daily methodology, the low of the rally attempt serves as a hard floor on an intraday basis; undercutting this level invalidates the entire structure and requires establishing a new rally day. Although a follow-through day in spirit occurred during the holiday-shortened Black Friday session—matching historical exceptions made by William O'Neil in 2012 and on Columbus Day when bond markets alter standard volume expectations—and a formal volume-confirmed FTD occurred the following Monday with a subsequent +1.3% gain on Tuesday, both signals were subsequently invalidated. The technical \"line in the sand\"—defined by the natural low close of the Wednesday prior to Thanksgiving—was decisively breached on a closing basis during Thursday's liquidation. Because market volatility has expanded, the minimum percentage gain threshold required to qualify a valid follow-through day currently stands at 1.25% (calculated via a 200-day lookback of positive session daily changes). While Friday's intraday bounce briefly approached FTD territory, the NASDAQ failed to achieve the necessary 1.25% gain by the close. Furthermore, the index's structural position—trading far beneath its declining 21-day exponential moving average and in the lower half of its rally attempt range—renders any unconfirmed snapback highly vulnerable to further chop. RALLY ATTEMPT & FOLLOW-THROUGH DAY EVALUATION PROTOCOL [ Absolute Low / Wednesday Close ] <-- Hard Line in the Sand (Breached Dec 10) | +--> Intraday Undercut --> Invalidates Signal on Closing Basis | [ Follow-Through Day Threshold ] --> 1.25% Gain Required (Volatility-Adjusted) | +--> Failure to Reach Threshold + Sub-21-Day Position = No Action The 200-day moving average line on the S&P 500 represents the premier institutional line of demarcation. Large institution managers utilize the 200-day line as their primary benchmark; trading below it establishes a defensive, negative regime, whereas reclaiming it shifts the environment to positive territory."
+          },
+          {
+            "title": "NASDAQ Composite",
+            "text": "+1.05% benchmark index: NASDAQ Composite | friday session performance: +1.05% | key technical level structural context: Leading upside; remaining below 21-day EMA and 200-day SMA guardrails."
+          },
+          {
+            "title": "Dow Jones Industrial",
+            "text": "-0.30% benchmark index: Dow Jones Industrial | friday session performance: -0.30% | key technical level structural context: Reversed lower intraday; failing to hold short-term moving average support."
+          },
+          {
+            "title": "[ Absolute Low / Wednesday Close ]",
+            "text": "benchmark index: [ Absolute Low / Wednesday Close ] | friday session performance: <-- Hard Line in the Sand (Breached Dec 10)."
+          },
+          {
+            "title": "[ Follow-Through Day Threshold ]",
+            "text": "1.25% benchmark index: [ Follow-Through Day Threshold ] | friday session performance: --> 1.25% Gain Required (Volatility-Adjusted)."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Macroeconomic Catalysts, Federal Reserve Policy, and Valuation Mechanics",
+        "kind": "macro",
+        "items": [
+          {
+            "title": "",
+            "text": "Market sentiment continues to digest the Federal Reserve's latest policy stance. The Federal Open Market Committee demonstrated unanimous backing for a disciplined focus on returning inflation to its 2% target. Financial markets have rapidly priced in additional interest rate hikes in Fed Funds futures contracts for January and subsequent meetings. While short-term equity markets reacted negatively to hawkish rate expectations, elevated interest rates execute a crucial long-term balancing function for the broader bull market. Over the past 18 months, mega-cap technology corporations engaged in an escalating capital expenditure arms race surrounding artificial intelligence infrastructure, with annual spending projections rising rapidly from $10 billion to $30 billion and upwards of $50 billion. Higher borrowing costs restrict easy access to fixed-income capital markets, forcing corporate management teams to moderate hyper-aggressive capital expenditure plans. By curbing speculative valuation expansion and moderating capital deployment, monetary policy tightening effectively prevents an unsustainable asset bubble, extending the durability of the overarching secular bull market cycle. FED RATE HIKES --> Higher Fixed-Income Borrowing Costs -> Moderated AI Capital Expenditure ($10B -> $30B -> $50B) -> Deflates Valuation Bubbles & Extends Secular Bull Market In addition to interest rate dynamics, macro energy movements provided sector-specific relief. A sharp decline in crude oil prices spurred a major 7% single-session rally in the U.S. Global Jets ETF (JETS), demonstrating how input cost reductions directly stimulate transportation equities even amidst broader market consolidation."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Historical Precedents: The 1994–1995 Correction vs. Recency Bias",
+        "kind": "strategy",
+        "items": [
+          {
+            "title": "",
+            "text": "A primary cognitive vulnerability facing investors during market corrections is recency bias—the tendency to expect every pullback to mirror rapid V-shaped recoveries such as the April 2025 rebound or the swift tariff-tantrum rally. Historical market analysis reveals that major corrections during secular bull markets more frequently involve extended sideways consolidation and rotational chop beneath declining moving averages. The market environment of 1994–1995 provides a high-probability historical analogue for the current market structure. Occurring in the midst of the major 1982–2000 technology expansion, the 1994 correction featured a sharp initial breakdown below the 200-day moving average line, followed by weak rally attempts toward the 21-day line and repeated failures beneath a declining 50-day moving average line. HISTORICAL ANALOGUE: THE 1994-1995 CORRECTION SEQUENCE [ Phase 1 ] Breakdown through 200-Day SMA during Major Tech Expansion | [ Phase 2 ] Failed Rally Attempts beneath Declining 50-Day Moving Average | [ Phase 3 ] Multiple Undercuts & Shakeouts around 200-Day Line (Chop & Slop) | [ Phase 4 ] 200-Day Line Reclaimed + Trend Change Checklist Satisfied | [ Phase 5 ] Launch of Multi-Year Secular Bull Market (1995-2000 Expansion) During the 1994 structure, the market experienced repeated undercut-and-rally sequences, temporarily reclaiming the 200-day line before suffering secondary breakdowns that shook out unprepared traders. Investors who insisted on aggressive capital deployment while indexes remained below their 200-day line suffered severe capital depletion. Conversely, institutional traders who waited for the index to establish a valid trend change checklist—closing above the 200-day line, holding daily lows above the line, and maintaining three consecutive positive sessions above the 200-day line—preserved capital to participate fully in the historic 1995–2000 bull market."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Individual Equity Analyses & Strategic Execution",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "",
+            "text": "While broad market indexes remain constrained, specific equities outside of vulnerable mega-cap hardware plays are developing constructive technical bases and relative strength characteristics. 4.1. Meta Platforms (META) — Reclaiming Moving Average Resistance As institutional capital rotates out of mega-cap technology leaders under structural distribution—such as Nvidia (NVDA), which exhibits severe chart damage, and Google (GOOGL)—capital is flowing selectively into Meta Platforms. Meta has closed back above its 50-day moving average line, offering a prospective tactical trade setup. To manage risk effectively in a volatile market environment, position exits should utilize a staggered stop-loss discipline rather than a single liquidation threshold. Execution Parameter\tTechnical Level / Price Trigger\tRisk Management Objective Primary Entry Zone\tReclaim of 50-day Moving Average Line\tCapitalize on mega-cap rotation out of damaged AI leaders. Staggered Stop 1\tSession Low of Entry Day\tTrims position early if immediate intraday reversal occurs. Staggered Stop 2\tBreach of 50-day Moving Average Line\tReduces exposure upon loss of intermediate support. Staggered Stop 3\tLow of Prior Session (Dec 10 Low)\tFinal liquidation threshold to prevent major capital drawdown. 4.2. Lattice Semiconductor (LSCC) — Blue Dot Relative Strength & Cyclical Turnaround Lattice Semiconductor registered a powerful 9% single-session advance, accompanied by an IBD \"Blue Dot\" indicator signaling that its Relative Strength (RS) line achieved a new high while the stock remains inside a broader consolidation base. Examining LSCC on a 20x logarithmic earnings scale reveals a classic cyclical turnaround profile. The stock's fundamental earnings curve displays a sharp upward slope following a cyclical trough. LSCC's chart pattern—characterized by extensive left-side base work followed by a rapid right-side ascent—mirrors the historical precedent established by Microsoft (MSFT) during its first major base breakout in 1990. Because right-side V-shaped base ascents carry elevated volatility, capital allocation should be restricted to small 1% to 2% pilot position sizes, utilizing recent swing lows as strict stop-loss points. 4.3. PriceSmart (PSMT) — Non-AI Consumer Growth & Earnings Trajectory PriceSmart represents a defensive, non-AI growth business model breaking out of a consolidated base structure. Operating a warehouse club retail model in international markets—reminiscent of William O'Neil's historical analysis of Price Company and Warren Buffett's investment in Costco—PSMT exhibits steady, consistent earnings trajectory on a 20x log scale. While PSMT does not possess the explosive earnings slope of high-beta technology turnarounds, its low-volatility price action offers a stable trade entry, utilizing the breakout session low as a rigid risk control level."
+          },
+          {
+            "title": "Execution Parameter",
+            "text": "Technical Level / Price Trigger | Risk Management Objective."
+          },
+          {
+            "title": "Primary Entry Zone",
+            "text": "Reclaim of 50-day Moving Average Line | Capitalize on mega-cap rotation out of damaged AI leaders."
+          },
+          {
+            "title": "Staggered Stop 1",
+            "text": "Session Low of Entry Day | Trims position early if immediate intraday reversal occurs."
+          },
+          {
+            "title": "Staggered Stop 2",
+            "text": "Breach of 50-day Moving Average Line | Reduces exposure upon loss of intermediate support."
+          },
+          {
+            "title": "Staggered Stop 3",
+            "text": "Low of Prior Session (Dec 10 Low) | Final liquidation threshold to prevent major capital drawdown."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Technical Indicator Toolkit & Portfolio Governance",
+        "kind": "strategy",
+        "items": [
+          {
+            "title": "",
+            "text": "To eliminate emotional bias during market correction phases, institutional managers rely on quantitative technical indicators to measure market health and dictate portfolio position-sizing rules. 5.1. Webbonacci, Webby RSI, and Bob Marley ATR Metrics A multi-tiered indicator suite provides clear diagnostic feedback on current market trends:."
+          },
+          {
+            "title": "Webbonacci Moving Average Alignment",
+            "text": "Utilizes Fibonacci-sequenced exponential moving averages (3, 5, 8, 13, 21) to calculate structural alignment scores. While healthy bull market regimes lock at maximum reading (+45), the NASDAQ Composite currently registers a weak +4 score, reflecting severe short-term trend decay."
+          },
+          {
+            "title": "Webby RSI (ATR Distance from 21-Day EMA)",
+            "text": "Measures the distance between daily session lows and the 21-day EMA in Average True Range (ATR) units. The indicator currently displays a \"wall of burnt orange\"—signifying that session highs remain suppressed below the 21-day line—warning of potential volatility spikes."
+          },
+          {
+            "title": "Bob Marley Off-High Pullback Metric",
+            "text": "Tracks pullback depth in ATRs relative to all-time highs. Normal, orderly pullbacks hold within 4.5 ATRs (the green zone). The current market correction has broken through normal support bands, increasing structural vulnerability."
+          },
+          {
+            "title": "50-Day Regression Channel",
+            "text": "Evaluates price deviation from the 50-day line of best fit (\"Home Base\"). The S&P 500 currently trades near -1 standard deviation, requiring a minimum of three consecutive days above +1 standard deviation to confirm structural recovery. 5.2. Trend Change Checklist & Position-Sizing Rules To preserve capital until broad market conditions improve, portfolio managers must enforce strict governance rules based on moving average thresholds: PORTFOLIO EXPOSURE SPEED LIMITS [ Sub-200-Day SMA ] --> SPEED LIMIT: 0% to 10% Exposure (Cash Preservation / Defense) [ Sub-50-Day SMA ] --> SPEED LIMIT: 10% to 25% Exposure (Small Pilot Positions) [ Above 21-Day EMA ] --> SPEED LIMIT: 25% to 50% Exposure (Incremental Scaling) [ Trend Checklist ] --> SPEED LIMIT: 100% Exposure (Full Capital Deployment) 1. Underneath the 200-Day Moving Average Line: Restrict overall portfolio exposure to cash or minimal pilot positions (0% to 10%). Focus exclusively on capital preservation and defense. 2. Underneath the 50-Day Moving Average Line: Limit position sizing to 1% or 2% tracking allocations across diversified, non-correlated industry groups (e.g., retail, aerospace/travel, healthcare). 3. Execution of Webby's Trend Change Checklist: Delay full institutional capital deployment until the S&P 500 satisfies all three checklist criteria: A closing price above the 200-day moving average line. A daily session low above the 200-day line accompanied by a positive daily close. Three consecutive trading sessions maintaining daily lows above the 200-day line with positive closes. By adhering to objective technical guardrails, conducting bar-by-bar historical studies of past market cycles (such as 1994–1995 and 1998), and maintaining curated watchlists of relative strength leaders, market participants ensure they remain protected during corrective phases and fully prepared to capitalize on the next confirmed bull market expansion."
+          },
+          {
+            "title": "[ Sub-50-Day SMA ]",
+            "text": "10% --> SPEED LIMIT: 10% to 25% Exposure (Small Pilot Positions)."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-10T20:00:00+00:00",
     "header": "Thursday, December 10, 2026's Report",
     "headline": "The global equity landscape experienced severe distribution during the December 10 session, marked by synchronized, high-volume selling across major market benchmarks, the technical invalidation of the recent follow-through day (FTD) rally attempt, and a systemic breakdown that extended beyond growth tech into heretofore resilient defensive safe havens.",
@@ -1262,448 +1483,6 @@
           {
             "title": "Support Breach (21-day / 200-day)",
             "text": "10% Proactively trim exposure by ~10% (100 bps cut); raise defensive cash reserves."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T20:00:00+00:00",
-    "header": "Friday, December 4, 2026's Report",
-    "headline": "Equity markets experienced severe late-week selling pressure as a sharp drawdown in mega-cap technology and artificial intelligence equities dragged major benchmarks lower.",
-    "summary": "Equity markets experienced severe late-week selling pressure as a sharp drawdown in mega-cap technology and artificial intelligence equities dragged major benchmarks lower. According to technical analysis from Investor's Business Daily, the session highlighted a stark divergence between market-cap weighted indexes heavily influenced by mega-cap technology and the average stock across broader industry groups. While benchmark indexes breached key short-term moving average lines, underlying market breadth and individual sector setups continue to display constructive relative strength.",
-    "indexes": [
-      {
-        "name": "NASDAQ 100 (QQQ)",
-        "pct": "2.60%",
-        "action": "2.60%\tHeavy selling in mega-cap AI & semiconductor names."
-      },
-      {
-        "name": "S&P 500 Index (SPX / SPY)",
-        "pct": "-0.80%",
-        "action": "1.50%\tClosed back below 200-day moving average line Dow Jones Industrial Average\t-0.80%\tModerate pullback; outperforming tech benchmarks."
-      },
-      {
-        "name": "Russell 2000 (RUT)",
-        "pct": "0.20%",
-        "action": "0.20%\tStrong relative stability; small caps holding up."
-      },
-      {
-        "name": "Equal-Weight S&P 500 (RSP)",
-        "pct": "",
-        "action": "Moderate Pullback\t21-day EMA above 50-day; holding above 200-day."
-      },
-      {
-        "name": "Equal-Weight Tech ETF (RSPT)",
-        "pct": "",
-        "action": "Stable\tHolding above 21-day and 200-day moving averages."
-      },
-      {
-        "name": "Equal-Weight 1000 ETF (EQAL)",
-        "pct": "0%",
-        "action": "Bouncing\tDouble-bottom pattern forming below 200-day line An analysis of market breadth using the Invesco S&P 500 Equal Weight ETF (RSP) reveals that the average stock remains structurally sound. Unlike the market-cap weighted S&P 500, RSP maintains a healthy moving average configuration where its 21-day EMA trades above its 50-day simple moving average line, with daily lows holding above the 21-day line for multiple sessions. The equal-weighted ETF only breached its 200-day line for a single session during peak market panic. Similarly, the Equal-Weight Technology ETF (RSPT) remains above both its 21-day and 200-day moving average lines, demonstrating that technology distribution is concentrated in mega-cap leaders rather than broad tech constituents. A key technical metric evaluated by Investor's Business Daily is William O'Neil's daily closing range concept. The closing range measures where an index or stock closes within its daily high-low span, calculated on a scale from 0% (closing at the absolute low) to 100% (closing at the absolute high). On a down (pink/red) candle, an accumulation-quality close requires a closing range of 40% or higher. During the Thursday session, the NASDAQ Composite closed with a weak 26% closing range, indicating that institutional buyers did not step in to support the market into the close."
-      },
-      {
-        "name": "NASDAQ Composite",
-        "pct": "-2.40%",
-        "action": "-2.40% index etf benchmark: NASDAQ Composite | session return: -2.40% (-2.37%) | key technical structure moving average status: High stuck beneath 21-day EMA; tech distribution."
-      },
-      {
-        "name": "Dow Jones Industrial Average",
-        "pct": "-0.80%",
-        "action": "-0.80% index etf benchmark: Dow Jones Industrial Average | session return: -0.80% | key technical structure moving average status: Moderate pullback; outperforming tech benchmarks."
-      },
-      {
-        "name": "Regression Channels",
-        "pct": "",
-        "action": "50-day and 34-day linear regression channels measured from the October 6th peak show that the broad market remains in a well-defined downtrend, periodically mean-reverting toward its central \"Home Base\" regression line."
-      },
-      {
-        "name": "50% Retracement Boundaries",
-        "pct": "",
-        "action": "Retracement calculations from the November 20th low to the subsequent rally high show the S&P 500 and NASDAQ Composite maintaining positions in the \"Northern Hemisphere\" (above the 70.7% retracement level)."
-      },
-      {
-        "name": "Webbonacci Moving Average Alignment",
-        "pct": "",
-        "action": "Standardized Fibonacci-spaced moving averages (3, 5, 8, 13, and 21-day) reveal a tangled, broken structure in market-cap weighted indexes, whereas the Equal-Weight S&P 500 (RSP) displays a classic stacked \"rainbow\" alignment (3 > 5 > 8 > 13) indicative of emerging trend strength."
-      },
-      {
-        "name": "Webby RSI & Bob Marley Off-High Indicators",
-        "pct": "",
-        "action": "The Webby RSI measures daily lows relative to the 21-day EMA in Average True Range (ATR) offsets, tracking the transition from \"burnt orange\" distribution to a \"wall of blue\" support. Simultaneously, the Bob Marley Off-High Indicator monitors pullback depth in ATRs; recent market drawdowns exceeded normal character thresholds (2 to 3.5 ATRs) to penetrate the 4 to 8 ATR yellow-to-red risk zone."
-      }
-    ],
-    "macro": [
-      {
-        "title": "",
-        "text": "Macroeconomic expectations and intermarket liquidity flows continue to exert significant influence over equity valuations. Institutional investors are currently recalibrating portfolios ahead of upcoming Federal Reserve monetary policy decisions. Futures markets indicate widespread expectation of a 25 basis point (0.25%) interest rate hike at the upcoming Federal Open Market Committee (FOMC) meeting. With official mandates targeting 2% long-term inflation, central bank officials are expected to proceed with policy tightening to preserve credibility. Because a quarter-point rate increase is fully discounted by market participants, equity markets are primarily focused on forward guidance regarding future rate trajectories and liquidity conditions. Concurrently, severe volatility in cryptocurrency markets has created collateral selling pressure across equities. The iShares Bitcoin Trust ETF (IBIT) dropped 7% on Thursday following an 11% decline on Wednesday, registering an 18.6% weekly plunge. Historical analysis of Grayscale Bitcoin Trust (GBTC) long-term monthly charts demonstrates that crypto assets routinely undergo deep cyclical corrections, frequently targeting major technical support magnets such as the $14 level. Asset / Intermarket Proxy\tPeriod Performance\tMacroeconomic & Liquidity Impact Mechanism Federal Reserve Target Rate\t+25 bps Expected\tCentral bank tightening to enforce 2% inflation target iShares Bitcoin Trust (IBIT)\t-18.60% Weekly\tSevere drawdown triggering margin call liquidations."
-      },
-      {
-        "title": "Grayscale Bitcoin Trust (GBTC)",
-        "text": "Historical Study\tCyclical drawdowns targeting $14 support magnet Model-Book Growth Stocks\tHistorical Study\tAverage post-peak drawdown of 72% across market cycles Accelerated liquidations in cryptocurrency holdings force leveraged market participants to meet margin calls by selling liquid equity positions. Significantly, despite the severe unwinding in crypto assets, technology indexes did not break down to new lows, revealing underlying institutional absorption. Historical studies of market-leading \"model-book\" growth stocks conducted by Investor's Business Daily reveal that after reaching major cyclical tops, leading growth equities experience an average top-to-bottom drawdown of 72%. A prominent example is SanDisk (SNDK), which underwent a classic 70%+ post-peak correction. Recognizing these multi-year structural drawdowns prevents growth investors from prematurely attempting to buy declining market leaders before complete price stabilization occurs."
-      },
-      {
-        "title": "Federal Reserve Target Rate",
-        "text": "2% asset intermarket proxy: Federal Reserve Target Rate | period performance: +25 bps Expected | macroeconomic liquidity impact mechanism: Central bank tightening to enforce 2% inflation target."
-      },
-      {
-        "title": "iShares Bitcoin Trust (IBIT)",
-        "text": "-18.60% asset intermarket proxy: iShares Bitcoin Trust (IBIT) | period performance: -18.60% Weekly | macroeconomic liquidity impact mechanism: Severe drawdown triggering margin call liquidations."
-      },
-      {
-        "title": "Model-Book Growth Stocks",
-        "text": "72% asset intermarket proxy: Model-Book Growth Stocks | period performance: Historical Study | macroeconomic liquidity impact mechanism: Average post-peak drawdown of 72% across market cycles."
-      }
-    ],
-    "sectors": [
-      {
-        "name": "",
-        "tickers": [],
-        "pct": "",
-        "action": "While major technology benchmarks face selling pressure, capital is actively rotating into defensive growth, healthcare, construction, and select software equities displaying strong relative strength. Sector ETF tracking highlights significant strength in cybersecurity and medical groups:."
-      },
-      {
-        "name": "Cybersecurity ETF (BUG)",
-        "tickers": [
-          "BUG"
-        ],
-        "pct": "",
-        "action": "Outperforming broader tech ETFs (such as XLK and SMH) by avoiding drag from mega-cap semiconductor holdings, expanding out of a structural consolidation."
-      },
-      {
-        "name": "Leisure & Entertainment ETF (PEJ)",
-        "tickers": [
-          "PEJ"
-        ],
-        "pct": "",
-        "action": "Successfully tested its rising 50-day simple moving average line during broader index pullbacks, demonstrating resilient consumer spending."
-      },
-      {
-        "name": "Healthcare ETFs (IBB / RPH)",
-        "tickers": [
-          "IBB",
-          "RPH"
-        ],
-        "pct": "+1.47%",
-        "action": "The Equal-Weight Healthcare ETF (RPH) advanced 1.47% during a session where the NASDAQ fell over 2%, breaking a declining tops trendline to signal active institutional accumulation. Featured Equity / Ticker\tSector\tTechnical Pattern\tFundamental Catalyst & Setup Parameters."
-      },
-      {
-        "name": "Anthropic (ANT)",
-        "tickers": [
-          "ANT"
-        ],
-        "pct": "+4%",
-        "action": "AI / Technology\tIPO Base Breakout\tDefended $83 IPO price; +4% reversal off -7.9% low."
-      },
-      {
-        "name": "Tutor Perini (TPC)",
-        "tickers": [
-          "TPC"
-        ],
-        "pct": "",
-        "action": "Construction / Build\tCup-with-Handle\tRS Blue Dot; improving quarterly EPS; target $100."
-      },
-      {
-        "name": "JFrog (FROG)",
-        "tickers": [
-          "FROG"
-        ],
-        "pct": "9.5%",
-        "action": "Software / Infrastructure\tHigh-ATR Base\t9.5% ATR; 40-week SMA support; weekly high closes."
-      },
-      {
-        "name": "Anthropic (ANT)",
-        "tickers": [
-          "ANT"
-        ],
-        "pct": "+4.0%",
-        "action": "Anthropic represents a premier market leader in the artificial intelligence sector, demonstrating powerful positive divergence during broad tech liquidations. During Thursday's session, ANT reversed off an intraday low of -7.9% to close up +4.0% on the day, forming an outside-day upside reversal. ANT successfully defended its standard pivot point (the high of its first trading day) and its $83 IPO offering price. In IPO technical analysis—originating from studies of Google's 2004 debut—the IPO offering price serves as a crucial line in the sand; trading above it maintains positive institutional posture, whereas dropping below puts initial investors underwater. Although ANT's initial base was shorter and deeper than a classic 10-day, 10-15% shallow IPO base, its powerful price recovery signals prime leadership status within the AI space."
-      },
-      {
-        "name": "Tutor Perini (TPC)",
-        "tickers": [
-          "TPC"
-        ],
-        "pct": "",
-        "action": "Tutor Perini operates within the building and construction sector, benefiting from institutional capital flows into infrastructure equities. The stock constructed a classic cup-with-handle base and logged an IBD \"Blue Dot\" indicator, which highlights instances where a stock's Relative Strength line reaches a new 52-week high while the stock is still consolidating inside its base prior to a price breakout. TPC completed an intraday upside reversal off its 21-day EMA line, offering an actionable entry using the session low as a risk stop as it approaches the psychological $100 price level."
-      },
-      {
-        "name": "JFrog (FROG)",
-        "tickers": [
-          "FROG"
-        ],
-        "pct": "9.5%",
-        "action": "JFrog is a software vendor demonstrating strong positive divergence by trending upward while broad technology benchmarks tested fresh lows. FROG has maintained strong weekly closing ranges near session highs while finding technical support at its 40-week moving average line (equivalent to a 200-day line). However, FROG possesses an Average True Range (ATR) of 9.5% to 10.0%, indicating extreme daily volatility. This elevated ATR necessitates strict position-sizing controls to accommodate potential wide price swings."
-      }
-    ],
-    "stocks": [],
-    "strategy": [
-      {
-        "title": "",
-        "text": "Evaluating market cycles requires a disciplined framework combining trend-change rules with historical rally precedents. The current market action continues to operate within the context of a confirmed Follow-Through Day (FTD) sequence that began around the Thanksgiving holiday period. Investor's Business Daily tracking identifies the ultimate market low on November 20th as \"Day Zero\" of the rally attempt, followed by a gap-up \"Day One.\" The market generated a \"Follow-Through Day in Spirit\" on Black Friday. Although Black Friday's shortened session prevented total volume from exceeding the prior session's level, historical precedents establish that William O'Neil accepted lower-volume follow-through days during holiday sessions, such as Black Friday in 2012 and Columbus Day sessions over prior cycles."
-      },
-      {
-        "title": "Follow-Through Day (FTD)",
-        "text": "Rule\tMarket Application & Technical Benchmark Day Zero Benchmark\tUltimate low established on November 20th Day One Initial Bounce\tFirst gap-up session initiating the rally attempt count FTD in Spirit\tBlack Friday session (acceptable lower-volume holiday exception) Subsequent Follow-Through Days\tAdditional 1%+ gains within 25 sessions confirming accumulation Critical Line in the Sand\tWednesday pre-Thanksgiving close; a close below invalidates FTD count The primary technical boundary protecting the rally attempt is the closing price of the session prior to the Black Friday follow-through day (the Wednesday pre-Thanksgiving close). Under Investor's Business Daily rules, a closing violation below this natural low invalidates the follow-through day and resets the rally attempt count to zero. Despite late-week selling, major indexes remain comfortably above this critical threshold. To confirm a sustainable market uptrend, Investor's Business Daily utilizes a three-step Trend Change Checklist:."
-      },
-      {
-        "title": "Day Zero Benchmark",
-        "text": "follow through day ftd rule: Day Zero Benchmark | market application technical benchmark: Ultimate low established on November 20th."
-      },
-      {
-        "title": "Day One Initial Bounce",
-        "text": "follow through day ftd rule: Day One Initial Bounce | market application technical benchmark: First gap-up session initiating the rally attempt count."
-      },
-      {
-        "title": "FTD in Spirit",
-        "text": "follow through day ftd rule: FTD in Spirit | market application technical benchmark: Black Friday session (acceptable lower-volume holiday exception)."
-      },
-      {
-        "title": "Subsequent Follow-Through Days",
-        "text": "1% follow through day ftd rule: Subsequent Follow-Through Days | market application technical benchmark: Additional 1%+ gains within 25 sessions confirming accumulation."
-      },
-      {
-        "title": "Critical Line in the Sand",
-        "text": "follow through day ftd rule: Critical Line in the Sand | market application technical benchmark: Wednesday pre-Thanksgiving close; a close below invalidates FTD count."
-      },
-      {
-        "title": "",
-        "text": "Navigating a correction requires rigorous portfolio management protocols, systematic screening routines, and alignment between trading execution and personal risk tolerance. To manage high-volatility growth equities, position sizing must be calibrated directly to ATR metrics:."
-      },
-      {
-        "title": "Asset Volatility Profile (ATR)",
-        "text": "Target Position Size\tRisk Management Rationale Low Volatility (ATR < 3%)\t5.0% - 10.0%\tStandard institutional growth allocation Moderate Volatility (ATR 3% - 6%)\t3.0% - 5.0%\tBalanced growth exposure with moderate stop levels High Volatility (ATR 7% - 10%+)\t1.0% - 3.0%\tReduced exposure to absorb 25%+ gap volatility Investor's Business Daily recommends a disciplined weekend screening routine to identify emerging market leaders: 1. Filter the stock universe for equities trading above $10 per share, positioned above both their 50-day and 200-day simple moving average lines. 2. Enforce liquidity thresholds requiring a minimum daily dollar volume of $20 million (scaling up to $75 million+ for institutional liquidity). 3. Apply a secondary sort based on weekly price percentage change, composite ratings, and 3-month or 12-month relative strength to identify positive price divergence. 4. Focus screening on stocks that established higher lows during period index drawdowns, following historical precedents established by America Online (AOL) and Charles Schwab (SCHW) during the 1998 market bottom. Finally, long-term market success depends on trader psychology and self-awareness, as detailed in Senior Market Strategist Mike Webster's framework. Investors must avoid attempting to rigidly imitate legendary traders like William O'Neil, instead tailoring execution to match personal risk limits and operational capacity. While institutional investors may manage 20 or more small positions, O'Neil's core guideline of concentrating capital into 5 to 8 high-conviction market leaders remains the optimal strategy for individual investors seeking to maximize returns while maintaining strict control over portfolio risk."
-      },
-      {
-        "title": "Low Volatility (ATR < 3%)",
-        "text": "5.0% 5.0% - 10.0% | Standard institutional growth allocation."
-      },
-      {
-        "title": "Moderate Volatility (ATR 3% - 6%)",
-        "text": "3.0% 3.0% - 5.0% | Balanced growth exposure with moderate stop levels."
-      },
-      {
-        "title": "High Volatility (ATR 7% - 10%+)",
-        "text": "1.0% 1.0% - 3.0% | Reduced exposure to absorb 25%+ gap volatility."
-      }
-    ],
-    "sections": [
-      {
-        "number": 1,
-        "title": "Broad Market Index Performance & Technical Action",
-        "kind": "indexes",
-        "items": [
-          {
-            "title": "",
-            "text": "The late-week trading session brought significant technical distribution to market-cap weighted technology benchmarks while small-cap and equal-weighted indexes exhibited notable relative stability. The contrast between top-heavy capitalization indexes and broader market participation underlines the localized nature of the current technology sell-off. The NASDAQ Composite bore the brunt of the downside pressure, dropping 2.4% (2.37%) on the session as heavy selling in semiconductor and AI hardware names accelerated. This decline left the NASDAQ's daily high stuck underneath its 21-day exponential moving average line. The tech-heavy NASDAQ 100 suffered an even steeper decline, falling 2.6%. The S&P 500 dropped 1.5%, closing back below its critical 200-day moving average line on a weekly candle close. Conversely, small-cap and large-cap equal-weighted indexes demonstrated resilient market breadth. The Russell 2000 small-cap index slipped just 0.2%, while the Dow Jones Industrial Average fell 0.8%. Index / ETF Benchmark\tSession Return\tKey Technical Structure & Moving Average Status NASDAQ Composite\t-2.40% (-2.37%)\tHigh stuck beneath 21-day EMA; tech distribution."
-          },
-          {
-            "title": "NASDAQ 100 (QQQ)",
-            "text": "2.60%\tHeavy selling in mega-cap AI & semiconductor names."
-          },
-          {
-            "title": "S&P 500 Index (SPX / SPY)",
-            "text": "1.50%\tClosed back below 200-day moving average line Dow Jones Industrial Average\t-0.80%\tModerate pullback; outperforming tech benchmarks."
-          },
-          {
-            "title": "Russell 2000 (RUT)",
-            "text": "0.20%\tStrong relative stability; small caps holding up."
-          },
-          {
-            "title": "Equal-Weight S&P 500 (RSP)",
-            "text": "Moderate Pullback\t21-day EMA above 50-day; holding above 200-day."
-          },
-          {
-            "title": "Equal-Weight Tech ETF (RSPT)",
-            "text": "Stable\tHolding above 21-day and 200-day moving averages."
-          },
-          {
-            "title": "Equal-Weight 1000 ETF (EQAL)",
-            "text": "Bouncing\tDouble-bottom pattern forming below 200-day line An analysis of market breadth using the Invesco S&P 500 Equal Weight ETF (RSP) reveals that the average stock remains structurally sound. Unlike the market-cap weighted S&P 500, RSP maintains a healthy moving average configuration where its 21-day EMA trades above its 50-day simple moving average line, with daily lows holding above the 21-day line for multiple sessions. The equal-weighted ETF only breached its 200-day line for a single session during peak market panic. Similarly, the Equal-Weight Technology ETF (RSPT) remains above both its 21-day and 200-day moving average lines, demonstrating that technology distribution is concentrated in mega-cap leaders rather than broad tech constituents. A key technical metric evaluated by Investor's Business Daily is William O'Neil's daily closing range concept. The closing range measures where an index or stock closes within its daily high-low span, calculated on a scale from 0% (closing at the absolute low) to 100% (closing at the absolute high). On a down (pink/red) candle, an accumulation-quality close requires a closing range of 40% or higher. During the Thursday session, the NASDAQ Composite closed with a weak 26% closing range, indicating that institutional buyers did not step in to support the market into the close."
-          },
-          {
-            "title": "NASDAQ Composite",
-            "text": "-2.40% index etf benchmark: NASDAQ Composite | session return: -2.40% (-2.37%) | key technical structure moving average status: High stuck beneath 21-day EMA; tech distribution."
-          },
-          {
-            "title": "Dow Jones Industrial Average",
-            "text": "-0.80% index etf benchmark: Dow Jones Industrial Average | session return: -0.80% | key technical structure moving average status: Moderate pullback; outperforming tech benchmarks."
-          }
-        ]
-      },
-      {
-        "number": 2,
-        "title": "Market Precedents, Follow-Through Day Mechanics & Technical Indicators",
-        "kind": "strategy",
-        "items": [
-          {
-            "title": "",
-            "text": "Evaluating market cycles requires a disciplined framework combining trend-change rules with historical rally precedents. The current market action continues to operate within the context of a confirmed Follow-Through Day (FTD) sequence that began around the Thanksgiving holiday period. Investor's Business Daily tracking identifies the ultimate market low on November 20th as \"Day Zero\" of the rally attempt, followed by a gap-up \"Day One.\" The market generated a \"Follow-Through Day in Spirit\" on Black Friday. Although Black Friday's shortened session prevented total volume from exceeding the prior session's level, historical precedents establish that William O'Neil accepted lower-volume follow-through days during holiday sessions, such as Black Friday in 2012 and Columbus Day sessions over prior cycles."
-          },
-          {
-            "title": "Follow-Through Day (FTD)",
-            "text": "Rule\tMarket Application & Technical Benchmark Day Zero Benchmark\tUltimate low established on November 20th Day One Initial Bounce\tFirst gap-up session initiating the rally attempt count FTD in Spirit\tBlack Friday session (acceptable lower-volume holiday exception) Subsequent Follow-Through Days\tAdditional 1%+ gains within 25 sessions confirming accumulation Critical Line in the Sand\tWednesday pre-Thanksgiving close; a close below invalidates FTD count The primary technical boundary protecting the rally attempt is the closing price of the session prior to the Black Friday follow-through day (the Wednesday pre-Thanksgiving close). Under Investor's Business Daily rules, a closing violation below this natural low invalidates the follow-through day and resets the rally attempt count to zero. Despite late-week selling, major indexes remain comfortably above this critical threshold. To confirm a sustainable market uptrend, Investor's Business Daily utilizes a three-step Trend Change Checklist:."
-          },
-          {
-            "title": "Day Zero Benchmark",
-            "text": "follow through day ftd rule: Day Zero Benchmark | market application technical benchmark: Ultimate low established on November 20th."
-          },
-          {
-            "title": "Day One Initial Bounce",
-            "text": "follow through day ftd rule: Day One Initial Bounce | market application technical benchmark: First gap-up session initiating the rally attempt count."
-          },
-          {
-            "title": "FTD in Spirit",
-            "text": "follow through day ftd rule: FTD in Spirit | market application technical benchmark: Black Friday session (acceptable lower-volume holiday exception)."
-          },
-          {
-            "title": "Subsequent Follow-Through Days",
-            "text": "1% follow through day ftd rule: Subsequent Follow-Through Days | market application technical benchmark: Additional 1%+ gains within 25 sessions confirming accumulation."
-          },
-          {
-            "title": "Critical Line in the Sand",
-            "text": "follow through day ftd rule: Critical Line in the Sand | market application technical benchmark: Wednesday pre-Thanksgiving close; a close below invalidates FTD count."
-          }
-        ]
-      },
-      {
-        "number": 1,
-        "title": "The index must achieve a daily close above its key moving average line (specifically the 21-day EMA).",
-        "kind": "indexes",
-        "items": []
-      },
-      {
-        "number": 2,
-        "title": "The index must log an intraday daily low above the moving average while closing positive on the day.",
-        "kind": "indexes",
-        "items": []
-      },
-      {
-        "number": 3,
-        "title": "The index daily low must remain above the moving average for at least three consecutive trading sessions while closing positive.",
-        "kind": "indexes",
-        "items": [
-          {
-            "title": "",
-            "text": "Additional technical indicators provide complementary analytical context:."
-          },
-          {
-            "title": "Regression Channels",
-            "text": "50-day and 34-day linear regression channels measured from the October 6th peak show that the broad market remains in a well-defined downtrend, periodically mean-reverting toward its central \"Home Base\" regression line."
-          },
-          {
-            "title": "50% Retracement Boundaries",
-            "text": "Retracement calculations from the November 20th low to the subsequent rally high show the S&P 500 and NASDAQ Composite maintaining positions in the \"Northern Hemisphere\" (above the 70.7% retracement level)."
-          },
-          {
-            "title": "Webbonacci Moving Average Alignment",
-            "text": "Standardized Fibonacci-spaced moving averages (3, 5, 8, 13, and 21-day) reveal a tangled, broken structure in market-cap weighted indexes, whereas the Equal-Weight S&P 500 (RSP) displays a classic stacked \"rainbow\" alignment (3 > 5 > 8 > 13) indicative of emerging trend strength."
-          },
-          {
-            "title": "Webby RSI & Bob Marley Off-High Indicators",
-            "text": "The Webby RSI measures daily lows relative to the 21-day EMA in Average True Range (ATR) offsets, tracking the transition from \"burnt orange\" distribution to a \"wall of blue\" support. Simultaneously, the Bob Marley Off-High Indicator monitors pullback depth in ATRs; recent market drawdowns exceeded normal character thresholds (2 to 3.5 ATRs) to penetrate the 4 to 8 ATR yellow-to-red risk zone."
-          }
-        ]
-      },
-      {
-        "number": 3,
-        "title": "Macroeconomic Pressures, Crypto Unraveling & Model-Book Drawdowns",
-        "kind": "macro",
-        "items": [
-          {
-            "title": "",
-            "text": "Macroeconomic expectations and intermarket liquidity flows continue to exert significant influence over equity valuations. Institutional investors are currently recalibrating portfolios ahead of upcoming Federal Reserve monetary policy decisions. Futures markets indicate widespread expectation of a 25 basis point (0.25%) interest rate hike at the upcoming Federal Open Market Committee (FOMC) meeting. With official mandates targeting 2% long-term inflation, central bank officials are expected to proceed with policy tightening to preserve credibility. Because a quarter-point rate increase is fully discounted by market participants, equity markets are primarily focused on forward guidance regarding future rate trajectories and liquidity conditions. Concurrently, severe volatility in cryptocurrency markets has created collateral selling pressure across equities. The iShares Bitcoin Trust ETF (IBIT) dropped 7% on Thursday following an 11% decline on Wednesday, registering an 18.6% weekly plunge. Historical analysis of Grayscale Bitcoin Trust (GBTC) long-term monthly charts demonstrates that crypto assets routinely undergo deep cyclical corrections, frequently targeting major technical support magnets such as the $14 level. Asset / Intermarket Proxy\tPeriod Performance\tMacroeconomic & Liquidity Impact Mechanism Federal Reserve Target Rate\t+25 bps Expected\tCentral bank tightening to enforce 2% inflation target iShares Bitcoin Trust (IBIT)\t-18.60% Weekly\tSevere drawdown triggering margin call liquidations."
-          },
-          {
-            "title": "Grayscale Bitcoin Trust (GBTC)",
-            "text": "Historical Study\tCyclical drawdowns targeting $14 support magnet Model-Book Growth Stocks\tHistorical Study\tAverage post-peak drawdown of 72% across market cycles Accelerated liquidations in cryptocurrency holdings force leveraged market participants to meet margin calls by selling liquid equity positions. Significantly, despite the severe unwinding in crypto assets, technology indexes did not break down to new lows, revealing underlying institutional absorption. Historical studies of market-leading \"model-book\" growth stocks conducted by Investor's Business Daily reveal that after reaching major cyclical tops, leading growth equities experience an average top-to-bottom drawdown of 72%. A prominent example is SanDisk (SNDK), which underwent a classic 70%+ post-peak correction. Recognizing these multi-year structural drawdowns prevents growth investors from prematurely attempting to buy declining market leaders before complete price stabilization occurs."
-          },
-          {
-            "title": "Federal Reserve Target Rate",
-            "text": "2% asset intermarket proxy: Federal Reserve Target Rate | period performance: +25 bps Expected | macroeconomic liquidity impact mechanism: Central bank tightening to enforce 2% inflation target."
-          },
-          {
-            "title": "iShares Bitcoin Trust (IBIT)",
-            "text": "-18.60% asset intermarket proxy: iShares Bitcoin Trust (IBIT) | period performance: -18.60% Weekly | macroeconomic liquidity impact mechanism: Severe drawdown triggering margin call liquidations."
-          },
-          {
-            "title": "Model-Book Growth Stocks",
-            "text": "72% asset intermarket proxy: Model-Book Growth Stocks | period performance: Historical Study | macroeconomic liquidity impact mechanism: Average post-peak drawdown of 72% across market cycles."
-          }
-        ]
-      },
-      {
-        "number": 4,
-        "title": "Sector Rotations & Individual Stock Setup Analysis",
-        "kind": "sectors",
-        "items": [
-          {
-            "title": "",
-            "text": "While major technology benchmarks face selling pressure, capital is actively rotating into defensive growth, healthcare, construction, and select software equities displaying strong relative strength. Sector ETF tracking highlights significant strength in cybersecurity and medical groups:."
-          },
-          {
-            "title": "Cybersecurity ETF (BUG)",
-            "text": "Outperforming broader tech ETFs (such as XLK and SMH) by avoiding drag from mega-cap semiconductor holdings, expanding out of a structural consolidation."
-          },
-          {
-            "title": "Leisure & Entertainment ETF (PEJ)",
-            "text": "Successfully tested its rising 50-day simple moving average line during broader index pullbacks, demonstrating resilient consumer spending."
-          },
-          {
-            "title": "Healthcare ETFs (IBB / RPH)",
-            "text": "The Equal-Weight Healthcare ETF (RPH) advanced 1.47% during a session where the NASDAQ fell over 2%, breaking a declining tops trendline to signal active institutional accumulation. Featured Equity / Ticker\tSector\tTechnical Pattern\tFundamental Catalyst & Setup Parameters."
-          },
-          {
-            "title": "Anthropic (ANT)",
-            "text": "AI / Technology\tIPO Base Breakout\tDefended $83 IPO price; +4% reversal off -7.9% low."
-          },
-          {
-            "title": "Tutor Perini (TPC)",
-            "text": "Construction / Build\tCup-with-Handle\tRS Blue Dot; improving quarterly EPS; target $100."
-          },
-          {
-            "title": "JFrog (FROG)",
-            "text": "Software / Infrastructure\tHigh-ATR Base\t9.5% ATR; 40-week SMA support; weekly high closes."
-          },
-          {
-            "title": "Anthropic (ANT)",
-            "text": "Anthropic represents a premier market leader in the artificial intelligence sector, demonstrating powerful positive divergence during broad tech liquidations. During Thursday's session, ANT reversed off an intraday low of -7.9% to close up +4.0% on the day, forming an outside-day upside reversal. ANT successfully defended its standard pivot point (the high of its first trading day) and its $83 IPO offering price. In IPO technical analysis—originating from studies of Google's 2004 debut—the IPO offering price serves as a crucial line in the sand; trading above it maintains positive institutional posture, whereas dropping below puts initial investors underwater. Although ANT's initial base was shorter and deeper than a classic 10-day, 10-15% shallow IPO base, its powerful price recovery signals prime leadership status within the AI space."
-          },
-          {
-            "title": "Tutor Perini (TPC)",
-            "text": "Tutor Perini operates within the building and construction sector, benefiting from institutional capital flows into infrastructure equities. The stock constructed a classic cup-with-handle base and logged an IBD \"Blue Dot\" indicator, which highlights instances where a stock's Relative Strength line reaches a new 52-week high while the stock is still consolidating inside its base prior to a price breakout. TPC completed an intraday upside reversal off its 21-day EMA line, offering an actionable entry using the session low as a risk stop as it approaches the psychological $100 price level."
-          },
-          {
-            "title": "JFrog (FROG)",
-            "text": "JFrog is a software vendor demonstrating strong positive divergence by trending upward while broad technology benchmarks tested fresh lows. FROG has maintained strong weekly closing ranges near session highs while finding technical support at its 40-week moving average line (equivalent to a 200-day line). However, FROG possesses an Average True Range (ATR) of 9.5% to 10.0%, indicating extreme daily volatility. This elevated ATR necessitates strict position-sizing controls to accommodate potential wide price swings."
-          }
-        ]
-      },
-      {
-        "number": 5,
-        "title": "Portfolio Strategy, Screening Protocols & Trader Psychology",
-        "kind": "strategy",
-        "items": [
-          {
-            "title": "",
-            "text": "Navigating a correction requires rigorous portfolio management protocols, systematic screening routines, and alignment between trading execution and personal risk tolerance. To manage high-volatility growth equities, position sizing must be calibrated directly to ATR metrics:."
-          },
-          {
-            "title": "Asset Volatility Profile (ATR)",
-            "text": "Target Position Size\tRisk Management Rationale Low Volatility (ATR < 3%)\t5.0% - 10.0%\tStandard institutional growth allocation Moderate Volatility (ATR 3% - 6%)\t3.0% - 5.0%\tBalanced growth exposure with moderate stop levels High Volatility (ATR 7% - 10%+)\t1.0% - 3.0%\tReduced exposure to absorb 25%+ gap volatility Investor's Business Daily recommends a disciplined weekend screening routine to identify emerging market leaders: 1. Filter the stock universe for equities trading above $10 per share, positioned above both their 50-day and 200-day simple moving average lines. 2. Enforce liquidity thresholds requiring a minimum daily dollar volume of $20 million (scaling up to $75 million+ for institutional liquidity). 3. Apply a secondary sort based on weekly price percentage change, composite ratings, and 3-month or 12-month relative strength to identify positive price divergence. 4. Focus screening on stocks that established higher lows during period index drawdowns, following historical precedents established by America Online (AOL) and Charles Schwab (SCHW) during the 1998 market bottom. Finally, long-term market success depends on trader psychology and self-awareness, as detailed in Senior Market Strategist Mike Webster's framework. Investors must avoid attempting to rigidly imitate legendary traders like William O'Neil, instead tailoring execution to match personal risk limits and operational capacity. While institutional investors may manage 20 or more small positions, O'Neil's core guideline of concentrating capital into 5 to 8 high-conviction market leaders remains the optimal strategy for individual investors seeking to maximize returns while maintaining strict control over portfolio risk."
-          },
-          {
-            "title": "Low Volatility (ATR < 3%)",
-            "text": "5.0% 5.0% - 10.0% | Standard institutional growth allocation."
-          },
-          {
-            "title": "Moderate Volatility (ATR 3% - 6%)",
-            "text": "3.0% 3.0% - 5.0% | Balanced growth exposure with moderate stop levels."
-          },
-          {
-            "title": "High Volatility (ATR 7% - 10%+)",
-            "text": "1.0% 1.0% - 3.0% | Reduced exposure to absorb 25%+ gap volatility."
           }
         ]
       }
