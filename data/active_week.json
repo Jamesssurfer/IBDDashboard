@@ -1,5 +1,295 @@
 [
   {
+    "timestamp": "2026-12-14T20:00:00+00:00",
+    "header": "Monday, December 14, 2026's Report",
+    "headline": "The equity market experienced a severe intraday downside reversal during the December 14 session, as promising morning gains evaporated into broad-based selling across all major benchmark indexes.",
+    "summary": "The equity market experienced a severe intraday downside reversal during the December 14 session, as promising morning gains evaporated into broad-based selling across all major benchmark indexes. Despite an energetic opening that pushed technology benchmarks higher by more than one percent, institutional distribution quickly overwhelmed buyers, pushing indexes to close near the absolute bottom of their daily ranges. This deterioration underscores a market environment where technical distribution is accumulating faster than buyers can construct support, threatening the integrity of recent rally signals and requiring tight portfolio risk controls.",
+    "indexes": [
+      {
+        "name": "NASDAQ Composite",
+        "pct": "1.4%",
+        "action": "The tech-heavy composite staged an impressive early advance, surging up to 1.4% during morning trading. However, intense selling pressure reversed the index downward by 2.6 percentage points intraday, leaving the composite with a loss of 1.2% by the closing bell. This reversal followed a sharp sell-off on Thursday and a sluggish bounce attempt on Friday, signaling that buyers lack the conviction to push prices above key technical overhead."
+      },
+      {
+        "name": "S&P 500",
+        "pct": "-1.2%",
+        "action": "The benchmark index lost 1.2% on the session, closing in the bottom portion of its daily price range. The weak close confirmed that selling was not isolated to high-beta technology shares but extended broadly across large-cap equities."
+      },
+      {
+        "name": "Dow Jones Industrial Average",
+        "pct": "-1.0%",
+        "action": "Blue-chip stocks slipped 1.0%, extending their ongoing multi-session losing streak. The Dow encountered firm technical resistance directly at its 50-day moving average line after briefly reclaiming its 21-day exponential moving average, driving prices back down toward the critical November 20 rally lows."
+      },
+      {
+        "name": "Russell 2000 (IWM)",
+        "pct": "-0.7%",
+        "action": "Small-cap equities fell 0.7% on the day. The index continues to trade underneath key moving average overhead, with both its 50-day and 200-day moving average lines acting as formidable resistance zones."
+      },
+      {
+        "name": "Equal-Weight S&P 500 (RSP)",
+        "pct": "+1.4%",
+        "action": "Providing a clearer picture of the average S&P 500 component, the equal-weighted ETF undercut its recent swing lows established around the 50-day moving average line. RSP pulled back directly to test its 200-day moving average line, illustrating widespread internal weakness across non-mega-cap equities. An evaluation of price and volume performance across major equity benchmarks highlights the uniform nature of Monday's selling pressure: Market Index / Benchmark\tIntraday High / Early Move\tDaily Closing Performance\tPrimary Technical Status & Moving Average Levels NASDAQ Composite\tUp +1.4% (Morning)\tDown -1.2%\tDownside reversal; fails below recent overhead resistance S&P 500\tEarly positive momentum\tDown -1.2%\tCloses in bottom range; broad large-cap distribution Dow Jones Industrial Average\tBrief advance above 21-day EMA\tDown -1.0%\tRejected at 50-day SMA; approaching Nov 20 rally low."
+      }
+    ],
+    "macro": [
+      {
+        "title": "",
+        "text": "Intermarket dynamics reveal significant dislocations between fixed income yields and equity sector performance. Typically, a decline in benchmark Treasury yields provides relief to interest-rate-sensitive equities and smaller capitalization businesses by lowering debt refinancing costs. However, current market behavior demonstrates a breakdown in standard macroeconomic correlations. The correlation between falling 10-year Treasury yields and small-cap outperformance is failing to hold. Investors cannot buy small caps simply because yields retreat; equity price action must independently earn capital allocation. As tracked by the 10-Year Treasury Yield (TNX), bond yields have edged lower, yet small-cap equities represented by the Russell 2000 have failed to capitalize on the lower rate environment. This divergence highlights that equity market weakness is driven primarily by risk aversion and earnings uncertainty rather than pure interest rate friction. Furthermore, intraday price patterns serve as a key barometer for overall market health. Healthy bull market regimes are traditionally defined by weak morning opens followed by persistent institutional accumulation that produces strong afternoon closes. Conversely, the current regime is defined by strong morning opens that collapse into weak closing range readings—a classic signature of systematic distribution where institutional sellers use early liquidity to reduce risk. Analytically, market mechanics can be conceptualized as a balanced scale. When negative technical developments—such as moving average breakdowns, failed breakout attempts, and high-volume distribution days—accumulate on one side of the scale, they require an equal weight of positive technical breakouts and volume-backed follow-through days to restore equilibrium. In the present tape, positive counterweights are entirely absent, tipping the market scale firmly toward downside risk."
+      }
+    ],
+    "sectors": [
+      {
+        "name": "",
+        "tickers": [],
+        "pct": "",
+        "action": "Sector performance across the market confirms that capital liquidations are widespread, affecting growth, cyclical, and defensive groups alike. An examination of equal-weighted technology and non-tech sectors illustrates that market weakness extends far beyond headline mega-cap equities."
+      },
+      {
+        "name": "Technology Equal-Weight (RSPT) vs. Cap-Weighted (XLK)",
+        "tickers": [
+          "RSPT",
+          "XLK"
+        ],
+        "pct": "",
+        "action": "While market-cap weighted technology metrics like XLK are heavily distorted by top-tier Magnificent Seven holdings, the Equal-Weight Technology ETF (RSPT) exhibits severe technical damage. The breakdown in RSPT confirms that software and semiconductor distribution is broad-based across small- and mid-cap technology firms rather than localized to a few mega-caps."
+      },
+      {
+        "name": "Defensive Sector Failure (XLU & XLP)",
+        "tickers": [
+          "XLU",
+          "XLP"
+        ],
+        "pct": "",
+        "action": "Capital is failing to find a persistent haven even in traditional defensive plays. The Utilities Sector SPDR (XLU) managed a minor gain on Monday but remains trapped in a steep downward trend after breaking below its 50-day moving average line late last week. Similarly, Consumer Staples (XLP) registered negligible buying interest, indicating that institutional capital is migrating into cash rather than rotating defensively into high-yield equities."
+      },
+      {
+        "name": "Biotech & Medical Pressure (XBI, IBB, XLV)",
+        "tickers": [],
+        "pct": "",
+        "action": "Industry ETFs covering biotechnology and healthcare—including XBI, IBB, and XLV—failed to hold recent bounce attempts. Pockets of strength within medical equipment and pharmaceuticals have dissolved as underlying sector breadth weakens."
+      },
+      {
+        "name": "Commercial Banking vs. Financial Exchanges",
+        "tickers": [],
+        "pct": "",
+        "action": "Commercial banking institutions suffered severe losses on the session. While select specialized financials, such as market exchange operators, demonstrated localized relative strength in prior sessions, overall financial sector breadth is deteriorating."
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "BJRI",
+        "tickers": [
+          "BJRI"
+        ],
+        "company": "BJ's Restaurants",
+        "pct": "4.0%",
+        "action": "BJ's Restaurants staged a notable upside reversal during Monday's session, advancing more than 4.0% against a hostile broader market backdrop. | Technical Architecture: The stock found precise technical support at its 21-day exponential moving average line and its 10-week moving average line while remaining well above its 50-day simple moving average. BJRI's Relative Strength (RS) line spiked sharply higher, approaching its prior technical peak of 74. Although the stock remains 13.6% below its absolute high, its ability to reverse upward on a day of broad market distribution signals strong institutional sponsorship within the retail restaurant space. | Fundamental & Strategic Context: BJRI represents a top-tier consumer retail execution story. While market conditions prohibit immediate position entry, its technical resilience places it at the top of focus watchlists for potential long setups upon market confirmation."
+      },
+      {
+        "ticker": "BIIB",
+        "tickers": [
+          "BIIB"
+        ],
+        "company": "Biogen",
+        "pct": "",
+        "action": "Biogen displayed impressive structural tightness, holding its recent gains following a powerful upward move executed roughly ten trading days ago. | Technical Architecture: While Biogen did not close positive on the session, it traded in an exceptionally narrow daily range directly at the psychologically important $300 round number. The stock is constructing a tight consolidation handle just below recent recovery highs. A decisive move above its upper resistance boundary would trigger a technical continuation setup. | Fundamental & Strategic Context: As a profitable biotechnology leader, Biogen offers fundamental stability despite sluggish top-line revenue growth in recent quarters. Institutional focus centers on forward earnings-per-share estimates, which indicate potential operational recovery. The stock's tightness provides technical support for broader sector benchmarks like the IBB ETF."
+      },
+      {
+        "ticker": "BB",
+        "tickers": [
+          "BB"
+        ],
+        "company": "BlackBerry",
+        "pct": "+1.0%",
+        "action": "BlackBerry demonstrated strong relative performance, finishing up 1.0% on the day after pulling back slightly from its session highs. | Technical Architecture: BlackBerry is constructing the right side of a base-with-handle pattern following a dramatic move from the $8.00 support zone up to technical resistance at $11.50. The stock successfully reclaimed the key $10.00 price boundary, while its Relative Strength line reflects a steep, sustained uptrend. | Fundamental & Industry Context: Operating within the Computer Software Security industry group—which ranks #8 out of more than 140 industry groups tracked by IBD—BlackBerry retains enterprise security relevance originating from its historic Research in Motion (RIM) government footprint. | Earnings & Metrics: Recent quarter-over-quarter EPS growth figures registered at 75%, 100%, 100%, and 150%, accelerating off a small base of $0.02 to $0.04 per share. Top-line revenue growth accelerated to 26% from 10% in prior quarters. With quarterly earnings scheduled for release within days, tactical discipline mandates holding off on new exposure until post-earnings price confirmation."
+      },
+      {
+        "ticker": "ORCL",
+        "tickers": [
+          "ORCL"
+        ],
+        "company": "Oracle",
+        "pct": "2.6%",
+        "action": "After-Hours Earnings Catalyst In post-market trading following the close, software giant Oracle reported quarterly financial results that triggered significant price volatility. | Post-Market Price Action & Metrics: Oracle shares surged between 2.6% and 6.0% after-hours following a top- and bottom-line earnings beat highlighted by an 80% year-over-year explosion in cloud infrastructure revenue. | Ecosystem & AI Market Implications: Although Oracle has acted as a relative market laggard, its massive enterprise infrastructure footprint makes its cloud results a critical barometer for the broader AI trade. Robust cloud expansion signals sustained demand for data center infrastructure, providing important fundamental context for downstream chipmakers and hardware suppliers. However, historical execution rules dictate waiting for regular-session price action to validate aftermarket reactions."
+      }
+    ],
+    "strategy": [
+      {
+        "title": "",
+        "text": "In a market environment characterized by distribution days and failing rally attempts, capital preservation must take precedence over capital deployment. Professional execution relies on listening to direct portfolio feedback rather than attempting to forecast market bottoms. When positions initiated during a Follow-Through Day fail to generate profits after two weeks of holding time, the market is providing direct objective feedback that risk capital is not being rewarded. Portfolio managers should execute systematic risk control protocols: 1. Defend Existing Capital: Incrementally reduce position sizing and liquidate holding positions that break key moving averages or generate net losses from entry. 2. Refrain from Adding Exposure: Resist the temptation to buy dips or average down into declining stocks, even when individual names display impressive relative strength. 3. Establish Benchmark Buy Criteria: Require explicit technical confirmation before deploying fresh capital. Valid market confirmation requires a benchmark index gain of at least 1.25% on higher volume than the prior session, with major indexes clearing Thursday's breakdown high and reclaiming their 21-day exponential moving average lines. 4. Maintain Portfolio Discipline: Operate with light exposure or maximum cash allocation until the market scale shifts back in favor of institutional accumulation."
+      }
+    ],
+    "sections": [
+      {
+        "number": 1,
+        "title": "Broad Market Index Performance & Intraday Downside Reversals",
+        "kind": "indexes",
+        "items": [
+          {
+            "title": "",
+            "text": "Broad market benchmarks suffered widespread technical damage during Monday's session, characterized by sharp intraday reversals where early strength was completely erased by aggressive afternoon liquidations. The market's inability to maintain morning gains reflects structural weakness, as institutional sellers used early liquidity to unload inventory."
+          },
+          {
+            "title": "NASDAQ Composite",
+            "text": "The tech-heavy composite staged an impressive early advance, surging up to 1.4% during morning trading. However, intense selling pressure reversed the index downward by 2.6 percentage points intraday, leaving the composite with a loss of 1.2% by the closing bell. This reversal followed a sharp sell-off on Thursday and a sluggish bounce attempt on Friday, signaling that buyers lack the conviction to push prices above key technical overhead."
+          },
+          {
+            "title": "S&P 500",
+            "text": "The benchmark index lost 1.2% on the session, closing in the bottom portion of its daily price range. The weak close confirmed that selling was not isolated to high-beta technology shares but extended broadly across large-cap equities."
+          },
+          {
+            "title": "Dow Jones Industrial Average",
+            "text": "Blue-chip stocks slipped 1.0%, extending their ongoing multi-session losing streak. The Dow encountered firm technical resistance directly at its 50-day moving average line after briefly reclaiming its 21-day exponential moving average, driving prices back down toward the critical November 20 rally lows."
+          },
+          {
+            "title": "Russell 2000 (IWM)",
+            "text": "Small-cap equities fell 0.7% on the day. The index continues to trade underneath key moving average overhead, with both its 50-day and 200-day moving average lines acting as formidable resistance zones."
+          },
+          {
+            "title": "Equal-Weight S&P 500 (RSP)",
+            "text": "Providing a clearer picture of the average S&P 500 component, the equal-weighted ETF undercut its recent swing lows established around the 50-day moving average line. RSP pulled back directly to test its 200-day moving average line, illustrating widespread internal weakness across non-mega-cap equities. An evaluation of price and volume performance across major equity benchmarks highlights the uniform nature of Monday's selling pressure: Market Index / Benchmark\tIntraday High / Early Move\tDaily Closing Performance\tPrimary Technical Status & Moving Average Levels NASDAQ Composite\tUp +1.4% (Morning)\tDown -1.2%\tDownside reversal; fails below recent overhead resistance S&P 500\tEarly positive momentum\tDown -1.2%\tCloses in bottom range; broad large-cap distribution Dow Jones Industrial Average\tBrief advance above 21-day EMA\tDown -1.0%\tRejected at 50-day SMA; approaching Nov 20 rally low."
+          },
+          {
+            "title": "Russell 2000 (IWM)",
+            "text": "Subdued morning bounce\tDown -0.7%\tStalled beneath overhead 50-day and 200-day SMAs."
+          },
+          {
+            "title": "Equal-Weight S&P 500 (RSP)",
+            "text": "Early flat-to-positive drift\tClosed Negative\tUndercuts 50-day SMA lows; testing 200-day SMA support The technical foundation of the current market rally has grown increasingly fragile following these index reversals. While a formal Follow-Through Day (FTD) occurred shortly after Thanksgiving—followed by a traditional FTD on the subsequent Monday—the rally has struggled to gain traction. The subsequent breach of the low established on the session prior to the FTD has placed the buy signal under severe pressure. Technically, the rally attempt is not formally dead until indexes undercut their absolute benchmark low from November 20; however, current price action forces portfolio managers to adopt an aggressive defensive stance."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Macroeconomic Signals & Intermarket Divergences",
+        "kind": "macro",
+        "items": [
+          {
+            "title": "",
+            "text": "Intermarket dynamics reveal significant dislocations between fixed income yields and equity sector performance. Typically, a decline in benchmark Treasury yields provides relief to interest-rate-sensitive equities and smaller capitalization businesses by lowering debt refinancing costs. However, current market behavior demonstrates a breakdown in standard macroeconomic correlations. The correlation between falling 10-year Treasury yields and small-cap outperformance is failing to hold. Investors cannot buy small caps simply because yields retreat; equity price action must independently earn capital allocation. As tracked by the 10-Year Treasury Yield (TNX), bond yields have edged lower, yet small-cap equities represented by the Russell 2000 have failed to capitalize on the lower rate environment. This divergence highlights that equity market weakness is driven primarily by risk aversion and earnings uncertainty rather than pure interest rate friction. Furthermore, intraday price patterns serve as a key barometer for overall market health. Healthy bull market regimes are traditionally defined by weak morning opens followed by persistent institutional accumulation that produces strong afternoon closes. Conversely, the current regime is defined by strong morning opens that collapse into weak closing range readings—a classic signature of systematic distribution where institutional sellers use early liquidity to reduce risk. Analytically, market mechanics can be conceptualized as a balanced scale. When negative technical developments—such as moving average breakdowns, failed breakout attempts, and high-volume distribution days—accumulate on one side of the scale, they require an equal weight of positive technical breakouts and volume-backed follow-through days to restore equilibrium. In the present tape, positive counterweights are entirely absent, tipping the market scale firmly toward downside risk."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Sector ETF Dynamics & Capital Flow Breakdown",
+        "kind": "sectors",
+        "items": [
+          {
+            "title": "",
+            "text": "Sector performance across the market confirms that capital liquidations are widespread, affecting growth, cyclical, and defensive groups alike. An examination of equal-weighted technology and non-tech sectors illustrates that market weakness extends far beyond headline mega-cap equities."
+          },
+          {
+            "title": "Technology Equal-Weight (RSPT) vs. Cap-Weighted (XLK)",
+            "text": "While market-cap weighted technology metrics like XLK are heavily distorted by top-tier Magnificent Seven holdings, the Equal-Weight Technology ETF (RSPT) exhibits severe technical damage. The breakdown in RSPT confirms that software and semiconductor distribution is broad-based across small- and mid-cap technology firms rather than localized to a few mega-caps."
+          },
+          {
+            "title": "Defensive Sector Failure (XLU & XLP)",
+            "text": "Capital is failing to find a persistent haven even in traditional defensive plays. The Utilities Sector SPDR (XLU) managed a minor gain on Monday but remains trapped in a steep downward trend after breaking below its 50-day moving average line late last week. Similarly, Consumer Staples (XLP) registered negligible buying interest, indicating that institutional capital is migrating into cash rather than rotating defensively into high-yield equities."
+          },
+          {
+            "title": "Biotech & Medical Pressure (XBI, IBB, XLV)",
+            "text": "Industry ETFs covering biotechnology and healthcare—including XBI, IBB, and XLV—failed to hold recent bounce attempts. Pockets of strength within medical equipment and pharmaceuticals have dissolved as underlying sector breadth weakens."
+          },
+          {
+            "title": "Commercial Banking vs. Financial Exchanges",
+            "text": "Commercial banking institutions suffered severe losses on the session. While select specialized financials, such as market exchange operators, demonstrated localized relative strength in prior sessions, overall financial sector breadth is deteriorating."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Featured Stock Technical Setups & Fundamental Analysis",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "",
+            "text": "Despite overarching market headwinds, a narrow cohort of individual equities is demonstrating exceptional relative strength. These candidate stocks are holding key technical moving averages and displaying positive relative strength lines, making them prime candidates for institutional watchlists once market conditions stabilize. BJRI Technical Profile Summary:."
+          },
+          {
+            "title": "Current Distance Off Highs",
+            "text": "13.6%."
+          },
+          {
+            "title": "Daily Price Reversal",
+            "text": "+4.0%."
+          },
+          {
+            "title": "Key Moving Average Support",
+            "text": "Holding above 50-day SMA; bouncing off 21-day EMA & 10-week MA."
+          },
+          {
+            "title": "Relative Strength Indicator",
+            "text": "RS Line spiking sharply upward toward prior 74 peak."
+          },
+          {
+            "title": "BJ's Restaurants (BJRI)",
+            "text": "BJ's Restaurants staged a notable upside reversal during Monday's session, advancing more than 4.0% against a hostile broader market backdrop."
+          },
+          {
+            "title": "Technical Architecture",
+            "text": "The stock found precise technical support at its 21-day exponential moving average line and its 10-week moving average line while remaining well above its 50-day simple moving average. BJRI's Relative Strength (RS) line spiked sharply higher, approaching its prior technical peak of 74. Although the stock remains 13.6% below its absolute high, its ability to reverse upward on a day of broad market distribution signals strong institutional sponsorship within the retail restaurant space."
+          },
+          {
+            "title": "Fundamental & Strategic Context",
+            "text": "BJRI represents a top-tier consumer retail execution story. While market conditions prohibit immediate position entry, its technical resilience places it at the top of focus watchlists for potential long setups upon market confirmation."
+          },
+          {
+            "title": "Biogen (BIIB)",
+            "text": "Biogen displayed impressive structural tightness, holding its recent gains following a powerful upward move executed roughly ten trading days ago."
+          },
+          {
+            "title": "Technical Architecture",
+            "text": "While Biogen did not close positive on the session, it traded in an exceptionally narrow daily range directly at the psychologically important $300 round number. The stock is constructing a tight consolidation handle just below recent recovery highs. A decisive move above its upper resistance boundary would trigger a technical continuation setup."
+          },
+          {
+            "title": "Fundamental & Strategic Context",
+            "text": "As a profitable biotechnology leader, Biogen offers fundamental stability despite sluggish top-line revenue growth in recent quarters. Institutional focus centers on forward earnings-per-share estimates, which indicate potential operational recovery. The stock's tightness provides technical support for broader sector benchmarks like the IBB ETF."
+          },
+          {
+            "title": "BlackBerry (BB)",
+            "text": "BlackBerry demonstrated strong relative performance, finishing up 1.0% on the day after pulling back slightly from its session highs."
+          },
+          {
+            "title": "Technical Architecture",
+            "text": "BlackBerry is constructing the right side of a base-with-handle pattern following a dramatic move from the $8.00 support zone up to technical resistance at $11.50. The stock successfully reclaimed the key $10.00 price boundary, while its Relative Strength line reflects a steep, sustained uptrend."
+          },
+          {
+            "title": "Fundamental & Industry Context",
+            "text": "Operating within the Computer Software Security industry group—which ranks #8 out of more than 140 industry groups tracked by IBD—BlackBerry retains enterprise security relevance originating from its historic Research in Motion (RIM) government footprint."
+          },
+          {
+            "title": "Earnings & Metrics",
+            "text": "Recent quarter-over-quarter EPS growth figures registered at 75%, 100%, 100%, and 150%, accelerating off a small base of $0.02 to $0.04 per share. Top-line revenue growth accelerated to 26% from 10% in prior quarters. With quarterly earnings scheduled for release within days, tactical discipline mandates holding off on new exposure until post-earnings price confirmation."
+          },
+          {
+            "title": "Oracle (ORCL)",
+            "text": "After-Hours Earnings Catalyst In post-market trading following the close, software giant Oracle reported quarterly financial results that triggered significant price volatility."
+          },
+          {
+            "title": "Post-Market Price Action & Metrics",
+            "text": "Oracle shares surged between 2.6% and 6.0% after-hours following a top- and bottom-line earnings beat highlighted by an 80% year-over-year explosion in cloud infrastructure revenue."
+          },
+          {
+            "title": "Ecosystem & AI Market Implications",
+            "text": "Although Oracle has acted as a relative market laggard, its massive enterprise infrastructure footprint makes its cloud results a critical barometer for the broader AI trade. Robust cloud expansion signals sustained demand for data center infrastructure, providing important fundamental context for downstream chipmakers and hardware suppliers. However, historical execution rules dictate waiting for regular-session price action to validate aftermarket reactions."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Portfolio Risk Management & Capital Preservation Protocols",
+        "kind": "strategy",
+        "items": [
+          {
+            "title": "",
+            "text": "In a market environment characterized by distribution days and failing rally attempts, capital preservation must take precedence over capital deployment. Professional execution relies on listening to direct portfolio feedback rather than attempting to forecast market bottoms. When positions initiated during a Follow-Through Day fail to generate profits after two weeks of holding time, the market is providing direct objective feedback that risk capital is not being rewarded. Portfolio managers should execute systematic risk control protocols: 1. Defend Existing Capital: Incrementally reduce position sizing and liquidate holding positions that break key moving averages or generate net losses from entry. 2. Refrain from Adding Exposure: Resist the temptation to buy dips or average down into declining stocks, even when individual names display impressive relative strength. 3. Establish Benchmark Buy Criteria: Require explicit technical confirmation before deploying fresh capital. Valid market confirmation requires a benchmark index gain of at least 1.25% on higher volume than the prior session, with major indexes clearing Thursday's breakdown high and reclaiming their 21-day exponential moving average lines. 4. Maintain Portfolio Discipline: Operate with light exposure or maximum cash allocation until the market scale shifts back in favor of institutional accumulation."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-11T20:00:00+00:00",
     "header": "Friday, December 11, 2026's Report",
     "headline": "The equity markets closed a volatile trading week with a mixed session on Friday, December 11th, highlighted by relative strength in technology benchmarks alongside persistent distribution in broader market components.",
@@ -1149,340 +1439,6 @@
           {
             "title": "",
             "text": "Navigating a choppy market regime requires strict exposure protocols and progressive capital deployment. Tactical Execution Framework 1. Wait for Moving Average Reclamations: Maintain reduced portfolio exposure until the NASDAQ Composite and S&P 500 close decisively above their 21-day moving average lines and clear last week's swing highs. 2. Incremental Position Sizing: Avoid aggressive entries on initial bounce days. Scale into positions incrementally to test market traction before committing larger capital reserves. 3. Strict Stop-Loss Discipline: Maintain short leash trailing stops on new positions. If a newly acquired stock closes below short-term moving average support, trim exposure immediately to preserve capital. 4. Distinguish Stock Volatility Profiles: Differentiate between high-ATR growth stocks (8% to 9% daily ATRs), where pullbacks inflict heavy capital damage, and low-ATR steady performers like Marriott, where low volatility allows tight risk control. 5. Protect Profit Cushions: Retain core holdings in established long-term market leaders and outperforming thematic ETFs (such as BUG) that continue to hold above key moving averages, while eliminating underperforming positions without hesitation."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-07T20:00:00+00:00",
-    "header": "Monday, December 7, 2026's Report",
-    "headline": "Growth equities faced renewed distribution as heavy selling across mega-cap technology names and semiconductor benchmarks dragged major market indexes lower.",
-    "summary": "Growth equities faced renewed distribution as heavy selling across mega-cap technology names and semiconductor benchmarks dragged major market indexes lower. While broader market gauges broke through key short- and long-term moving average support levels, institutional capital demonstrated notable selectivity by rotating into non-tech safe havens, including healthcare, medical research, exchange operators, and leisure REITs. This report provides an in-depth technical and fundamental analysis of current market condition dynamics, macroeconomic catalysts, sector rotations, individual stock setups, and disciplined portfolio risk management strategies.",
-    "indexes": [
-      {
-        "name": "Invesco S&P 500 Equal Weight (RSP)",
-        "pct": "",
-        "action": "Severe Intraday Reversal\tFailed intraday rally attempt, closing below technical resistance at the 220 level Technical damage across major benchmarks was underscored by the violation of short-term and structural moving average guardrails. The NASDAQ Composite surrendered its 21-day exponential moving average line, invalidating the positive momentum constructed during the post-holiday bounce. Concurrently, the S&P 500 suffered a severe technical break deeper below its 200-day moving average line, signaling ongoing structural resistance and increasing market vulnerability. Although equal-weighted measures like the Invesco S&P 500 Equal Weight ETF (RSP) exhibited early relative strength during morning trading, afternoon selling forced RSP to undercut its critical 220 technical level, illustrating how tech-led weakness can contaminate broader market breadth."
-      },
-      {
-        "name": "NASDAQ Composite",
-        "pct": "-1.50%",
-        "action": "-1.50% benchmark index etf: NASDAQ Composite | daily performance: -1.50% | primary technical support resistance status: Broke back below 21-day moving average line; testing Black Friday wide-range session lows."
-      },
-      {
-        "name": "S&P 500",
-        "pct": "-1.00%",
-        "action": "-1.00% benchmark index etf: S&P 500 | daily performance: -1.00% | primary technical support resistance status: Extended downside break further below 200-day moving average line."
-      },
-      {
-        "name": "Russell 2000",
-        "pct": "-1.75%",
-        "action": "-1.75% benchmark index etf: Russell 2000 | daily performance: -1.75% | primary technical support resistance status: Severe small-cap distribution matching tech benchmark losses."
-      },
-      {
-        "name": "Dow Jones Industrial Average",
-        "pct": "-0.75%",
-        "action": "-0.75% benchmark index etf: Dow Jones Industrial Average | daily performance: -0.75% | primary technical support resistance status: Relative outperformance among major benchmarks, holding key value areas."
-      }
-    ],
-    "macro": [
-      {
-        "title": "",
-        "text": "The market's technical downturn was driven by a combination of high-profile single-stock catalyst failures, persistent semiconductor sector distribution, and heightened policy uncertainty ahead of the Federal Reserve's rate decision. Catalyst Event\tPrimary Market Impact & Policy Implications Federal Reserve Meeting\tTwo-day FOMC meeting starting Tuesday; futures price in 95% probability of a 25 bps rate hike and 5% probability of a 50 bps hike."
-      },
-      {
-        "title": "Tesla (TSLA)",
-        "text": "Drop\tShares plunged 10% after merger talks with SpaceX were called off following Robin Denholm's board statements."
-      },
-      {
-        "title": "Nvidia (NVDA)",
-        "text": "Overhang\tPersistent headwinds ahead of CEO Jensen Huang's closed-door House Intelligence Committee testimony on Thursday."
-      },
-      {
-        "title": "Semiconductor ETF (SMH)",
-        "text": "Relentless institutional selling across chip stocks continues to weigh heavily on tech benchmarks Headline risks were dominated by a 10% plunge in Tesla (TSLA) stock. Just four days after Tesla's shareholder meeting, market expectations for a potential merger between Tesla and SpaceX were dashed when Chairwoman Robin Denholm stated that no meaningful progress had been made, leading to the cancellation of discussions. The sudden termination of merger expectations sparked violent selling in Tesla shares. Simultaneously, Nvidia (NVDA) remained under an institutional dark cloud, pulling down both the NASDAQ Composite and the Semiconductor ETF (SMH). Investors maintained a cautious stance ahead of CEO Jensen Huang's scheduled closed-door testimony before the House Intelligence Committee on Thursday, which follows his public testimony late last week. Relentless selling across semiconductor names reinforces the structural headwinds confronting tech growth leaders. On the monetary policy front, the Federal Reserve commences its two-day Federal Open Market Committee (FOMC) meeting on Tuesday. Futures markets have priced in a 95% probability of a 25-basis-point interest rate increase on Wednesday, with a 5% probability of a 50-basis-point hike, and a zero percent chance of staying pat. With inflation remaining above the Fed's 2% long-term target, monetary tightening concerns continue to generate year-end market turbulence."
-      },
-      {
-        "title": "Catalyst Event",
-        "text": "Primary Market Impact & Policy Implications."
-      },
-      {
-        "title": "Federal Reserve Meeting",
-        "text": "95% Two-day FOMC meeting starting Tuesday; futures price in 95% probability of a 25 bps rate hike and 5% probability of a 50 bps hike."
-      },
-      {
-        "title": "Tesla (TSLA) Drop",
-        "text": "-10% Shares plunged 10% after merger talks with SpaceX were called off following Robin Denholm's board statements."
-      },
-      {
-        "title": "Nvidia (NVDA) Overhang",
-        "text": "Persistent headwinds ahead of CEO Jensen Huang's closed-door House Intelligence Committee testimony on Thursday."
-      }
-    ],
-    "sectors": [
-      {
-        "name": "",
-        "tickers": [],
-        "pct": "",
-        "action": "Despite headline index declines, institutional capital flow data reveals significant sector divergence. Money managers aggressively rotated out of high-beta technology and semiconductor equities into defensive, high-stability industry groups."
-      },
-      {
-        "name": "Healthcare Sector (XLV)",
-        "tickers": [
-          "XLV"
-        ],
-        "pct": "",
-        "action": "Displayed exceptional relative strength, declining by only a fraction of a percent during broad index liquidations. Capital flowed heavily into medical research firms and diagnostic equipment providers that possess consistent, low-volatility earnings profiles."
-      },
-      {
-        "name": "Invesco Leisure and Entertainment ETF (PEJ)",
-        "tickers": [
-          "PEJ"
-        ],
-        "pct": "",
-        "action": "Maintained an actionable technical posture near the 70 level despite thin average daily volume (~40,000 shares). The ETF benefits from strong money inflows into top holdings such as Airbnb (>5% portfolio weight), Expedia, DoorDash, and hotel REITs."
-      },
-      {
-        "name": "Hotel & Resort Industry Group",
-        "tickers": [
-          "IHG"
-        ],
-        "pct": "",
-        "action": "Exhibited broad outperformance across major hotel operators—including Hyatt, Marriott, and InterContinental Hotels Group (IHG)—reflecting resilient consumer leisure spending and robust underlying economic activity."
-      },
-      {
-        "name": "Financial Exchange Operators",
-        "tickers": [],
-        "pct": "",
-        "action": "Exchange operators experienced safe-haven accumulation, driven by their highly predictable, non-cyclical revenue streams during periods of elevated market volatility."
-      }
-    ],
-    "stocks": [
-      {
-        "ticker": "ABNB",
-        "tickers": [
-          "ABNB"
-        ],
-        "company": "Airbnb",
-        "pct": "5%",
-        "action": "Airbnb has established a resilient technical setup following its third-quarter earnings announcement. Approximately three weeks ago, the stock gap-up broke out out of a classic cup-with-handle base above a handle pivot point of $179.13. After advancing post-earnings, the stock underwent an orderly pullback to test its 50-day moving average line before rebounding back into its standard 5% buy zone above $179.13. Fundamentals reflect an operational turnaround, with both revenue and earnings growth accelerating in the third quarter. Supported by an Accumulation/Distribution rating of B+ and a rising Relative Strength line, Airbnb remains in an actionable buy range, though broader market distribution requires strict position management."
-      },
-      {
-        "ticker": "HST",
-        "tickers": [
-          "HST"
-        ],
-        "company": "Host Hotels & Resorts",
-        "pct": "3.0%",
-        "action": "Host Hotels & Resorts—a Real Estate Investment Trust (REIT) originally spun off from Marriott—specializes in upscale and luxury lodging properties. Its portfolio includes premier resorts such as the Ritz-Carlton in Marina del Rey, the Phoenician in Scottsdale, and major resort assets in Hawaii, alongside Hyatt and Marriott managed properties. | Industry Group: Real Estate - REIT / Hotel Operators. | Technical Action: Breaking out of a consolidation base into a valid buy zone. | Dividend Yield: 3.0% annual yield providing defensive cash flow. | Fundamental Catalyst: Outperformance across luxury hotel operators (Hyatt, Marriott, IHG) Combining price appreciation with a 3.0% dividend yield, HST offers an attractive risk/reward profile as capital seeks yield and economic durability within the outperforming hotel industry space."
-      },
-      {
-        "ticker": "CBOE",
-        "tickers": [
-          "CBOE"
-        ],
-        "company": "CBOE Global Markets",
-        "pct": "3.3%",
-        "action": "CBOE Global Markets demonstrated exceptional relative strength by advancing 3.3% on a heavily down market day. The stock is emerging from a major consolidation base and sits in an actionable buy zone near its primary pivot point. CBOE's technical breakout is supported by stellar fundamental stability. The company holds an Earnings Stability rank of 6 out of 99 (where lower numbers represent minimal earnings variance quarter-over-quarter). CBOE's consistent top- and bottom-line growth mirrors strength across peer exchange operators like CME Group and Intercontinental Exchange (ICE/NYSE), making it a premier safe-haven growth candidate."
-      },
-      {
-        "ticker": "TMO",
-        "tickers": [
-          "TMO"
-        ],
-        "company": "Thermo Fisher Scientific",
-        "pct": "",
-        "action": "As a primary liquid representative of the outperforming Medical Research group, Thermo Fisher Scientific (~$700 share price) continues to draw steady institutional buying. The chart below its $700 level shows a steady, structured uptrend finding explicit technical support at its 50-day moving average line. Supported by a top-tier Earnings Stability rank of 7 out of 99, Thermo Fisher provides institutional investors with non-cyclical earnings consistency during market-wide technology drawdowns."
-      }
-    ],
-    "strategy": [
-      {
-        "title": "",
-        "text": "Navigating a market characterized by conflicting index signals and technical support violations requires a disciplined, step-by-step risk management protocol. Rather than adopting an all-in approach, market exposure must be adjusted incrementally based on open position traction and index health. Market Stage\tRecommended Portfolio Exposure & Tactical Action Early Rally Attempt\tScale from 0% to 20% exposure using small initial pilot positions Confirmed Follow-Through\tIncrease exposure incrementally from 20% to 40%, up to a maximum of 40%–60% Support Breach (21-day / 200-day)\tProactively trim exposure by ~10% (100 bps cut); raise defensive cash reserves 1. Incremental Exposure Management: Investors should scale capital into uptrends in measured tranches (e.g., 0% to 20%, 20% to 40%, and up to 40%–60%). When broad market indexes fail at key moving averages—such as the NASDAQ falling below its 21-day line or the S&P 500 undercutting its 200-day line—exposure must be reduced proactively. 2. Executing Defensive Risk Controls: In response to Friday's bad break and Monday's follow-through selling, model portfolio exposure was reduced by cutting a full position equivalent (~100 basis points / 10 percentage points), pulling overall exposure back toward defensive cash levels. 3. Controlling Concentration Risk: Concentrated holdings in growth stocks can experience amplified losses on market downturn days even if overall portfolio exposure is light. Investors must enforce strict stop-loss discipline and avoid holding overextended positions when general market indexes enter a distribution phase. 4. Focusing on Low-Beta Relative Strength: Reallocate candidate watchlists toward resilient sectors—healthcare diagnostics, exchange operators, and leisure REITs—that maintain high Earnings Stability ranks and positive relative strength lines during broad index pullbacks."
-      },
-      {
-        "title": "Market Stage",
-        "text": "Recommended Portfolio Exposure & Tactical Action."
-      },
-      {
-        "title": "Early Rally Attempt",
-        "text": "0% Scale from 0% to 20% exposure using small initial pilot positions."
-      },
-      {
-        "title": "Confirmed Follow-Through",
-        "text": "20% Increase exposure incrementally from 20% to 40%, up to a maximum of 40%–60%."
-      },
-      {
-        "title": "Support Breach (21-day / 200-day)",
-        "text": "10% Proactively trim exposure by ~10% (100 bps cut); raise defensive cash reserves."
-      }
-    ],
-    "sections": [
-      {
-        "number": 1,
-        "title": "Broad Market Index Performance & Technical Breakdowns",
-        "kind": "indexes",
-        "items": [
-          {
-            "title": "",
-            "text": "Equity markets experienced widespread distribution on December 7, 2026, as an early attempt to extend the post-Thanksgiving rally encountered severe institutional selling pressure. The sell-off was concentrated in mega-cap technology leaders and semiconductor stocks, but spreading weakness eventually pulled down broader market benchmarks. The table below summarizes the daily percentage performance across primary market indexes and key benchmark ETFs. Benchmark Index / ETF\tDaily Performance (%)\tPrimary Technical Support / Resistance Status NASDAQ Composite\t-1.50%\tBroke back below 21-day moving average line; testing Black Friday wide-range session lows S&P 500\t-1.00%\tExtended downside break further below 200-day moving average line Russell 2000\t-1.75%\tSevere small-cap distribution matching tech benchmark losses Dow Jones Industrial Average\t-0.75%\tRelative outperformance among major benchmarks, holding key value areas."
-          },
-          {
-            "title": "Invesco S&P 500 Equal Weight (RSP)",
-            "text": "Severe Intraday Reversal\tFailed intraday rally attempt, closing below technical resistance at the 220 level Technical damage across major benchmarks was underscored by the violation of short-term and structural moving average guardrails. The NASDAQ Composite surrendered its 21-day exponential moving average line, invalidating the positive momentum constructed during the post-holiday bounce. Concurrently, the S&P 500 suffered a severe technical break deeper below its 200-day moving average line, signaling ongoing structural resistance and increasing market vulnerability. Although equal-weighted measures like the Invesco S&P 500 Equal Weight ETF (RSP) exhibited early relative strength during morning trading, afternoon selling forced RSP to undercut its critical 220 technical level, illustrating how tech-led weakness can contaminate broader market breadth."
-          },
-          {
-            "title": "NASDAQ Composite",
-            "text": "-1.50% benchmark index etf: NASDAQ Composite | daily performance: -1.50% | primary technical support resistance status: Broke back below 21-day moving average line; testing Black Friday wide-range session lows."
-          },
-          {
-            "title": "S&P 500",
-            "text": "-1.00% benchmark index etf: S&P 500 | daily performance: -1.00% | primary technical support resistance status: Extended downside break further below 200-day moving average line."
-          },
-          {
-            "title": "Russell 2000",
-            "text": "-1.75% benchmark index etf: Russell 2000 | daily performance: -1.75% | primary technical support resistance status: Severe small-cap distribution matching tech benchmark losses."
-          },
-          {
-            "title": "Dow Jones Industrial Average",
-            "text": "-0.75% benchmark index etf: Dow Jones Industrial Average | daily performance: -0.75% | primary technical support resistance status: Relative outperformance among major benchmarks, holding key value areas."
-          }
-        ]
-      },
-      {
-        "number": 2,
-        "title": "Macroeconomic Drivers, Rate Policy Expectations & Intermarket Catalysts",
-        "kind": "macro",
-        "items": [
-          {
-            "title": "",
-            "text": "The market's technical downturn was driven by a combination of high-profile single-stock catalyst failures, persistent semiconductor sector distribution, and heightened policy uncertainty ahead of the Federal Reserve's rate decision. Catalyst Event\tPrimary Market Impact & Policy Implications Federal Reserve Meeting\tTwo-day FOMC meeting starting Tuesday; futures price in 95% probability of a 25 bps rate hike and 5% probability of a 50 bps hike."
-          },
-          {
-            "title": "Tesla (TSLA)",
-            "text": "Drop\tShares plunged 10% after merger talks with SpaceX were called off following Robin Denholm's board statements."
-          },
-          {
-            "title": "Nvidia (NVDA)",
-            "text": "Overhang\tPersistent headwinds ahead of CEO Jensen Huang's closed-door House Intelligence Committee testimony on Thursday."
-          },
-          {
-            "title": "Semiconductor ETF (SMH)",
-            "text": "Relentless institutional selling across chip stocks continues to weigh heavily on tech benchmarks Headline risks were dominated by a 10% plunge in Tesla (TSLA) stock. Just four days after Tesla's shareholder meeting, market expectations for a potential merger between Tesla and SpaceX were dashed when Chairwoman Robin Denholm stated that no meaningful progress had been made, leading to the cancellation of discussions. The sudden termination of merger expectations sparked violent selling in Tesla shares. Simultaneously, Nvidia (NVDA) remained under an institutional dark cloud, pulling down both the NASDAQ Composite and the Semiconductor ETF (SMH). Investors maintained a cautious stance ahead of CEO Jensen Huang's scheduled closed-door testimony before the House Intelligence Committee on Thursday, which follows his public testimony late last week. Relentless selling across semiconductor names reinforces the structural headwinds confronting tech growth leaders. On the monetary policy front, the Federal Reserve commences its two-day Federal Open Market Committee (FOMC) meeting on Tuesday. Futures markets have priced in a 95% probability of a 25-basis-point interest rate increase on Wednesday, with a 5% probability of a 50-basis-point hike, and a zero percent chance of staying pat. With inflation remaining above the Fed's 2% long-term target, monetary tightening concerns continue to generate year-end market turbulence."
-          },
-          {
-            "title": "Catalyst Event",
-            "text": "Primary Market Impact & Policy Implications."
-          },
-          {
-            "title": "Federal Reserve Meeting",
-            "text": "95% Two-day FOMC meeting starting Tuesday; futures price in 95% probability of a 25 bps rate hike and 5% probability of a 50 bps hike."
-          },
-          {
-            "title": "Tesla (TSLA) Drop",
-            "text": "-10% Shares plunged 10% after merger talks with SpaceX were called off following Robin Denholm's board statements."
-          },
-          {
-            "title": "Nvidia (NVDA) Overhang",
-            "text": "Persistent headwinds ahead of CEO Jensen Huang's closed-door House Intelligence Committee testimony on Thursday."
-          }
-        ]
-      },
-      {
-        "number": 3,
-        "title": "Sector ETF Dynamics & Safe-Haven Capital Rotations",
-        "kind": "sectors",
-        "items": [
-          {
-            "title": "",
-            "text": "Despite headline index declines, institutional capital flow data reveals significant sector divergence. Money managers aggressively rotated out of high-beta technology and semiconductor equities into defensive, high-stability industry groups."
-          },
-          {
-            "title": "Healthcare Sector (XLV)",
-            "text": "Displayed exceptional relative strength, declining by only a fraction of a percent during broad index liquidations. Capital flowed heavily into medical research firms and diagnostic equipment providers that possess consistent, low-volatility earnings profiles."
-          },
-          {
-            "title": "Invesco Leisure and Entertainment ETF (PEJ)",
-            "text": "Maintained an actionable technical posture near the 70 level despite thin average daily volume (~40,000 shares). The ETF benefits from strong money inflows into top holdings such as Airbnb (>5% portfolio weight), Expedia, DoorDash, and hotel REITs."
-          },
-          {
-            "title": "Hotel & Resort Industry Group",
-            "text": "Exhibited broad outperformance across major hotel operators—including Hyatt, Marriott, and InterContinental Hotels Group (IHG)—reflecting resilient consumer leisure spending and robust underlying economic activity."
-          },
-          {
-            "title": "Financial Exchange Operators",
-            "text": "Exchange operators experienced safe-haven accumulation, driven by their highly predictable, non-cyclical revenue streams during periods of elevated market volatility."
-          }
-        ]
-      },
-      {
-        "number": 4,
-        "title": "Featured Stock Technical Setups & Fundamental Growth",
-        "kind": "stocks",
-        "items": [
-          {
-            "title": "",
-            "text": "While growth stocks in the tech domain remain under pressure, select non-tech industry leaders have constructed constructive chart bases with accelerating fundamental growth."
-          },
-          {
-            "title": "Airbnb (ABNB)",
-            "text": "Airbnb has established a resilient technical setup following its third-quarter earnings announcement. Approximately three weeks ago, the stock gap-up broke out out of a classic cup-with-handle base above a handle pivot point of $179.13. After advancing post-earnings, the stock underwent an orderly pullback to test its 50-day moving average line before rebounding back into its standard 5% buy zone above $179.13. Fundamentals reflect an operational turnaround, with both revenue and earnings growth accelerating in the third quarter. Supported by an Accumulation/Distribution rating of B+ and a rising Relative Strength line, Airbnb remains in an actionable buy range, though broader market distribution requires strict position management."
-          },
-          {
-            "title": "Host Hotels & Resorts (HST)",
-            "text": "Host Hotels & Resorts—a Real Estate Investment Trust (REIT) originally spun off from Marriott—specializes in upscale and luxury lodging properties. Its portfolio includes premier resorts such as the Ritz-Carlton in Marina del Rey, the Phoenician in Scottsdale, and major resort assets in Hawaii, alongside Hyatt and Marriott managed properties."
-          },
-          {
-            "title": "Industry Group",
-            "text": "Real Estate - REIT / Hotel Operators."
-          },
-          {
-            "title": "Technical Action",
-            "text": "Breaking out of a consolidation base into a valid buy zone."
-          },
-          {
-            "title": "Dividend Yield",
-            "text": "3.0% annual yield providing defensive cash flow."
-          },
-          {
-            "title": "Fundamental Catalyst",
-            "text": "Outperformance across luxury hotel operators (Hyatt, Marriott, IHG) Combining price appreciation with a 3.0% dividend yield, HST offers an attractive risk/reward profile as capital seeks yield and economic durability within the outperforming hotel industry space."
-          },
-          {
-            "title": "CBOE Global Markets (CBOE)",
-            "text": "CBOE Global Markets demonstrated exceptional relative strength by advancing 3.3% on a heavily down market day. The stock is emerging from a major consolidation base and sits in an actionable buy zone near its primary pivot point. CBOE's technical breakout is supported by stellar fundamental stability. The company holds an Earnings Stability rank of 6 out of 99 (where lower numbers represent minimal earnings variance quarter-over-quarter). CBOE's consistent top- and bottom-line growth mirrors strength across peer exchange operators like CME Group and Intercontinental Exchange (ICE/NYSE), making it a premier safe-haven growth candidate."
-          },
-          {
-            "title": "Thermo Fisher Scientific (TMO)",
-            "text": "As a primary liquid representative of the outperforming Medical Research group, Thermo Fisher Scientific (~$700 share price) continues to draw steady institutional buying. The chart below its $700 level shows a steady, structured uptrend finding explicit technical support at its 50-day moving average line. Supported by a top-tier Earnings Stability rank of 7 out of 99, Thermo Fisher provides institutional investors with non-cyclical earnings consistency during market-wide technology drawdowns."
-          }
-        ]
-      },
-      {
-        "number": 5,
-        "title": "Portfolio Strategy, Allocation Scaling & Risk Management Guidelines",
-        "kind": "strategy",
-        "items": [
-          {
-            "title": "",
-            "text": "Navigating a market characterized by conflicting index signals and technical support violations requires a disciplined, step-by-step risk management protocol. Rather than adopting an all-in approach, market exposure must be adjusted incrementally based on open position traction and index health. Market Stage\tRecommended Portfolio Exposure & Tactical Action Early Rally Attempt\tScale from 0% to 20% exposure using small initial pilot positions Confirmed Follow-Through\tIncrease exposure incrementally from 20% to 40%, up to a maximum of 40%–60% Support Breach (21-day / 200-day)\tProactively trim exposure by ~10% (100 bps cut); raise defensive cash reserves 1. Incremental Exposure Management: Investors should scale capital into uptrends in measured tranches (e.g., 0% to 20%, 20% to 40%, and up to 40%–60%). When broad market indexes fail at key moving averages—such as the NASDAQ falling below its 21-day line or the S&P 500 undercutting its 200-day line—exposure must be reduced proactively. 2. Executing Defensive Risk Controls: In response to Friday's bad break and Monday's follow-through selling, model portfolio exposure was reduced by cutting a full position equivalent (~100 basis points / 10 percentage points), pulling overall exposure back toward defensive cash levels. 3. Controlling Concentration Risk: Concentrated holdings in growth stocks can experience amplified losses on market downturn days even if overall portfolio exposure is light. Investors must enforce strict stop-loss discipline and avoid holding overextended positions when general market indexes enter a distribution phase. 4. Focusing on Low-Beta Relative Strength: Reallocate candidate watchlists toward resilient sectors—healthcare diagnostics, exchange operators, and leisure REITs—that maintain high Earnings Stability ranks and positive relative strength lines during broad index pullbacks."
-          },
-          {
-            "title": "Market Stage",
-            "text": "Recommended Portfolio Exposure & Tactical Action."
-          },
-          {
-            "title": "Early Rally Attempt",
-            "text": "0% Scale from 0% to 20% exposure using small initial pilot positions."
-          },
-          {
-            "title": "Confirmed Follow-Through",
-            "text": "20% Increase exposure incrementally from 20% to 40%, up to a maximum of 40%–60%."
-          },
-          {
-            "title": "Support Breach (21-day / 200-day)",
-            "text": "10% Proactively trim exposure by ~10% (100 bps cut); raise defensive cash reserves."
           }
         ]
       }
