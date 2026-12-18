@@ -1,6 +1,227 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-11T20:00:00+00:00",
+      "header": "Friday, December 11, 2026's Report",
+      "headline": "The equity markets closed a volatile trading week with a mixed session on Friday, December 11th, highlighted by relative strength in technology benchmarks alongside persistent distribution in broader market components.",
+      "summary": "The equity markets closed a volatile trading week with a mixed session on Friday, December 11th, highlighted by relative strength in technology benchmarks alongside persistent distribution in broader market components. While top-tier tech names propelled a modest snapback in the NASDAQ Composite, equal-weighted indexes and small-cap benchmarks experienced continued intraday selling, reflecting an underlying market structure under technical duress. Navigating this environment requires institutional market participants to separate short-term tactical rallies from confirmed market trend changes by utilizing systematic follow-through day rules, moving average guardrails, and historical market correction analogues.",
+      "indexes": [
+        {
+          "name": "S&P 500 (SPY)",
+          "pct": "+0.25%",
+          "action": "+0.25%\tOff intraday highs; constrained directly beneath the 200-day moving average line. Dow Jones Industrial\t-0.30%\tReversed lower intraday; failing to hold short-term moving average support."
+        },
+        {
+          "name": "Russell 2000 (IWM)",
+          "pct": "0.30%",
+          "action": "0.30%\tUnderperforming small-cap index; retreating below key moving averages."
+        },
+        {
+          "name": "Equal-Weight S&P (RSP)",
+          "pct": "+1.3%",
+          "action": "0.20%\tBroke 50-day line by 2.8% on Thursday; confirms severe underlying breadth decay. The formal market status remains locked in a correction phase following the failure of prior follow-through day (FTD) signals. The initial rally attempt began off the absolute low, established by a massive gap-up session (Day 1 of the rally attempt). Under standard Investor's Business Daily methodology, the low of the rally attempt serves as a hard floor on an intraday basis; undercutting this level invalidates the entire structure and requires establishing a new rally day. Although a follow-through day in spirit occurred during the holiday-shortened Black Friday session—matching historical exceptions made by William O'Neil in 2012 and on Columbus Day when bond markets alter standard volume expectations—and a formal volume-confirmed FTD occurred the following Monday with a subsequent +1.3% gain on Tuesday, both signals were subsequently invalidated. The technical \"line in the sand\"—defined by the natural low close of the Wednesday prior to Thanksgiving—was decisively breached on a closing basis during Thursday's liquidation. Because market volatility has expanded, the minimum percentage gain threshold required to qualify a valid follow-through day currently stands at 1.25% (calculated via a 200-day lookback of positive session daily changes). While Friday's intraday bounce briefly approached FTD territory, the NASDAQ failed to achieve the necessary 1.25% gain by the close. Furthermore, the index's structural position—trading far beneath its declining 21-day exponential moving average and in the lower half of its rally attempt range—renders any unconfirmed snapback highly vulnerable to further chop. RALLY ATTEMPT & FOLLOW-THROUGH DAY EVALUATION PROTOCOL [ Absolute Low / Wednesday Close ] <-- Hard Line in the Sand (Breached Dec 10) | +--> Intraday Undercut --> Invalidates Signal on Closing Basis | [ Follow-Through Day Threshold ] --> 1.25% Gain Required (Volatility-Adjusted) | +--> Failure to Reach Threshold + Sub-21-Day Position = No Action The 200-day moving average line on the S&P 500 represents the premier institutional line of demarcation. Large institution managers utilize the 200-day line as their primary benchmark; trading below it establishes a defensive, negative regime, whereas reclaiming it shifts the environment to positive territory."
+        },
+        {
+          "name": "NASDAQ Composite",
+          "pct": "+1.05%",
+          "action": "+1.05% benchmark index: NASDAQ Composite | friday session performance: +1.05% | key technical level structural context: Leading upside; remaining below 21-day EMA and 200-day SMA guardrails."
+        },
+        {
+          "name": "Dow Jones Industrial",
+          "pct": "-0.30%",
+          "action": "-0.30% benchmark index: Dow Jones Industrial | friday session performance: -0.30% | key technical level structural context: Reversed lower intraday; failing to hold short-term moving average support."
+        },
+        {
+          "name": "[ Absolute Low / Wednesday Close ]",
+          "pct": "",
+          "action": "benchmark index: [ Absolute Low / Wednesday Close ] | friday session performance: <-- Hard Line in the Sand (Breached Dec 10)."
+        },
+        {
+          "name": "[ Follow-Through Day Threshold ]",
+          "pct": "1.25%",
+          "action": "1.25% benchmark index: [ Follow-Through Day Threshold ] | friday session performance: --> 1.25% Gain Required (Volatility-Adjusted)."
+        }
+      ],
+      "macro": [
+        {
+          "title": "",
+          "text": "Market sentiment continues to digest the Federal Reserve's latest policy stance. The Federal Open Market Committee demonstrated unanimous backing for a disciplined focus on returning inflation to its 2% target. Financial markets have rapidly priced in additional interest rate hikes in Fed Funds futures contracts for January and subsequent meetings. While short-term equity markets reacted negatively to hawkish rate expectations, elevated interest rates execute a crucial long-term balancing function for the broader bull market. Over the past 18 months, mega-cap technology corporations engaged in an escalating capital expenditure arms race surrounding artificial intelligence infrastructure, with annual spending projections rising rapidly from $10 billion to $30 billion and upwards of $50 billion. Higher borrowing costs restrict easy access to fixed-income capital markets, forcing corporate management teams to moderate hyper-aggressive capital expenditure plans. By curbing speculative valuation expansion and moderating capital deployment, monetary policy tightening effectively prevents an unsustainable asset bubble, extending the durability of the overarching secular bull market cycle. FED RATE HIKES --> Higher Fixed-Income Borrowing Costs -> Moderated AI Capital Expenditure ($10B -> $30B -> $50B) -> Deflates Valuation Bubbles & Extends Secular Bull Market In addition to interest rate dynamics, macro energy movements provided sector-specific relief. A sharp decline in crude oil prices spurred a major 7% single-session rally in the U.S. Global Jets ETF (JETS), demonstrating how input cost reductions directly stimulate transportation equities even amidst broader market consolidation."
+        }
+      ],
+      "sectors": [],
+      "stocks": [
+        {
+          "ticker": "META",
+          "tickers": [
+            "META",
+            "NVDA",
+            "GOOGL",
+            "LSCC",
+            "MSFT",
+            "PSMT"
+          ],
+          "company": "",
+          "pct": "9%",
+          "action": "While broad market indexes remain constrained, specific equities outside of vulnerable mega-cap hardware plays are developing constructive technical bases and relative strength characteristics. 4.1. Meta Platforms (META) — Reclaiming Moving Average Resistance As institutional capital rotates out of mega-cap technology leaders under structural distribution—such as Nvidia (NVDA), which exhibits severe chart damage, and Google (GOOGL)—capital is flowing selectively into Meta Platforms. Meta has closed back above its 50-day moving average line, offering a prospective tactical trade setup. To manage risk effectively in a volatile market environment, position exits should utilize a staggered stop-loss discipline rather than a single liquidation threshold. Execution Parameter\tTechnical Level / Price Trigger\tRisk Management Objective Primary Entry Zone\tReclaim of 50-day Moving Average Line\tCapitalize on mega-cap rotation out of damaged AI leaders. Staggered Stop 1\tSession Low of Entry Day\tTrims position early if immediate intraday reversal occurs. Staggered Stop 2\tBreach of 50-day Moving Average Line\tReduces exposure upon loss of intermediate support. Staggered Stop 3\tLow of Prior Session (Dec 10 Low)\tFinal liquidation threshold to prevent major capital drawdown. 4.2. Lattice Semiconductor (LSCC) — Blue Dot Relative Strength & Cyclical Turnaround Lattice Semiconductor registered a powerful 9% single-session advance, accompanied by an IBD \"Blue Dot\" indicator signaling that its Relative Strength (RS) line achieved a new high while the stock remains inside a broader consolidation base. Examining LSCC on a 20x logarithmic earnings scale reveals a classic cyclical turnaround profile. The stock's fundamental earnings curve displays a sharp upward slope following a cyclical trough. LSCC's chart pattern—characterized by extensive left-side base work followed by a rapid right-side ascent—mirrors the historical precedent established by Microsoft (MSFT) during its first major base breakout in 1990. Because right-side V-shaped base ascents carry elevated volatility, capital allocation should be restricted to small 1% to 2% pilot position sizes, utilizing recent swing lows as strict stop-loss points. 4.3. PriceSmart (PSMT) — Non-AI Consumer Growth & Earnings Trajectory PriceSmart represents a defensive, non-AI growth business model breaking out of a consolidated base structure. Operating a warehouse club retail model in international markets—reminiscent of William O'Neil's historical analysis of Price Company and Warren Buffett's investment in Costco—PSMT exhibits steady, consistent earnings trajectory on a 20x log scale. While PSMT does not possess the explosive earnings slope of high-beta technology turnarounds, its low-volatility price action offers a stable trade entry, utilizing the breakout session low as a rigid risk control level."
+        }
+      ],
+      "strategy": [
+        {
+          "title": "",
+          "text": "A primary cognitive vulnerability facing investors during market corrections is recency bias—the tendency to expect every pullback to mirror rapid V-shaped recoveries such as the April 2025 rebound or the swift tariff-tantrum rally. Historical market analysis reveals that major corrections during secular bull markets more frequently involve extended sideways consolidation and rotational chop beneath declining moving averages. The market environment of 1994–1995 provides a high-probability historical analogue for the current market structure. Occurring in the midst of the major 1982–2000 technology expansion, the 1994 correction featured a sharp initial breakdown below the 200-day moving average line, followed by weak rally attempts toward the 21-day line and repeated failures beneath a declining 50-day moving average line. HISTORICAL ANALOGUE: THE 1994-1995 CORRECTION SEQUENCE [ Phase 1 ] Breakdown through 200-Day SMA during Major Tech Expansion | [ Phase 2 ] Failed Rally Attempts beneath Declining 50-Day Moving Average | [ Phase 3 ] Multiple Undercuts & Shakeouts around 200-Day Line (Chop & Slop) | [ Phase 4 ] 200-Day Line Reclaimed + Trend Change Checklist Satisfied | [ Phase 5 ] Launch of Multi-Year Secular Bull Market (1995-2000 Expansion) During the 1994 structure, the market experienced repeated undercut-and-rally sequences, temporarily reclaiming the 200-day line before suffering secondary breakdowns that shook out unprepared traders. Investors who insisted on aggressive capital deployment while indexes remained below their 200-day line suffered severe capital depletion. Conversely, institutional traders who waited for the index to establish a valid trend change checklist—closing above the 200-day line, holding daily lows above the line, and maintaining three consecutive positive sessions above the 200-day line—preserved capital to participate fully in the historic 1995–2000 bull market."
+        },
+        {
+          "title": "",
+          "text": "To eliminate emotional bias during market correction phases, institutional managers rely on quantitative technical indicators to measure market health and dictate portfolio position-sizing rules. 5.1. Webbonacci, Webby RSI, and Bob Marley ATR Metrics A multi-tiered indicator suite provides clear diagnostic feedback on current market trends:."
+        },
+        {
+          "title": "Webbonacci Moving Average Alignment",
+          "text": "Utilizes Fibonacci-sequenced exponential moving averages (3, 5, 8, 13, 21) to calculate structural alignment scores. While healthy bull market regimes lock at maximum reading (+45), the NASDAQ Composite currently registers a weak +4 score, reflecting severe short-term trend decay."
+        },
+        {
+          "title": "Webby RSI (ATR Distance from 21-Day EMA)",
+          "text": "Measures the distance between daily session lows and the 21-day EMA in Average True Range (ATR) units. The indicator currently displays a \"wall of burnt orange\"—signifying that session highs remain suppressed below the 21-day line—warning of potential volatility spikes."
+        },
+        {
+          "title": "Bob Marley Off-High Pullback Metric",
+          "text": "Tracks pullback depth in ATRs relative to all-time highs. Normal, orderly pullbacks hold within 4.5 ATRs (the green zone). The current market correction has broken through normal support bands, increasing structural vulnerability."
+        },
+        {
+          "title": "50-Day Regression Channel",
+          "text": "Evaluates price deviation from the 50-day line of best fit (\"Home Base\"). The S&P 500 currently trades near -1 standard deviation, requiring a minimum of three consecutive days above +1 standard deviation to confirm structural recovery. 5.2. Trend Change Checklist & Position-Sizing Rules To preserve capital until broad market conditions improve, portfolio managers must enforce strict governance rules based on moving average thresholds: PORTFOLIO EXPOSURE SPEED LIMITS [ Sub-200-Day SMA ] --> SPEED LIMIT: 0% to 10% Exposure (Cash Preservation / Defense) [ Sub-50-Day SMA ] --> SPEED LIMIT: 10% to 25% Exposure (Small Pilot Positions) [ Above 21-Day EMA ] --> SPEED LIMIT: 25% to 50% Exposure (Incremental Scaling) [ Trend Checklist ] --> SPEED LIMIT: 100% Exposure (Full Capital Deployment) 1. Underneath the 200-Day Moving Average Line: Restrict overall portfolio exposure to cash or minimal pilot positions (0% to 10%). Focus exclusively on capital preservation and defense. 2. Underneath the 50-Day Moving Average Line: Limit position sizing to 1% or 2% tracking allocations across diversified, non-correlated industry groups (e.g., retail, aerospace/travel, healthcare). 3. Execution of Webby's Trend Change Checklist: Delay full institutional capital deployment until the S&P 500 satisfies all three checklist criteria: A closing price above the 200-day moving average line. A daily session low above the 200-day line accompanied by a positive daily close. Three consecutive trading sessions maintaining daily lows above the 200-day line with positive closes. By adhering to objective technical guardrails, conducting bar-by-bar historical studies of past market cycles (such as 1994–1995 and 1998), and maintaining curated watchlists of relative strength leaders, market participants ensure they remain protected during corrective phases and fully prepared to capitalize on the next confirmed bull market expansion."
+        },
+        {
+          "title": "[ Sub-50-Day SMA ]",
+          "text": "10% --> SPEED LIMIT: 10% to 25% Exposure (Small Pilot Positions)."
+        }
+      ],
+      "sections": [
+        {
+          "number": 1,
+          "title": "Broad Index Dynamics & Technical Line in the Sand",
+          "kind": "indexes",
+          "items": [
+            {
+              "title": "",
+              "text": "The major benchmark indexes exhibited sharp internal divergence during the Friday session. The NASDAQ Composite led performance on the upside, gaining over 1.0% as select mega-cap technology names attracted capital. In contrast, the S&P 500 surrendered earlier intraday highs to finish with a modest gain of 0.25%. Small-cap equities and industrial benchmarks faced ongoing selling pressure, with both the Dow Jones Industrial Average and the Russell 2000 reversing lower to close down 0.3%. A critical indicator of market breadth under performance emerged in the S&P 500 Equal-Weight Index (RSP). Following a severe 2.8% distribution breakdown below its 50-day moving average line on Thursday—a single-day decline reminiscent of systemic liquidation days—the RSP dropped an additional 0.2% on Friday. This persistent underperformance by the average stock underscores that recent index advances remain narrowly concentrated rather than broad-based. Benchmark Index\tFriday Session Performance\tKey Technical Level & Structural Context NASDAQ Composite\t+1.05%\tLeading upside; remaining below 21-day EMA and 200-day SMA guardrails."
+            },
+            {
+              "title": "S&P 500 (SPY)",
+              "text": "+0.25%\tOff intraday highs; constrained directly beneath the 200-day moving average line. Dow Jones Industrial\t-0.30%\tReversed lower intraday; failing to hold short-term moving average support."
+            },
+            {
+              "title": "Russell 2000 (IWM)",
+              "text": "0.30%\tUnderperforming small-cap index; retreating below key moving averages."
+            },
+            {
+              "title": "Equal-Weight S&P (RSP)",
+              "text": "0.20%\tBroke 50-day line by 2.8% on Thursday; confirms severe underlying breadth decay. The formal market status remains locked in a correction phase following the failure of prior follow-through day (FTD) signals. The initial rally attempt began off the absolute low, established by a massive gap-up session (Day 1 of the rally attempt). Under standard Investor's Business Daily methodology, the low of the rally attempt serves as a hard floor on an intraday basis; undercutting this level invalidates the entire structure and requires establishing a new rally day. Although a follow-through day in spirit occurred during the holiday-shortened Black Friday session—matching historical exceptions made by William O'Neil in 2012 and on Columbus Day when bond markets alter standard volume expectations—and a formal volume-confirmed FTD occurred the following Monday with a subsequent +1.3% gain on Tuesday, both signals were subsequently invalidated. The technical \"line in the sand\"—defined by the natural low close of the Wednesday prior to Thanksgiving—was decisively breached on a closing basis during Thursday's liquidation. Because market volatility has expanded, the minimum percentage gain threshold required to qualify a valid follow-through day currently stands at 1.25% (calculated via a 200-day lookback of positive session daily changes). While Friday's intraday bounce briefly approached FTD territory, the NASDAQ failed to achieve the necessary 1.25% gain by the close. Furthermore, the index's structural position—trading far beneath its declining 21-day exponential moving average and in the lower half of its rally attempt range—renders any unconfirmed snapback highly vulnerable to further chop. RALLY ATTEMPT & FOLLOW-THROUGH DAY EVALUATION PROTOCOL [ Absolute Low / Wednesday Close ] <-- Hard Line in the Sand (Breached Dec 10) | +--> Intraday Undercut --> Invalidates Signal on Closing Basis | [ Follow-Through Day Threshold ] --> 1.25% Gain Required (Volatility-Adjusted) | +--> Failure to Reach Threshold + Sub-21-Day Position = No Action The 200-day moving average line on the S&P 500 represents the premier institutional line of demarcation. Large institution managers utilize the 200-day line as their primary benchmark; trading below it establishes a defensive, negative regime, whereas reclaiming it shifts the environment to positive territory."
+            },
+            {
+              "title": "NASDAQ Composite",
+              "text": "+1.05% benchmark index: NASDAQ Composite | friday session performance: +1.05% | key technical level structural context: Leading upside; remaining below 21-day EMA and 200-day SMA guardrails."
+            },
+            {
+              "title": "Dow Jones Industrial",
+              "text": "-0.30% benchmark index: Dow Jones Industrial | friday session performance: -0.30% | key technical level structural context: Reversed lower intraday; failing to hold short-term moving average support."
+            },
+            {
+              "title": "[ Absolute Low / Wednesday Close ]",
+              "text": "benchmark index: [ Absolute Low / Wednesday Close ] | friday session performance: <-- Hard Line in the Sand (Breached Dec 10)."
+            },
+            {
+              "title": "[ Follow-Through Day Threshold ]",
+              "text": "1.25% benchmark index: [ Follow-Through Day Threshold ] | friday session performance: --> 1.25% Gain Required (Volatility-Adjusted)."
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Macroeconomic Catalysts, Federal Reserve Policy, and Valuation Mechanics",
+          "kind": "macro",
+          "items": [
+            {
+              "title": "",
+              "text": "Market sentiment continues to digest the Federal Reserve's latest policy stance. The Federal Open Market Committee demonstrated unanimous backing for a disciplined focus on returning inflation to its 2% target. Financial markets have rapidly priced in additional interest rate hikes in Fed Funds futures contracts for January and subsequent meetings. While short-term equity markets reacted negatively to hawkish rate expectations, elevated interest rates execute a crucial long-term balancing function for the broader bull market. Over the past 18 months, mega-cap technology corporations engaged in an escalating capital expenditure arms race surrounding artificial intelligence infrastructure, with annual spending projections rising rapidly from $10 billion to $30 billion and upwards of $50 billion. Higher borrowing costs restrict easy access to fixed-income capital markets, forcing corporate management teams to moderate hyper-aggressive capital expenditure plans. By curbing speculative valuation expansion and moderating capital deployment, monetary policy tightening effectively prevents an unsustainable asset bubble, extending the durability of the overarching secular bull market cycle. FED RATE HIKES --> Higher Fixed-Income Borrowing Costs -> Moderated AI Capital Expenditure ($10B -> $30B -> $50B) -> Deflates Valuation Bubbles & Extends Secular Bull Market In addition to interest rate dynamics, macro energy movements provided sector-specific relief. A sharp decline in crude oil prices spurred a major 7% single-session rally in the U.S. Global Jets ETF (JETS), demonstrating how input cost reductions directly stimulate transportation equities even amidst broader market consolidation."
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Historical Precedents: The 1994–1995 Correction vs. Recency Bias",
+          "kind": "strategy",
+          "items": [
+            {
+              "title": "",
+              "text": "A primary cognitive vulnerability facing investors during market corrections is recency bias—the tendency to expect every pullback to mirror rapid V-shaped recoveries such as the April 2025 rebound or the swift tariff-tantrum rally. Historical market analysis reveals that major corrections during secular bull markets more frequently involve extended sideways consolidation and rotational chop beneath declining moving averages. The market environment of 1994–1995 provides a high-probability historical analogue for the current market structure. Occurring in the midst of the major 1982–2000 technology expansion, the 1994 correction featured a sharp initial breakdown below the 200-day moving average line, followed by weak rally attempts toward the 21-day line and repeated failures beneath a declining 50-day moving average line. HISTORICAL ANALOGUE: THE 1994-1995 CORRECTION SEQUENCE [ Phase 1 ] Breakdown through 200-Day SMA during Major Tech Expansion | [ Phase 2 ] Failed Rally Attempts beneath Declining 50-Day Moving Average | [ Phase 3 ] Multiple Undercuts & Shakeouts around 200-Day Line (Chop & Slop) | [ Phase 4 ] 200-Day Line Reclaimed + Trend Change Checklist Satisfied | [ Phase 5 ] Launch of Multi-Year Secular Bull Market (1995-2000 Expansion) During the 1994 structure, the market experienced repeated undercut-and-rally sequences, temporarily reclaiming the 200-day line before suffering secondary breakdowns that shook out unprepared traders. Investors who insisted on aggressive capital deployment while indexes remained below their 200-day line suffered severe capital depletion. Conversely, institutional traders who waited for the index to establish a valid trend change checklist—closing above the 200-day line, holding daily lows above the line, and maintaining three consecutive positive sessions above the 200-day line—preserved capital to participate fully in the historic 1995–2000 bull market."
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Individual Equity Analyses & Strategic Execution",
+          "kind": "stocks",
+          "items": [
+            {
+              "title": "",
+              "text": "While broad market indexes remain constrained, specific equities outside of vulnerable mega-cap hardware plays are developing constructive technical bases and relative strength characteristics. 4.1. Meta Platforms (META) — Reclaiming Moving Average Resistance As institutional capital rotates out of mega-cap technology leaders under structural distribution—such as Nvidia (NVDA), which exhibits severe chart damage, and Google (GOOGL)—capital is flowing selectively into Meta Platforms. Meta has closed back above its 50-day moving average line, offering a prospective tactical trade setup. To manage risk effectively in a volatile market environment, position exits should utilize a staggered stop-loss discipline rather than a single liquidation threshold. Execution Parameter\tTechnical Level / Price Trigger\tRisk Management Objective Primary Entry Zone\tReclaim of 50-day Moving Average Line\tCapitalize on mega-cap rotation out of damaged AI leaders. Staggered Stop 1\tSession Low of Entry Day\tTrims position early if immediate intraday reversal occurs. Staggered Stop 2\tBreach of 50-day Moving Average Line\tReduces exposure upon loss of intermediate support. Staggered Stop 3\tLow of Prior Session (Dec 10 Low)\tFinal liquidation threshold to prevent major capital drawdown. 4.2. Lattice Semiconductor (LSCC) — Blue Dot Relative Strength & Cyclical Turnaround Lattice Semiconductor registered a powerful 9% single-session advance, accompanied by an IBD \"Blue Dot\" indicator signaling that its Relative Strength (RS) line achieved a new high while the stock remains inside a broader consolidation base. Examining LSCC on a 20x logarithmic earnings scale reveals a classic cyclical turnaround profile. The stock's fundamental earnings curve displays a sharp upward slope following a cyclical trough. LSCC's chart pattern—characterized by extensive left-side base work followed by a rapid right-side ascent—mirrors the historical precedent established by Microsoft (MSFT) during its first major base breakout in 1990. Because right-side V-shaped base ascents carry elevated volatility, capital allocation should be restricted to small 1% to 2% pilot position sizes, utilizing recent swing lows as strict stop-loss points. 4.3. PriceSmart (PSMT) — Non-AI Consumer Growth & Earnings Trajectory PriceSmart represents a defensive, non-AI growth business model breaking out of a consolidated base structure. Operating a warehouse club retail model in international markets—reminiscent of William O'Neil's historical analysis of Price Company and Warren Buffett's investment in Costco—PSMT exhibits steady, consistent earnings trajectory on a 20x log scale. While PSMT does not possess the explosive earnings slope of high-beta technology turnarounds, its low-volatility price action offers a stable trade entry, utilizing the breakout session low as a rigid risk control level."
+            },
+            {
+              "title": "Execution Parameter",
+              "text": "Technical Level / Price Trigger | Risk Management Objective."
+            },
+            {
+              "title": "Primary Entry Zone",
+              "text": "Reclaim of 50-day Moving Average Line | Capitalize on mega-cap rotation out of damaged AI leaders."
+            },
+            {
+              "title": "Staggered Stop 1",
+              "text": "Session Low of Entry Day | Trims position early if immediate intraday reversal occurs."
+            },
+            {
+              "title": "Staggered Stop 2",
+              "text": "Breach of 50-day Moving Average Line | Reduces exposure upon loss of intermediate support."
+            },
+            {
+              "title": "Staggered Stop 3",
+              "text": "Low of Prior Session (Dec 10 Low) | Final liquidation threshold to prevent major capital drawdown."
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Technical Indicator Toolkit & Portfolio Governance",
+          "kind": "strategy",
+          "items": [
+            {
+              "title": "",
+              "text": "To eliminate emotional bias during market correction phases, institutional managers rely on quantitative technical indicators to measure market health and dictate portfolio position-sizing rules. 5.1. Webbonacci, Webby RSI, and Bob Marley ATR Metrics A multi-tiered indicator suite provides clear diagnostic feedback on current market trends:."
+            },
+            {
+              "title": "Webbonacci Moving Average Alignment",
+              "text": "Utilizes Fibonacci-sequenced exponential moving averages (3, 5, 8, 13, 21) to calculate structural alignment scores. While healthy bull market regimes lock at maximum reading (+45), the NASDAQ Composite currently registers a weak +4 score, reflecting severe short-term trend decay."
+            },
+            {
+              "title": "Webby RSI (ATR Distance from 21-Day EMA)",
+              "text": "Measures the distance between daily session lows and the 21-day EMA in Average True Range (ATR) units. The indicator currently displays a \"wall of burnt orange\"—signifying that session highs remain suppressed below the 21-day line—warning of potential volatility spikes."
+            },
+            {
+              "title": "Bob Marley Off-High Pullback Metric",
+              "text": "Tracks pullback depth in ATRs relative to all-time highs. Normal, orderly pullbacks hold within 4.5 ATRs (the green zone). The current market correction has broken through normal support bands, increasing structural vulnerability."
+            },
+            {
+              "title": "50-Day Regression Channel",
+              "text": "Evaluates price deviation from the 50-day line of best fit (\"Home Base\"). The S&P 500 currently trades near -1 standard deviation, requiring a minimum of three consecutive days above +1 standard deviation to confirm structural recovery. 5.2. Trend Change Checklist & Position-Sizing Rules To preserve capital until broad market conditions improve, portfolio managers must enforce strict governance rules based on moving average thresholds: PORTFOLIO EXPOSURE SPEED LIMITS [ Sub-200-Day SMA ] --> SPEED LIMIT: 0% to 10% Exposure (Cash Preservation / Defense) [ Sub-50-Day SMA ] --> SPEED LIMIT: 10% to 25% Exposure (Small Pilot Positions) [ Above 21-Day EMA ] --> SPEED LIMIT: 25% to 50% Exposure (Incremental Scaling) [ Trend Checklist ] --> SPEED LIMIT: 100% Exposure (Full Capital Deployment) 1. Underneath the 200-Day Moving Average Line: Restrict overall portfolio exposure to cash or minimal pilot positions (0% to 10%). Focus exclusively on capital preservation and defense. 2. Underneath the 50-Day Moving Average Line: Limit position sizing to 1% or 2% tracking allocations across diversified, non-correlated industry groups (e.g., retail, aerospace/travel, healthcare). 3. Execution of Webby's Trend Change Checklist: Delay full institutional capital deployment until the S&P 500 satisfies all three checklist criteria: A closing price above the 200-day moving average line. A daily session low above the 200-day line accompanied by a positive daily close. Three consecutive trading sessions maintaining daily lows above the 200-day line with positive closes. By adhering to objective technical guardrails, conducting bar-by-bar historical studies of past market cycles (such as 1994–1995 and 1998), and maintaining curated watchlists of relative strength leaders, market participants ensure they remain protected during corrective phases and fully prepared to capitalize on the next confirmed bull market expansion."
+            },
+            {
+              "title": "[ Sub-50-Day SMA ]",
+              "text": "10% --> SPEED LIMIT: 10% to 25% Exposure (Small Pilot Positions)."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "timestamp": "2026-12-10T20:00:00+00:00",
       "header": "Thursday, December 10, 2026's Report",
       "headline": "The global equity landscape experienced severe distribution during the December 10 session, marked by synchronized, high-volume selling across major market benchmarks, the technical invalidation of the recent follow-through day (FTD) rally attempt, and a systemic breakdown that extended beyond growth tech into heretofore resilient defensive safe havens.",
@@ -1267,7 +1488,9 @@
           ]
         }
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-04T20:00:00+00:00",
       "header": "Friday, December 4, 2026's Report",
@@ -1709,9 +1932,7 @@
           ]
         }
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-03T20:00:00+00:00",
       "header": "Thursday, December 3, 2026's Report",
@@ -5144,7 +5365,9 @@
           ]
         }
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-18T20:00:00+00:00",
       "header": "Wednesday, November 18, 2026's Report",
@@ -5432,9 +5655,7 @@
           ]
         }
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-17T20:00:00+00:00",
       "header": "Tuesday, November 17, 2026's Report",
