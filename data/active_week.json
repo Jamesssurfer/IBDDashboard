@@ -1,5 +1,373 @@
 [
   {
+    "timestamp": "2026-12-21T20:00:00+00:00",
+    "header": "Monday, December 21, 2026's Report",
+    "headline": "The equity market opened the Christmas holiday week with broad-based momentum, marking a fourth consecutive daily gain across key equity benchmarks.",
+    "summary": "The equity market opened the Christmas holiday week with broad-based momentum, marking a fourth consecutive daily gain across key equity benchmarks. As documented in market commentary from Investor's Business Daily featuring senior markets writer Ken Shrieve and senior market strategist Mike Webster, major indexes experienced initial gap-up price action before consolidating off intraday highs. While institutional buying has propelled benchmark indexes off recent swing lows, technical price structure reveals significant overhead supply tests immediately ahead, specifically at key 50-day and 200-day moving averages. Concurrently, market breadth shows notable improvement across equal-weighted indexes, while underlying growth stock leadership—particularly within computer and enterprise software—continues to demonstrate superior relative strength.",
+    "indexes": [
+      {
+        "name": "NASDAQ Composite",
+        "pct": "+0.5%",
+        "action": "+0.5% equity index benchmark: NASDAQ Composite | daily price change: +0.5% | key technical levels observed: 25,017 Close / 25,000 Intraday Test | technical support resistance status: Below 200-Day Moving Average; Defending 21-Day Moving Average Lows."
+      },
+      {
+        "name": "S&P 500 (SPY Proxy)",
+        "pct": "+0.7%",
+        "action": "+0.7% equity index benchmark: S&P 500 (SPY Proxy) | daily price change: +0.7% | key technical levels observed: Approaching 200-Day Moving Average | technical support resistance status: Below Dual Resistance: 200-Day & 50-Day Moving Averages."
+      },
+      {
+        "name": "Dow Jones Industrial Average",
+        "pct": "+0.5%",
+        "action": "+0.5% equity index benchmark: Dow Jones Industrial Average | daily price change: +0.5% | key technical levels observed: Fourth Consecutive Daily Advance | technical support resistance status: Consolidating Below Overhead Moving Average Clusters."
+      },
+      {
+        "name": "Russell 2000 Index",
+        "pct": "+0.2%",
+        "action": "+0.2% equity index benchmark: Russell 2000 Index | daily price change: +0.2% | key technical levels observed: Lagging Large-Cap Counterparts | technical support resistance status: Underperforming Growth Leaders; Defending Recent Swing Base."
+      },
+      {
+        "name": "NASDAQ Exchange Advance/Decline",
+        "pct": "",
+        "action": "Barely Positive Net Advancers."
+      },
+      {
+        "name": "NYSE Advance/Decline Ratio",
+        "pct": "",
+        "action": "Under 2-to-1 Positive Expansion."
+      },
+      {
+        "name": "NASDAQ 100 Equal Weight (QQQE)",
+        "pct": "",
+        "action": "Holding Above 50-Day & 200-Day Lines."
+      },
+      {
+        "name": "S&P 500 Equal Weight (RSP)",
+        "pct": "",
+        "action": "Testing 50-Day Line After Explosive 3-Day Rally Analysis of equal-weighted structural proxies highlights significant underlying technical strength:."
+      },
+      {
+        "name": "NASDAQ 100 Equal Weight ETF (QQQE)",
+        "pct": "",
+        "action": "Demonstrating robust underlying momentum, QQQE registered three consecutive days of powerful gains late in the prior week, successfully reclaiming both its 200-day and 50-day moving average lines. During Monday's session, QQQE consolidated cleanly, holding virtually unchanged and surrendering no meaningful price terrain despite broader index pullbacks off session highs."
+      },
+      {
+        "name": "S&P 500 Equal Weight ETF (RSP)",
+        "pct": "",
+        "action": "Following an explosive three-day surge off market lows, RSP advanced directly into its 50-day moving average line. Although encountering intraday resistance at this key threshold, RSP closed near session highs, substantiating broader market participation and reinforcing the structural case for an institutional market bottom."
+      },
+      {
+        "name": "Exchange Advance-Decline Dynamics",
+        "pct": "",
+        "action": "Market breadth on the NASDAQ exchange finished slightly positive, while the New York Stock Exchange posted a positive advance-decline ratio of under 2-to-1. While not reflective of blow-out buying, the breadth data confirms positive market tide without severe distribution pressure."
+      }
+    ],
+    "macro": [
+      {
+        "title": "",
+        "text": "The macroeconomic environment and holiday calendar impose specific tactical constraints on market participants. Senior market strategist Mike Webster emphasized on IBD Live that trading volume during shortened holiday sessions typically contracts, altering standard technical volume interpretation. Macroeconomic & Tactical Risk Radar."
+      },
+      {
+        "title": "Holiday Volume Mechanics",
+        "text": "4-Day Session (Christmas Friday Closure)."
+      },
+      {
+        "title": "Expected Liquidity",
+        "text": "Light Turnover / Potential Outsized Price Swings."
+      },
+      {
+        "title": "Monetary Policy Overhead",
+        "text": "Fed Rate Hike Expectations Heading into 2027."
+      },
+      {
+        "title": "Structural Headwinds",
+        "text": "Potential Resurgence of Institutional Distribution Trading operations across the holiday-shortened four-day work week require calibrated expectations regarding volume metrics. Institutional turnover is expected to remain subdued leading into the Christmas holiday closure. As noted in Senior Market Strategist Mike Webster's framework, low-volume trading environments can generate amplified price volatility in either direction; however, orderly, low-volume price consolidation above short-term moving averages represents a constructive technical holding pattern. Looking ahead toward the calendar turn into 2027, macroeconomic headwinds remain active. Equity markets continue to absorb expectations regarding Federal Reserve interest rate policy, with potential rate increases anticipated as the new year unfolds. Institutional market writers warn that while the current Santa Claus rally demonstrates positive momentum, traders must monitor whether institutional distribution days re-emerge in January or if the prevailing uptrend sustains its trajectory."
+      }
+    ],
+    "sectors": [
+      {
+        "name": "",
+        "tickers": [],
+        "pct": "",
+        "action": "Sector rotation analysis reveals marked divergence within technology sub-groups, with enterprise software demonstrating clear leadership while semiconductor capital shifts into a digestion phase. Sector ETF Performance Overview."
+      },
+      {
+        "name": "iShares Expanded Tech-Software Sector ETF (IGV)",
+        "tickers": [
+          "IGV"
+        ],
+        "pct": "+3.2%",
+        "action": "Reclaimed 50-Day Line and Horizontal Resistance on Friday (+3.2% Gain on Heavy Volume); Continued Outperformance Monday Despite Late Session Pullback."
+      },
+      {
+        "name": "VanEck Semiconductor ETF (SMH)",
+        "tickers": [
+          "SMH"
+        ],
+        "pct": "",
+        "action": "Sat Out Monday Market Rally; Pausing Below Overhead Moving Average Clusters."
+      },
+      {
+        "name": "The iShares Expanded Tech-Software Sector ETF (IGV)",
+        "tickers": [
+          "IGV"
+        ],
+        "pct": "+3.2%",
+        "action": "displayed decisive technical momentum, following up Friday's +3.2% high-volume surge through its 50-day moving average and horizontal resistance with continued relative outperformance. Software equities demonstrated isolated strength, standing out as a primary incubator of top-rated fundamental growth candidates heading into 2027. Conversely, semiconductor equities, as tracked by the VanEck Semiconductor ETF (SMH), paused during Monday's session, sitting out the NASDAQ's initial advance and highlighting the necessity of selective sub-group positioning."
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "TPC",
+        "tickers": [
+          "TPC"
+        ],
+        "company": "Tutor Perini Corporation",
+        "pct": "",
+        "action": "Heavy Construction Specialty Leader Tutor Perini Corporation presents a compelling fundamental growth profile coupled with an emerging technical breakout attempt within the specialty heavy construction space. Metric / Parameter\tValue / Technical Status\tOperational & Fundamental Context Industry Group Rank\tHeavy Construction Sub-Group\tNon-leading group producing standalone fundamental leaders. | Relative Strength (RS): Line\tRS Line Blue Dot (New Highs)\tOutperforming broad S&P 500 index baseline Accumulation/Distribution\tA+ Rating\tTop-tier institutional accumulation over recent weeks Earnings Performance\tTriple-Digit EPS Growth\tExceptional quarterly EPS expansion & solid annual estimates Technical Base Profile\tNeighboring Consolidation Bases\tAttempting breakout; upside reversal on heavy Friday volume Tutor Perini has trended steadily higher across neighboring base patterns, constructing an RS line blue dot on IBD charts as its relative strength line reached fresh new high territory. Fundamentals are exceptional, highlighted by triple-digit earnings growth in recent quarters and strong institutional backing reflected in an A+ Accumulation/Distribution rating. Although closing slightly off session highs, TPC logged strong buying volume on Friday with a robust upside reversal, positioning the stock as a key watch candidate as market follow-through days confirm higher market prices."
+      },
+      {
+        "ticker": "SPOT",
+        "tickers": [
+          "SPOT"
+        ],
+        "company": "Spotify Technology S.A.",
+        "pct": "+2.0%",
+        "action": "Commercial Audio Streaming Giant Spotify Technology S.A., operating within the computer software industry group (ranked 10 out of 145 IBD industry groups), demonstrates a classic post-breakout pullback to key moving average support. Spotify Technical Base & Support Framework. | Base Pattern: Bottoming Base Breakout Followed by Consolidation. | Key Support Test: First Legitimate Test of 50-Day Moving Average (~$600 Level). | Daily Action: +2.0% Gain Finding Bouncing Support at 50-Day Line. | Scale Metrics: Exceeded 300 Million Paid Subscribers in Q3 Report Spotify represents a textbook technical entry setup, offering an initial 50-day moving average test following a successful bottoming base breakout near the $600 psychological level. Spotify advanced +2.0% on Monday, finding exact support at its 50-day line. Fundamentally, Spotify dominates music streaming, having surpassed 300 million paid subscribers in its Q3 financial release. While quarterly earnings experienced minor transient hiccups, steady top-line revenue expansion and strong projected earnings acceleration for the upcoming fiscal year support starting or adding to positions at 50-day technical support."
+      },
+      {
+        "ticker": "SHOP",
+        "tickers": [
+          "SHOP"
+        ],
+        "company": "Shopify Inc.",
+        "pct": "+5.0%",
+        "action": "Cloud Commerce Enterprise Software Leader Shopify Inc., positioned in the enterprise computer software group (ranked 21 out of 145 IBD industry groups), logged a decisive actionable move by breaking out from a handle structure. Technical & Fundamental Dimension\tMarket Metric / Observed Characteristic Base Pattern Structure\tClassic Cup with Short Handle Consolidation Daily Price Action\t+5.0% Advance; Closing Near Session Highs Volume Characteristics\tExpanding Turnover Volume on Breakout Relative Strength Trend\tUpward-Sloping RS Line in High Ground Fundamental Growth Trajectory\tRapid Top-Line Revenue & EPS Projections (2026–2027) Shopify surged nearly +5.0% on Monday, executing a mini-breakout from a concise handle pattern formed over several sessions within a broader cup base. Volume picked up noticeably as price action accelerated into short-term high ground toward the closing bell. Shopify's cloud-based commerce platform continues to capture rapid merchant expansion, translating into robust top-line revenue growth and expanding earnings multiples. With the stock breaking out within a confirmed market uptrend, SHOP represents a high-conviction growth story with exceptional relative strength. | Industry Group Rank: metric parameter: Industry Group Rank | value technical status: Heavy Construction Sub-Group | operational fundamental context: Non-leading group producing standalone fundamental leaders. | Relative Strength (RS) Line: metric parameter: Relative Strength (RS) Line | value technical status: RS Line Blue Dot (New Highs) | operational fundamental context: Outperforming broad S&P 500 index baseline. | Accumulation/Distribution: metric parameter: Accumulation/Distribution | value technical status: A+ Rating | operational fundamental context: Top-tier institutional accumulation over recent weeks. | Earnings Performance: metric parameter: Earnings Performance | value technical status: Triple-Digit EPS Growth | operational fundamental context: Exceptional quarterly EPS expansion & solid annual estimates. | Technical Base Profile: metric parameter: Technical Base Profile | value technical status: Neighboring Consolidation Bases | operational fundamental context: Attempting breakout; upside reversal on heavy Friday volume. | Technical & Fundamental Dimension: metric parameter: Technical & Fundamental Dimension | value technical status: Market Metric / Observed Characteristic. | Base Pattern Structure: metric parameter: Base Pattern Structure | value technical status: Classic Cup with Short Handle Consolidation. | Daily Price Action: +5.0% metric parameter: Daily Price Action | value technical status: +5.0% Advance; Closing Near Session Highs. | Volume Characteristics: metric parameter: Volume Characteristics | value technical status: Expanding Turnover Volume on Breakout. | Relative Strength Trend: metric parameter: Relative Strength Trend | value technical status: Upward-Sloping RS Line in High Ground. | Fundamental Growth Trajectory: metric parameter: Fundamental Growth Trajectory | value technical status: Rapid Top-Line Revenue & EPS Projections (2026–2027)."
+      }
+    ],
+    "strategy": [
+      {
+        "title": "",
+        "text": "Investor's Business Daily guidelines currently establish recommended equity market exposure at 40% to 60%, reflecting a cautious, deliberate re-entry posture while major indexes remain beneath 200-day moving average lines. Institutional Exposure Protocol (40% to 60% Target Allocation) Cautious, deliberate capital allocation balancing risk control with strategic re-entry into growth equity leaders. To navigate current holiday trading dynamics and overhead index resistance, equity investors should execute the following five-part tactical protocol: 1. Maintain Exposure Limits Below Overhead Moving Averages: Cap portfolio exposure within the recommended 40% to 60% range. Avoid aggressive margin utilization or full capital deployment until major benchmarks decisively clear and hold above their 200-day and 50-day moving averages. 2. Execute Incremental Position Sizing on Breakouts: Initiate pilot positions (e.g., 25% to 50% of full position size) on stocks executing valid base breakouts or testing key 50-day moving average support, such as Shopify or Spotify. Scale into full position weighting only after positions generate open profits. 3. Monitor Low-Volume Pullbacks and Consolidation: Expect light trading volume throughout the holiday-shortened session. Require that pullbacks across broad indexes and held portfolio growth stocks occur on contracting volume above rising 21-day and 50-day moving averages. 4. Prioritize Relative Strength Leaders with Top-Tier Fundamentals: Focus capital placement strictly on equities displaying upward-trending RS lines (or RS line blue dots) alongside A+ Accumulation/Distribution ratings and robust top-line revenue growth, avoiding laggards without institutional sponsorship. 5. Enforce Strict Stop-Loss Discipline Ahead of New Year Macro Headwinds: Maintain hard stop-loss rules (7% to 8% below purchase price) to protect principal against potential early 2027 macroeconomic headwinds, monetary policy announcements, or unexpected re-emergence of institutional distribution days."
+      }
+    ],
+    "sections": [
+      {
+        "number": 1,
+        "title": "Broad Market Structure and Technical Resistance Landscape",
+        "kind": "indexes",
+        "items": [
+          {
+            "title": "",
+            "text": "The major market averages extended their multi-day recovery rally, driven by early-session buying that pushed broad indexes toward major technical threshold tests. Although prices backed off session highs into the closing bell, the underlying market structure reflects persistent institutional support following powerful price surges established late in the prior week. Equity Index / Benchmark\tDaily Price Change (%)\tKey Technical Levels Observed\tTechnical Support / Resistance Status NASDAQ Composite\t+0.5%\t25,017 Close / 25,000 Intraday Test\tBelow 200-Day Moving Average; Defending 21-Day Moving Average Lows S&P 500 (SPY Proxy)\t+0.7%\tApproaching 200-Day Moving Average\tBelow Dual Resistance: 200-Day & 50-Day Moving Averages Dow Jones Industrial Average\t+0.5%\tFourth Consecutive Daily Advance\tConsolidating Below Overhead Moving Average Clusters Russell 2000 Index\t+0.2%\tLagging Large-Cap Counterparts\tUnderperforming Growth Leaders; Defending Recent Swing Base The NASDAQ Composite advanced +0.5%, gapping higher at the market open and attempting a psychological breakout through the 25,000 round-number threshold before settling at 25,017. Technical tape reading indicates that the NASDAQ encountered overhead supply just underneath its 200-day moving average, which represents the primary technical barrier required for long-term trend confirmation. Crucially, market technicals demonstrate constructive downside defense, as the daily price lows over consecutive sessions remained strictly above the rising 21-day moving average line. The S&P 500, evaluated alongside the SPDR S&P 500 ETF Trust (SPY) proxy, surged +0.7% to log its fourth straight gain. Unlike the NASDAQ Composite, which cleared its short-term swing high from prior weeks, the S&P 500 faces a more complex technical overhead structure. The index is approaching a critical rendezvous with its 200-day moving average, above which sits additional overhead resistance at its declining 50-day moving average. The Dow Jones Industrial Average matched the NASDAQ's +0.5% gain, while small-cap equities lagged, as evidenced by a modest +0.2% advance in the Russell 2000 Index."
+          },
+          {
+            "title": "NASDAQ Composite",
+            "text": "+0.5% equity index benchmark: NASDAQ Composite | daily price change: +0.5% | key technical levels observed: 25,017 Close / 25,000 Intraday Test | technical support resistance status: Below 200-Day Moving Average; Defending 21-Day Moving Average Lows."
+          },
+          {
+            "title": "S&P 500 (SPY Proxy)",
+            "text": "+0.7% equity index benchmark: S&P 500 (SPY Proxy) | daily price change: +0.7% | key technical levels observed: Approaching 200-Day Moving Average | technical support resistance status: Below Dual Resistance: 200-Day & 50-Day Moving Averages."
+          },
+          {
+            "title": "Dow Jones Industrial Average",
+            "text": "+0.5% equity index benchmark: Dow Jones Industrial Average | daily price change: +0.5% | key technical levels observed: Fourth Consecutive Daily Advance | technical support resistance status: Consolidating Below Overhead Moving Average Clusters."
+          },
+          {
+            "title": "Russell 2000 Index",
+            "text": "+0.2% equity index benchmark: Russell 2000 Index | daily price change: +0.2% | key technical levels observed: Lagging Large-Cap Counterparts | technical support resistance status: Underperforming Growth Leaders; Defending Recent Swing Base."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Market Breadth Analysis and Equal-Weighted Index Technicals",
+        "kind": "indexes",
+        "items": [
+          {
+            "title": "",
+            "text": "Market participation under the surface provides critical context for evaluating the sustainability of the current rally attempt. Broad market breadth metrics reveal an expanding base of accumulating stocks, with equal-weighted benchmark indexes outperforming capitalization-weighted proxies during key technical recovery swings. Market Breadth & Participation Summary."
+          },
+          {
+            "title": "NASDAQ Exchange Advance/Decline",
+            "text": "Barely Positive Net Advancers."
+          },
+          {
+            "title": "NYSE Advance/Decline Ratio",
+            "text": "Under 2-to-1 Positive Expansion."
+          },
+          {
+            "title": "NASDAQ 100 Equal Weight (QQQE)",
+            "text": "Holding Above 50-Day & 200-Day Lines."
+          },
+          {
+            "title": "S&P 500 Equal Weight (RSP)",
+            "text": "Testing 50-Day Line After Explosive 3-Day Rally Analysis of equal-weighted structural proxies highlights significant underlying technical strength:."
+          },
+          {
+            "title": "NASDAQ 100 Equal Weight ETF (QQQE)",
+            "text": "Demonstrating robust underlying momentum, QQQE registered three consecutive days of powerful gains late in the prior week, successfully reclaiming both its 200-day and 50-day moving average lines. During Monday's session, QQQE consolidated cleanly, holding virtually unchanged and surrendering no meaningful price terrain despite broader index pullbacks off session highs."
+          },
+          {
+            "title": "S&P 500 Equal Weight ETF (RSP)",
+            "text": "Following an explosive three-day surge off market lows, RSP advanced directly into its 50-day moving average line. Although encountering intraday resistance at this key threshold, RSP closed near session highs, substantiating broader market participation and reinforcing the structural case for an institutional market bottom."
+          },
+          {
+            "title": "Exchange Advance-Decline Dynamics",
+            "text": "Market breadth on the NASDAQ exchange finished slightly positive, while the New York Stock Exchange posted a positive advance-decline ratio of under 2-to-1. While not reflective of blow-out buying, the breadth data confirms positive market tide without severe distribution pressure."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Macroeconomic Drivers, Federal Reserve Policy, and Volume Mechanics",
+        "kind": "macro",
+        "items": [
+          {
+            "title": "",
+            "text": "The macroeconomic environment and holiday calendar impose specific tactical constraints on market participants. Senior market strategist Mike Webster emphasized on IBD Live that trading volume during shortened holiday sessions typically contracts, altering standard technical volume interpretation. Macroeconomic & Tactical Risk Radar."
+          },
+          {
+            "title": "Holiday Volume Mechanics",
+            "text": "4-Day Session (Christmas Friday Closure)."
+          },
+          {
+            "title": "Expected Liquidity",
+            "text": "Light Turnover / Potential Outsized Price Swings."
+          },
+          {
+            "title": "Monetary Policy Overhead",
+            "text": "Fed Rate Hike Expectations Heading into 2027."
+          },
+          {
+            "title": "Structural Headwinds",
+            "text": "Potential Resurgence of Institutional Distribution Trading operations across the holiday-shortened four-day work week require calibrated expectations regarding volume metrics. Institutional turnover is expected to remain subdued leading into the Christmas holiday closure. As noted in Senior Market Strategist Mike Webster's framework, low-volume trading environments can generate amplified price volatility in either direction; however, orderly, low-volume price consolidation above short-term moving averages represents a constructive technical holding pattern. Looking ahead toward the calendar turn into 2027, macroeconomic headwinds remain active. Equity markets continue to absorb expectations regarding Federal Reserve interest rate policy, with potential rate increases anticipated as the new year unfolds. Institutional market writers warn that while the current Santa Claus rally demonstrates positive momentum, traders must monitor whether institutional distribution days re-emerge in January or if the prevailing uptrend sustains its trajectory."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Sector ETF Rotations and Technology Sub-Group Dynamics",
+        "kind": "sectors",
+        "items": [
+          {
+            "title": "",
+            "text": "Sector rotation analysis reveals marked divergence within technology sub-groups, with enterprise software demonstrating clear leadership while semiconductor capital shifts into a digestion phase. Sector ETF Performance Overview."
+          },
+          {
+            "title": "iShares Expanded Tech-Software Sector ETF (IGV)",
+            "text": "Reclaimed 50-Day Line and Horizontal Resistance on Friday (+3.2% Gain on Heavy Volume); Continued Outperformance Monday Despite Late Session Pullback."
+          },
+          {
+            "title": "VanEck Semiconductor ETF (SMH)",
+            "text": "Sat Out Monday Market Rally; Pausing Below Overhead Moving Average Clusters."
+          },
+          {
+            "title": "The iShares Expanded Tech-Software Sector ETF (IGV)",
+            "text": "displayed decisive technical momentum, following up Friday's +3.2% high-volume surge through its 50-day moving average and horizontal resistance with continued relative outperformance. Software equities demonstrated isolated strength, standing out as a primary incubator of top-rated fundamental growth candidates heading into 2027. Conversely, semiconductor equities, as tracked by the VanEck Semiconductor ETF (SMH), paused during Monday's session, sitting out the NASDAQ's initial advance and highlighting the necessity of selective sub-group positioning."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "High-Conviction Individual Stock Technical and Fundamental Setups",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "",
+            "text": "Selective capital placement requires aligning outstanding fundamental earnings expansion with elite technical base structures. Analysis from Investor's Business Daily highlights three actionable market leaders across heavy construction, digital audio streaming, and enterprise e-commerce software."
+          },
+          {
+            "title": "Tutor Perini Corporation (TPC)",
+            "text": "Heavy Construction Specialty Leader Tutor Perini Corporation presents a compelling fundamental growth profile coupled with an emerging technical breakout attempt within the specialty heavy construction space. Metric / Parameter\tValue / Technical Status\tOperational & Fundamental Context Industry Group Rank\tHeavy Construction Sub-Group\tNon-leading group producing standalone fundamental leaders."
+          },
+          {
+            "title": "Relative Strength (RS)",
+            "text": "Line\tRS Line Blue Dot (New Highs)\tOutperforming broad S&P 500 index baseline Accumulation/Distribution\tA+ Rating\tTop-tier institutional accumulation over recent weeks Earnings Performance\tTriple-Digit EPS Growth\tExceptional quarterly EPS expansion & solid annual estimates Technical Base Profile\tNeighboring Consolidation Bases\tAttempting breakout; upside reversal on heavy Friday volume Tutor Perini has trended steadily higher across neighboring base patterns, constructing an RS line blue dot on IBD charts as its relative strength line reached fresh new high territory. Fundamentals are exceptional, highlighted by triple-digit earnings growth in recent quarters and strong institutional backing reflected in an A+ Accumulation/Distribution rating. Although closing slightly off session highs, TPC logged strong buying volume on Friday with a robust upside reversal, positioning the stock as a key watch candidate as market follow-through days confirm higher market prices."
+          },
+          {
+            "title": "Spotify Technology S.A. (SPOT)",
+            "text": "Commercial Audio Streaming Giant Spotify Technology S.A., operating within the computer software industry group (ranked 10 out of 145 IBD industry groups), demonstrates a classic post-breakout pullback to key moving average support. Spotify Technical Base & Support Framework."
+          },
+          {
+            "title": "Base Pattern",
+            "text": "Bottoming Base Breakout Followed by Consolidation."
+          },
+          {
+            "title": "Key Support Test",
+            "text": "First Legitimate Test of 50-Day Moving Average (~$600 Level)."
+          },
+          {
+            "title": "Daily Action",
+            "text": "+2.0% Gain Finding Bouncing Support at 50-Day Line."
+          },
+          {
+            "title": "Scale Metrics",
+            "text": "Exceeded 300 Million Paid Subscribers in Q3 Report Spotify represents a textbook technical entry setup, offering an initial 50-day moving average test following a successful bottoming base breakout near the $600 psychological level. Spotify advanced +2.0% on Monday, finding exact support at its 50-day line. Fundamentally, Spotify dominates music streaming, having surpassed 300 million paid subscribers in its Q3 financial release. While quarterly earnings experienced minor transient hiccups, steady top-line revenue expansion and strong projected earnings acceleration for the upcoming fiscal year support starting or adding to positions at 50-day technical support."
+          },
+          {
+            "title": "Shopify Inc. (SHOP)",
+            "text": "Cloud Commerce Enterprise Software Leader Shopify Inc., positioned in the enterprise computer software group (ranked 21 out of 145 IBD industry groups), logged a decisive actionable move by breaking out from a handle structure. Technical & Fundamental Dimension\tMarket Metric / Observed Characteristic Base Pattern Structure\tClassic Cup with Short Handle Consolidation Daily Price Action\t+5.0% Advance; Closing Near Session Highs Volume Characteristics\tExpanding Turnover Volume on Breakout Relative Strength Trend\tUpward-Sloping RS Line in High Ground Fundamental Growth Trajectory\tRapid Top-Line Revenue & EPS Projections (2026–2027) Shopify surged nearly +5.0% on Monday, executing a mini-breakout from a concise handle pattern formed over several sessions within a broader cup base. Volume picked up noticeably as price action accelerated into short-term high ground toward the closing bell. Shopify's cloud-based commerce platform continues to capture rapid merchant expansion, translating into robust top-line revenue growth and expanding earnings multiples. With the stock breaking out within a confirmed market uptrend, SHOP represents a high-conviction growth story with exceptional relative strength."
+          },
+          {
+            "title": "Industry Group Rank",
+            "text": "metric parameter: Industry Group Rank | value technical status: Heavy Construction Sub-Group | operational fundamental context: Non-leading group producing standalone fundamental leaders."
+          },
+          {
+            "title": "Relative Strength (RS) Line",
+            "text": "metric parameter: Relative Strength (RS) Line | value technical status: RS Line Blue Dot (New Highs) | operational fundamental context: Outperforming broad S&P 500 index baseline."
+          },
+          {
+            "title": "Accumulation/Distribution",
+            "text": "metric parameter: Accumulation/Distribution | value technical status: A+ Rating | operational fundamental context: Top-tier institutional accumulation over recent weeks."
+          },
+          {
+            "title": "Earnings Performance",
+            "text": "metric parameter: Earnings Performance | value technical status: Triple-Digit EPS Growth | operational fundamental context: Exceptional quarterly EPS expansion & solid annual estimates."
+          },
+          {
+            "title": "Technical Base Profile",
+            "text": "metric parameter: Technical Base Profile | value technical status: Neighboring Consolidation Bases | operational fundamental context: Attempting breakout; upside reversal on heavy Friday volume."
+          },
+          {
+            "title": "Technical & Fundamental Dimension",
+            "text": "metric parameter: Technical & Fundamental Dimension | value technical status: Market Metric / Observed Characteristic."
+          },
+          {
+            "title": "Base Pattern Structure",
+            "text": "metric parameter: Base Pattern Structure | value technical status: Classic Cup with Short Handle Consolidation."
+          },
+          {
+            "title": "Daily Price Action",
+            "text": "+5.0% metric parameter: Daily Price Action | value technical status: +5.0% Advance; Closing Near Session Highs."
+          },
+          {
+            "title": "Volume Characteristics",
+            "text": "metric parameter: Volume Characteristics | value technical status: Expanding Turnover Volume on Breakout."
+          },
+          {
+            "title": "Relative Strength Trend",
+            "text": "metric parameter: Relative Strength Trend | value technical status: Upward-Sloping RS Line in High Ground."
+          },
+          {
+            "title": "Fundamental Growth Trajectory",
+            "text": "metric parameter: Fundamental Growth Trajectory | value technical status: Rapid Top-Line Revenue & EPS Projections (2026–2027)."
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Institutional Exposure Framework and Tactical Execution Rules",
+        "kind": "strategy",
+        "items": [
+          {
+            "title": "",
+            "text": "Investor's Business Daily guidelines currently establish recommended equity market exposure at 40% to 60%, reflecting a cautious, deliberate re-entry posture while major indexes remain beneath 200-day moving average lines. Institutional Exposure Protocol (40% to 60% Target Allocation) Cautious, deliberate capital allocation balancing risk control with strategic re-entry into growth equity leaders. To navigate current holiday trading dynamics and overhead index resistance, equity investors should execute the following five-part tactical protocol: 1. Maintain Exposure Limits Below Overhead Moving Averages: Cap portfolio exposure within the recommended 40% to 60% range. Avoid aggressive margin utilization or full capital deployment until major benchmarks decisively clear and hold above their 200-day and 50-day moving averages. 2. Execute Incremental Position Sizing on Breakouts: Initiate pilot positions (e.g., 25% to 50% of full position size) on stocks executing valid base breakouts or testing key 50-day moving average support, such as Shopify or Spotify. Scale into full position weighting only after positions generate open profits. 3. Monitor Low-Volume Pullbacks and Consolidation: Expect light trading volume throughout the holiday-shortened session. Require that pullbacks across broad indexes and held portfolio growth stocks occur on contracting volume above rising 21-day and 50-day moving averages. 4. Prioritize Relative Strength Leaders with Top-Tier Fundamentals: Focus capital placement strictly on equities displaying upward-trending RS lines (or RS line blue dots) alongside A+ Accumulation/Distribution ratings and robust top-line revenue growth, avoiding laggards without institutional sponsorship. 5. Enforce Strict Stop-Loss Discipline Ahead of New Year Macro Headwinds: Maintain hard stop-loss rules (7% to 8% below purchase price) to protect principal against potential early 2027 macroeconomic headwinds, monetary policy announcements, or unexpected re-emergence of institutional distribution days."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-18T20:00:00+00:00",
     "header": "Friday, December 18, 2026's Report",
     "headline": "The broad equity market executed a dramatic shift in character across three consecutive sessions of powerful gains, capping off the trading week ending December 18 with decisive technical reclamations.",
