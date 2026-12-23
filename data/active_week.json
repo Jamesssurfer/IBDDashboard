@@ -1,5 +1,226 @@
 [
   {
+    "timestamp": "2026-12-22T20:00:00+00:00",
+    "header": "Tuesday, December 22, 2026's Report",
+    "headline": "The December 22 trading session presented a pivotal technical test across major equity benchmarks.",
+    "summary": "The December 22 trading session presented a pivotal technical test across major equity benchmarks. Following an explosive three-day advance that marked the strongest three-day surge for the Nasdaq Composite and S&P 500 since April 2025, broad market indexes encountered overhead supply at primary moving average thresholds. A key catalyst for the session's weakness was the passage of the semiconductor chip export control law, which triggered a sharp sell-off in technology shares. As analyzed by Investor's Business Daily news editor Ed Carson and host Alexis Garcia, institutional investors utilized the anticipated regulatory milestone as a catalyst to take profits at logical technical resistance levels. While technology and chip hardware benchmarks suffered notable pullbacks, underlying market breadth demonstrated resilience across defensive growth, payment processing, and medical testing sectors.",
+    "indexes": [
+      {
+        "name": "S&P 500 (SPY)",
+        "pct": "-0.8%",
+        "action": "0.4%\tClosed in middle of range; near 200-day line\tTechnical pause near converging 50-day and 200-day moving averages Dow Jones Industrial\tFlat (Fractional Red)\tEncountered resistance at 21-day moving average\tSideways consolidation following multi-day recovery rally Russell 2000 (Small Caps)\t-0.8%\tRejected at 21-day moving average\tFacing sequential hurdles at 50-day, 200-day, and short-term highs."
+      },
+      {
+        "name": "S&P 500 Equal Weight (RSP)",
+        "pct": "0.1%",
+        "action": "0.1%+\tHeld near flatline\tStrong breadth outside technology hardware and mega-caps."
+      },
+      {
+        "name": "Nasdaq-100 Equal Weight (QQQE)",
+        "pct": "",
+        "action": "Negative Pullback\tPulled back from recovery highs\tBroad-based software and tech selling beyond top-tier mega-caps The technical rejection at moving average lines reflects an ongoing battle between recovery momentum and overhead supply. The Nasdaq Composite's ability to remain above its 21-day moving average preserves the short-term uptrend structure, though a decisive push back above the 50-day and 200-day moving averages is required to signal a durable market regime change. Small-cap equities and the Dow Jones Industrial Average continue to struggle at their respective 21-day moving averages, underscoring the layered technical hurdles currently confronting broader market participants."
+      },
+      {
+        "name": "Nasdaq Composite",
+        "pct": "-1.0%",
+        "action": "-1.0% benchmark index: Nasdaq Composite | session performance: -1.0%+ | key technical level action: Rebuffed at 50-day line; holds above 21-day line | underlying market structure: Closed off session lows; digesting best 3-day rally since April 2025."
+      },
+      {
+        "name": "Dow Jones Industrial",
+        "pct": "",
+        "action": "benchmark index: Dow Jones Industrial | session performance: Flat (Fractional Red) | key technical level action: Encountered resistance at 21-day moving average | underlying market structure: Sideways consolidation following multi-day recovery rally."
+      },
+      {
+        "name": "Russell 2000 (Small Caps)",
+        "pct": "-0.8%",
+        "action": "-0.8% benchmark index: Russell 2000 (Small Caps) | session performance: -0.8% | key technical level action: Rejected at 21-day moving average | underlying market structure: Facing sequential hurdles at 50-day, 200-day, and short-term highs."
+      }
+    ],
+    "macro": [
+      {
+        "title": "",
+        "text": "Macroeconomic drivers contributed to sector divergence during the session. The long-anticipated semiconductor export control law served as the primary fundamental catalyst for technology liquidations. Market participants treated the official enactment as a sell-the-news event, reminiscent of selling off following a widely forecasted milestone. Fixed income and commodity markets added complex inter-market signals to the equity backdrop:."
+      },
+      {
+        "title": "10-Year Treasury Yields",
+        "text": "Yields remained essentially flat throughout the trading session. In a typical risk-off environment marked by a 1%+ decline in the Nasdaq, Treasury yields would be expected to fall due to safe-haven bond buying. The absence of a yield decline highlighted underlying inflation and interest rate sensitivity."
+      },
+      {
+        "title": "Crude Oil (USO ETF)",
+        "text": "The United States Oil Fund rallied 3.4% during the session, driven by Middle East geopolitical friction and tanker attacks. Although global crude physical supplies remain adequate, security risks have significantly increased maritime shipping insurance premiums, driving energy prices higher and putting upward pressure on bond yields."
+      }
+    ],
+    "sectors": [
+      {
+        "name": "",
+        "tickers": [
+          "SMH",
+          "IGV"
+        ],
+        "pct": "5.0%",
+        "action": "Sector-level performance revealed a sharp divergence between technology hardware and enterprise software. The VanEck Semiconductor ETF (SMH) fell nearly 5.0%, retreating aggressively as it approached its 50-day moving average and short-term resistance levels. The magnitude of the drop in chip equities reflects market concerns regarding end-market demand and international regulatory compliance. While chip stocks do not necessarily need to lead the next market leg higher, preventing them from becoming persistent market losers is critical for broader index stability. Conversely, the iShares Expanded Tech-Software Sector ETF (IGV) pulled back 1.2%, moving back toward its 50-day moving average. Technical price action in IGV suggests the potential formation of a handle within a broader cup base above its 50-day moving average. A constructive handle consolidation in software ETF proxies would offer a viable base for high-relative-strength enterprise software equities to launch breakouts in subsequent sessions."
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "GH",
+        "tickers": [
+          "GH"
+        ],
+        "company": "Guardant Health",
+        "pct": "1%",
+        "action": "Guardant Health experienced a minor pull-back of 1% during the session, consolidating right on top of a primary trendline drawn across the high points of its base. This price action suggests the formation of a handle atop a double-bottom structure or broader consolidation pattern. A decisive breakout above the handle would place the stock above the midpoint of its base. Despite recent volatility across medical testing peers and intraday shakeouts during market pullbacks, Guardant Health's Relative Strength (RS) line remains near consolidation highs. The stock exhibits strong fundamental growth characteristics within the medical diagnostic space, positioning it as a resilient candidate for institutional watchlists. | Visa (V): Visa advanced 1.4% during the session, closing near the upper end of its range and approaching a proper cup-with-handle buy point of 441.49. The stock is currently actionable off a downtrend line break within the handle or as a bounce off its 50-day moving average. Long-term chart analysis highlights Visa's fundamental stability. While its Relative Strength line experienced a multi-year slump relative to high-beta momentum stocks, Visa's quarterly earnings line has steadily expanded without disruption. In an environment characterized by index choppiness and tech hardware volatility, Visa exemplifies defensive growth—combining consistent earnings expansion with low price volatility in the payment processing sector."
+      }
+    ],
+    "strategy": [
+      {
+        "title": "",
+        "text": "Navigating current market conditions requires adherence to systematic risk management rules to protect capital while preparing for potential breakout opportunities. 1. Monitor Moving Average Reclamations Do not increase broad market exposure until benchmark indexes decisively reclaim key overhead resistance. For the Nasdaq Composite, a sustained move above both the 50-day and 200-day moving averages is required to validate the sustainability of the recent three-day bounce."
+      }
+    ],
+    "sections": [
+      {
+        "number": 1,
+        "title": "Benchmark Technical Performance and Moving Average Defense",
+        "kind": "indexes",
+        "items": [
+          {
+            "title": "",
+            "text": "Equity indexes experienced a pull-back from intraday lows, maintaining structural support above key short-term trendlines despite significant overhead resistance. Benchmark Index\tSession Performance\tKey Technical Level Action\tUnderlying Market Structure Nasdaq Composite\t-1.0%+\tRebuffed at 50-day line; holds above 21-day line\tClosed off session lows; digesting best 3-day rally since April 2025."
+          },
+          {
+            "title": "S&P 500 (SPY)",
+            "text": "0.4%\tClosed in middle of range; near 200-day line\tTechnical pause near converging 50-day and 200-day moving averages Dow Jones Industrial\tFlat (Fractional Red)\tEncountered resistance at 21-day moving average\tSideways consolidation following multi-day recovery rally Russell 2000 (Small Caps)\t-0.8%\tRejected at 21-day moving average\tFacing sequential hurdles at 50-day, 200-day, and short-term highs."
+          },
+          {
+            "title": "S&P 500 Equal Weight (RSP)",
+            "text": "0.1%+\tHeld near flatline\tStrong breadth outside technology hardware and mega-caps."
+          },
+          {
+            "title": "Nasdaq-100 Equal Weight (QQQE)",
+            "text": "Negative Pullback\tPulled back from recovery highs\tBroad-based software and tech selling beyond top-tier mega-caps The technical rejection at moving average lines reflects an ongoing battle between recovery momentum and overhead supply. The Nasdaq Composite's ability to remain above its 21-day moving average preserves the short-term uptrend structure, though a decisive push back above the 50-day and 200-day moving averages is required to signal a durable market regime change. Small-cap equities and the Dow Jones Industrial Average continue to struggle at their respective 21-day moving averages, underscoring the layered technical hurdles currently confronting broader market participants."
+          },
+          {
+            "title": "Nasdaq Composite",
+            "text": "-1.0% benchmark index: Nasdaq Composite | session performance: -1.0%+ | key technical level action: Rebuffed at 50-day line; holds above 21-day line | underlying market structure: Closed off session lows; digesting best 3-day rally since April 2025."
+          },
+          {
+            "title": "Dow Jones Industrial",
+            "text": "benchmark index: Dow Jones Industrial | session performance: Flat (Fractional Red) | key technical level action: Encountered resistance at 21-day moving average | underlying market structure: Sideways consolidation following multi-day recovery rally."
+          },
+          {
+            "title": "Russell 2000 (Small Caps)",
+            "text": "-0.8% benchmark index: Russell 2000 (Small Caps) | session performance: -0.8% | key technical level action: Rejected at 21-day moving average | underlying market structure: Facing sequential hurdles at 50-day, 200-day, and short-term highs."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Macroeconomic Friction: Chip Export Laws, Crude Oil Surges, and Bond Yield Dynamics",
+        "kind": "macro",
+        "items": [
+          {
+            "title": "",
+            "text": "Macroeconomic drivers contributed to sector divergence during the session. The long-anticipated semiconductor export control law served as the primary fundamental catalyst for technology liquidations. Market participants treated the official enactment as a sell-the-news event, reminiscent of selling off following a widely forecasted milestone. Fixed income and commodity markets added complex inter-market signals to the equity backdrop:."
+          },
+          {
+            "title": "10-Year Treasury Yields",
+            "text": "Yields remained essentially flat throughout the trading session. In a typical risk-off environment marked by a 1%+ decline in the Nasdaq, Treasury yields would be expected to fall due to safe-haven bond buying. The absence of a yield decline highlighted underlying inflation and interest rate sensitivity."
+          },
+          {
+            "title": "Crude Oil (USO ETF)",
+            "text": "The United States Oil Fund rallied 3.4% during the session, driven by Middle East geopolitical friction and tanker attacks. Although global crude physical supplies remain adequate, security risks have significantly increased maritime shipping insurance premiums, driving energy prices higher and putting upward pressure on bond yields."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Sector ETF Rotations: Semiconductor Liquidations vs. Software Handle Formations",
+        "kind": "sectors",
+        "items": [
+          {
+            "title": "",
+            "text": "Sector-level performance revealed a sharp divergence between technology hardware and enterprise software. The VanEck Semiconductor ETF (SMH) fell nearly 5.0%, retreating aggressively as it approached its 50-day moving average and short-term resistance levels. The magnitude of the drop in chip equities reflects market concerns regarding end-market demand and international regulatory compliance. While chip stocks do not necessarily need to lead the next market leg higher, preventing them from becoming persistent market losers is critical for broader index stability. Conversely, the iShares Expanded Tech-Software Sector ETF (IGV) pulled back 1.2%, moving back toward its 50-day moving average. Technical price action in IGV suggests the potential formation of a handle within a broader cup base above its 50-day moving average. A constructive handle consolidation in software ETF proxies would offer a viable base for high-relative-strength enterprise software equities to launch breakouts in subsequent sessions."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Institutional Single-Stock Technical Analysis and Fundamental Growth",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "",
+            "text": "Despite broad market volatility, several growth and defensive leaders continue to construct actionable technical patterns. SpaceX (Private / Space Technology) SpaceX pulled back approximately 1% during the session, developing a constructive handle within a broader cup base pattern with a proper buy point of 166.18. Key technical parameters include support around the 156 level, where price consolidation is building a platform above the 50-day moving average. Volume contracted significantly during the recent two-day pullback, following heavy institutional buying on Friday. Fundamentally, SpaceX achieved a major operational milestone in its Starship program by successfully catching the main rocket stage after previously demonstrating booster capture capabilities. Reusing both stages is projected to dramatically reduce turnaround times and launch repair costs. While SpaceX generates substantial revenue, its cash flow is heavily absorbed by intensive capital expenditures—mirroring hyperscale infrastructure models such as Oracle. Nevertheless, SpaceX remains one of the few high-profile growth leaders trading constructively above its 50-day moving average."
+          },
+          {
+            "title": "Guardant Health (GH)",
+            "text": "Guardant Health experienced a minor pull-back of 1% during the session, consolidating right on top of a primary trendline drawn across the high points of its base. This price action suggests the formation of a handle atop a double-bottom structure or broader consolidation pattern. A decisive breakout above the handle would place the stock above the midpoint of its base. Despite recent volatility across medical testing peers and intraday shakeouts during market pullbacks, Guardant Health's Relative Strength (RS) line remains near consolidation highs. The stock exhibits strong fundamental growth characteristics within the medical diagnostic space, positioning it as a resilient candidate for institutional watchlists."
+          },
+          {
+            "title": "Visa (V)",
+            "text": "Visa advanced 1.4% during the session, closing near the upper end of its range and approaching a proper cup-with-handle buy point of 441.49. The stock is currently actionable off a downtrend line break within the handle or as a bounce off its 50-day moving average. Long-term chart analysis highlights Visa's fundamental stability. While its Relative Strength line experienced a multi-year slump relative to high-beta momentum stocks, Visa's quarterly earnings line has steadily expanded without disruption. In an environment characterized by index choppiness and tech hardware volatility, Visa exemplifies defensive growth—combining consistent earnings expansion with low price volatility in the payment processing sector."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Tactical Portfolio Strategy and Capital Preservation Protocol",
+        "kind": "strategy",
+        "items": [
+          {
+            "title": "",
+            "text": "Navigating current market conditions requires adherence to systematic risk management rules to protect capital while preparing for potential breakout opportunities. 1. Monitor Moving Average Reclamations Do not increase broad market exposure until benchmark indexes decisively reclaim key overhead resistance. For the Nasdaq Composite, a sustained move above both the 50-day and 200-day moving averages is required to validate the sustainability of the recent three-day bounce."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Respect Individual Stop-Loss Rules",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "",
+            "text": "Enforce strict position-exit parameters on individual equity holdings. If a holding breaks critical technical support—such as violating its 21-day or 50-day moving average on heavy volume—trim or exit the position immediately, regardless of index-level bounces."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Track Volume Contraction in Handle Consolidations",
+        "kind": "other",
+        "items": [
+          {
+            "title": "",
+            "text": "Focus watchlist selection on equities forming handles above key moving average support lines. Validate setups like SpaceX and Guardant Health by ensuring that pullback days occur on light, drying-up volume following heavy-volume accumulation days."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Pivot Exposure Toward Defensive Growth",
+        "kind": "other",
+        "items": [
+          {
+            "title": "",
+            "text": "Reallocate speculative capital from vulnerable, high-beta hardware sectors into resilient defensive growth categories. Look for leadership in payment processing, medical diagnostics, and enterprise software stocks that display rising relative strength lines during broad index pullbacks."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Require High-Volume Breakout Confirmation",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "",
+            "text": "Refrain from buying stocks prematurely within their bases. Wait for a formal pivot point breakout—such as Visa at 441.49 or SpaceX at 166.18—accompanied by institutional volume expansion at least 40% to 50% above average daily levels before committing fresh capital."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-21T20:00:00+00:00",
     "header": "Monday, December 21, 2026's Report",
     "headline": "The equity market opened the Christmas holiday week with broad-based momentum, marking a fourth consecutive daily gain across key equity benchmarks.",
