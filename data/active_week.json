@@ -1,5 +1,182 @@
 [
   {
+    "timestamp": "2026-12-23T20:00:00+00:00",
+    "header": "Wednesday, December 23, 2026's Report",
+    "headline": "The December 23 trading session delivered a decisive broad-market rebound, placing Tuesday's intraday sell-off into technical context as equity benchmarks staged a late-afternoon surge.",
+    "summary": "The December 23 trading session delivered a decisive broad-market rebound, placing Tuesday's intraday sell-off into technical context as equity benchmarks staged a late-afternoon surge. As detailed in the Investor's Business Daily market breakdown, major indexes reversed early-session stagnation to finish near session highs, propelled by macroeconomic headline relief and stabilization across key sector ETFs. While technical resistance remains firm across key moving averages, the session's price action demonstrated institutional absorption of inflationary data and geopolitical friction.",
+    "indexes": [
+      {
+        "name": "NASDAQ Composite",
+        "pct": "+1.1%",
+        "action": "+1.1% index proxy benchmark: NASDAQ Composite | session change: +1.1% | key technical level action: Reclaimed 50-day moving average | primary resistance support boundary: 24,262 intraday support; 21-day line."
+      },
+      {
+        "name": "S&P 500",
+        "pct": "+0.8%",
+        "action": "+0.8% index proxy benchmark: S&P 500 | session change: +0.8% | key technical level action: Closed off intraday lows | primary resistance support boundary: 50-day & 200-day moving average cluster."
+      },
+      {
+        "name": "Dow Jones Industrial Average",
+        "pct": "+0.6%",
+        "action": "+0.6% index proxy benchmark: Dow Jones Industrial Average | session change: +0.6% | key technical level action: Reclaimed 21-day moving average | primary resistance support boundary: Prior swing highs."
+      },
+      {
+        "name": "Russell 2000",
+        "pct": "+0.3%",
+        "action": "+0.3% index proxy benchmark: Russell 2000 | session change: +0.3% | key technical level action: Approaching 21-day line | primary resistance support boundary: 21-day & 50-day moving averages."
+      },
+      {
+        "name": "QQQE (Equal-Weight NASDAQ 100)",
+        "pct": "+0.9%",
+        "action": "+0.9% index proxy benchmark: QQQE (Equal-Weight NASDAQ 100) | session change: +0.9% | key technical level action: Broad-based tech participation | primary resistance support boundary: Prior week high."
+      },
+      {
+        "name": "RSP (Equal-Weight S&P 500)",
+        "pct": "+0.7%",
+        "action": "+0.7% index proxy benchmark: RSP (Equal-Weight S&P 500) | session change: +0.7% | key technical level action: Above 21-day line; testing 50-day | primary resistance support boundary: 50-day moving average & weekly high."
+      }
+    ],
+    "macro": [
+      {
+        "title": "",
+        "text": "A significant catalyst for the late-session buying surge was an unexpected diplomatic announcement regarding international trade policy. Treasury Secretary Bessent announced a six-month extension of the trade truce between the United States and China, freezing reciprocal tariff escalations. This announcement directly alleviated market anxiety surrounding potential Chinese retaliatory curbs on rare earth mineral exports, which had heavily pressured technology and semiconductor equities during the preceding session. \"The six-month trade truce extension between the US and China removed immediate fears of rare earth export curbs, triggering a late-session buying surge across major equity benchmarks.\" The announcement triggered an immediate reversal in rare earth equity plays. Shares of MP Materials (MP), which had spiked earlier in the week on speculation of critical mineral supply disruptions, experienced a sharp intraday downside reversal as the crisis premium evaporated. Concurrently, energy markets provided a macro tailwind for equities. West Texas Intermediate (WTI) crude futures, tracked via the United States Oil Fund (USO), dropped nearly 4%, unwinding Tuesday's geopolitical price surge. Tuesday's energy spike had been driven by attacks on Middle Eastern maritime tankers; however, market anxiety eased after executive social media communications confirmed no immediate military escalation against Iranian energy infrastructure was anticipated. This sharp decline in energy costs enabled equity markets to absorb higher-than-expected inflation metrics without triggering systematic liquidity contraction."
+      },
+      {
+        "title": "",
+        "text": "Industry group strength remained concentrated in defensive growth and enterprise infrastructure software. The Cyber Security ETF (CIVR) maintained strong institutional accumulation, holding comfortably above its primary buy zone. As documented by IBD industry rankings, computer software security stands as the number one ranked industry group among all tracked sectors, buoyed by expanding corporate capital expenditures following high-profile cyberattacks against major financial institutions, 401(k) plan administrators, and insurance firms, alongside AI-amplified threat vectors. Conversely, semiconductor equities demonstrated constrained recovery metrics. The Semiconductor ETF (SMH) logged a modest bounce following Tuesday's severe 4.7% liquidation. While top holding Nvidia (NVDA) experienced late-session buying alignment with the broad-market trade truce announcement, the broader semiconductor complex continues to digest heavy overhead supply and recent export policy restrictions."
+      }
+    ],
+    "sectors": [],
+    "stocks": [
+      {
+        "ticker": "CDNA",
+        "tickers": [
+          "CDNA"
+        ],
+        "company": "CareDx",
+        "pct": "-12%",
+        "action": "Breakout Invalidation and Stop-Loss Mechanics CareDx experienced a severe technical breakdown, serving as a classic case study in institutional risk management. The stock had previously constructed a cup-with-handle base, breaking out on heavy volume and holding above its 21-day moving average line. However, intense selling pressure forced an intraday undercut of its 50-day moving average, with the stock closing down 12% to 14% from its recent highs and 7% to 8% below its original buy point. As emphasized in IBD technical guidelines, executing a strict 7% to 8% stop-loss sell rule is mandatory regardless of whether immediate news headlines explain the decline. Relying on fundamental news lag exposes capital to compounding drawdowns similar to historical structural meltdowns seen in names like SanDisk. Selling out of broken positions preserves capital and protects portfolio equity from catastrophic tail risk."
+      },
+      {
+        "ticker": "CRWD",
+        "tickers": [
+          "CRWD"
+        ],
+        "company": "CrowdStrike",
+        "pct": "",
+        "action": "Post-Gap Reconstruction and Double-Bottom Base Mechanics CrowdStrike, operating within the top-ranked computer software security industry group, is demonstrating technical repair following a post-earnings gap-down. While the initial gap-down required strict stop-loss exits for top-of-base buyers, the stock has since reclaimed key support at its 21-day moving average with tightening daily price spreads. The chart structure reflects a double-bottom base with a pivot entry established at $278.37, alongside an actionable downward-sloping trendline entry within the handle. While fears surrounding quantum-computing encryption disruption briefly pressured the security space, expanding enterprise defense spending against real-world AI-driven cyber threats continues to support institutional accumulation."
+      },
+      {
+        "ticker": "MCK",
+        "tickers": [
+          "MCK"
+        ],
+        "company": "McKesson",
+        "pct": "",
+        "action": "Defensive Growth Flat Base and Low-ATR Portfolio Anchor McKesson presents a compelling defensive growth setup, forming a tight flat base within a long-term structural uptrend. The stock recently broke above a downward-sloping trendline within its base, supported by strong relative strength (RS) line performance hovering near highs and tight weekly price clustering following a minor shakeout session. Fundamentally, McKesson delivers double-digit annual profit growth paired with high single-digit revenue growth. In an uncertain macroeconomic environment characterized by index moving-average resistance, integrating lower Average True Range (ATR) equities like McKesson stabilizes portfolio volatility, offsetting high-beta fluctuations across biotech and technology holdings."
+      }
+    ],
+    "strategy": [
+      {
+        "title": "",
+        "text": "To navigate current market conditions where major benchmarks trade within defined consolidation ranges below major moving averages, institutional portfolio management requires strict compliance with tactical execution rules. 1. Require decisive, high-volume technical reclamations of the 50-day and 200-day moving averages across the S&P 500 and NASDAQ Composite before expanding net portfolio equity exposure. 2. Enforce immediate 7% to 8% stop-loss sell rules upon technical pattern invalidation, as demonstrated in CareDx, without waiting for fundamental news confirmation. 3. Calibrate portfolio position sizing using Average True Range (ATR) metrics, balancing high-beta growth setups with lower-ATR defensive growth anchors such as McKesson. 4. Maintain sector diversification across multiple industry groups rather than over-concentrating capital within a single top-performing industry segment. 5. Monitor key benchmark pivot boundaries—specifically the 24,262 intraday low on the NASDAQ Composite—as systemic risk thresholds governing gross exposure."
+      }
+    ],
+    "sections": [
+      {
+        "number": 1,
+        "title": "Broad Market Index Analysis: Moving Average Reclamations and Resistance Boundaries",
+        "kind": "indexes",
+        "items": [
+          {
+            "title": "",
+            "text": "Equity benchmarks exhibited strong intraday buying into the closing bell, re-establishing structural support following Tuesday's pullback. The NASDAQ Composite led benchmark performance, rising 1.1% to close above its 50-day moving average. Technical monitoring remains focused on the 24,262 level—identified on IBD Live as the key intraday low established when the index temporarily undercut its 200-day moving average—alongside the 21-day moving average as primary risk parameters. Concurrently, the S&P 500 advanced 0.8%, closing below its 50-day and 200-day moving average lines, requiring a decisive breakout above these key technical hurdles before signaling broad institutional clear-out. The Dow Jones Industrial Average gained 0.6%, successfully reclaiming its 21-day moving average, while the small-cap Russell 2000 lagged the broader complex with a 0.3% advance as it approached its own 21-day line. Breadth metrics across equal-weighted proxies reflected underlying strength across non-capitalization-weighted components, as the Equal-Weighted NASDAQ 100 (QQQE) gained 0.9% and the Equal-Weighted S&P 500 (RSP) rose 0.7%. RSP maintained its position above the 21-day moving average and pressed against its 50-day line, positioning the index to challenge its prior week's high. Index / Proxy Benchmark\tSession Change (%)\tKey Technical Level Action\tPrimary Resistance / Support Boundary NASDAQ Composite\t+1.1%\tReclaimed 50-day moving average\t24,262 intraday support; 21-day line S&P 500\t+0.8%\tClosed off intraday lows\t50-day & 200-day moving average cluster Dow Jones Industrial Average\t+0.6%\tReclaimed 21-day moving average\tPrior swing highs Russell 2000\t+0.3%\tApproaching 21-day line\t21-day & 50-day moving averages QQQE (Equal-Weight NASDAQ 100)\t+0.9%\tBroad-based tech participation\tPrior week high RSP (Equal-Weight S&P 500)\t+0.7%\tAbove 21-day line; testing 50-day\t50-day moving average & weekly high."
+          },
+          {
+            "title": "NASDAQ Composite",
+            "text": "+1.1% index proxy benchmark: NASDAQ Composite | session change: +1.1% | key technical level action: Reclaimed 50-day moving average | primary resistance support boundary: 24,262 intraday support; 21-day line."
+          },
+          {
+            "title": "S&P 500",
+            "text": "+0.8% index proxy benchmark: S&P 500 | session change: +0.8% | key technical level action: Closed off intraday lows | primary resistance support boundary: 50-day & 200-day moving average cluster."
+          },
+          {
+            "title": "Dow Jones Industrial Average",
+            "text": "+0.6% index proxy benchmark: Dow Jones Industrial Average | session change: +0.6% | key technical level action: Reclaimed 21-day moving average | primary resistance support boundary: Prior swing highs."
+          },
+          {
+            "title": "Russell 2000",
+            "text": "+0.3% index proxy benchmark: Russell 2000 | session change: +0.3% | key technical level action: Approaching 21-day line | primary resistance support boundary: 21-day & 50-day moving averages."
+          },
+          {
+            "title": "QQQE (Equal-Weight NASDAQ 100)",
+            "text": "+0.9% index proxy benchmark: QQQE (Equal-Weight NASDAQ 100) | session change: +0.9% | key technical level action: Broad-based tech participation | primary resistance support boundary: Prior week high."
+          },
+          {
+            "title": "RSP (Equal-Weight S&P 500)",
+            "text": "+0.7% index proxy benchmark: RSP (Equal-Weight S&P 500) | session change: +0.7% | key technical level action: Above 21-day line; testing 50-day | primary resistance support boundary: 50-day moving average & weekly high."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Macroeconomic Catalysts: Trade Truce Extension, Commodity Deflation, and Geopolitical Risk Premium",
+        "kind": "macro",
+        "items": [
+          {
+            "title": "",
+            "text": "A significant catalyst for the late-session buying surge was an unexpected diplomatic announcement regarding international trade policy. Treasury Secretary Bessent announced a six-month extension of the trade truce between the United States and China, freezing reciprocal tariff escalations. This announcement directly alleviated market anxiety surrounding potential Chinese retaliatory curbs on rare earth mineral exports, which had heavily pressured technology and semiconductor equities during the preceding session. \"The six-month trade truce extension between the US and China removed immediate fears of rare earth export curbs, triggering a late-session buying surge across major equity benchmarks.\" The announcement triggered an immediate reversal in rare earth equity plays. Shares of MP Materials (MP), which had spiked earlier in the week on speculation of critical mineral supply disruptions, experienced a sharp intraday downside reversal as the crisis premium evaporated. Concurrently, energy markets provided a macro tailwind for equities. West Texas Intermediate (WTI) crude futures, tracked via the United States Oil Fund (USO), dropped nearly 4%, unwinding Tuesday's geopolitical price surge. Tuesday's energy spike had been driven by attacks on Middle Eastern maritime tankers; however, market anxiety eased after executive social media communications confirmed no immediate military escalation against Iranian energy infrastructure was anticipated. This sharp decline in energy costs enabled equity markets to absorb higher-than-expected inflation metrics without triggering systematic liquidity contraction."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Sector ETF Dynamics: Cybersecurity Leadership and Semiconductor Volatility",
+        "kind": "macro",
+        "items": [
+          {
+            "title": "",
+            "text": "Industry group strength remained concentrated in defensive growth and enterprise infrastructure software. The Cyber Security ETF (CIVR) maintained strong institutional accumulation, holding comfortably above its primary buy zone. As documented by IBD industry rankings, computer software security stands as the number one ranked industry group among all tracked sectors, buoyed by expanding corporate capital expenditures following high-profile cyberattacks against major financial institutions, 401(k) plan administrators, and insurance firms, alongside AI-amplified threat vectors. Conversely, semiconductor equities demonstrated constrained recovery metrics. The Semiconductor ETF (SMH) logged a modest bounce following Tuesday's severe 4.7% liquidation. While top holding Nvidia (NVDA) experienced late-session buying alignment with the broad-market trade truce announcement, the broader semiconductor complex continues to digest heavy overhead supply and recent export policy restrictions."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Granular Single-Stock Technical Setups and Growth Metrics",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "",
+            "text": "Individual stock analysis reveals clear divergence between failed technical breakouts requiring stop-loss discipline and structural bases offering viable risk-defined entries."
+          },
+          {
+            "title": "CareDx (CDNA)",
+            "text": "Breakout Invalidation and Stop-Loss Mechanics CareDx experienced a severe technical breakdown, serving as a classic case study in institutional risk management. The stock had previously constructed a cup-with-handle base, breaking out on heavy volume and holding above its 21-day moving average line. However, intense selling pressure forced an intraday undercut of its 50-day moving average, with the stock closing down 12% to 14% from its recent highs and 7% to 8% below its original buy point. As emphasized in IBD technical guidelines, executing a strict 7% to 8% stop-loss sell rule is mandatory regardless of whether immediate news headlines explain the decline. Relying on fundamental news lag exposes capital to compounding drawdowns similar to historical structural meltdowns seen in names like SanDisk. Selling out of broken positions preserves capital and protects portfolio equity from catastrophic tail risk."
+          },
+          {
+            "title": "CrowdStrike (CRWD)",
+            "text": "Post-Gap Reconstruction and Double-Bottom Base Mechanics CrowdStrike, operating within the top-ranked computer software security industry group, is demonstrating technical repair following a post-earnings gap-down. While the initial gap-down required strict stop-loss exits for top-of-base buyers, the stock has since reclaimed key support at its 21-day moving average with tightening daily price spreads. The chart structure reflects a double-bottom base with a pivot entry established at $278.37, alongside an actionable downward-sloping trendline entry within the handle. While fears surrounding quantum-computing encryption disruption briefly pressured the security space, expanding enterprise defense spending against real-world AI-driven cyber threats continues to support institutional accumulation."
+          },
+          {
+            "title": "McKesson (MCK)",
+            "text": "Defensive Growth Flat Base and Low-ATR Portfolio Anchor McKesson presents a compelling defensive growth setup, forming a tight flat base within a long-term structural uptrend. The stock recently broke above a downward-sloping trendline within its base, supported by strong relative strength (RS) line performance hovering near highs and tight weekly price clustering following a minor shakeout session. Fundamentally, McKesson delivers double-digit annual profit growth paired with high single-digit revenue growth. In an uncertain macroeconomic environment characterized by index moving-average resistance, integrating lower Average True Range (ATR) equities like McKesson stabilizes portfolio volatility, offsetting high-beta fluctuations across biotech and technology holdings."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Tactical Risk Management and Portfolio Execution Protocol",
+        "kind": "strategy",
+        "items": [
+          {
+            "title": "",
+            "text": "To navigate current market conditions where major benchmarks trade within defined consolidation ranges below major moving averages, institutional portfolio management requires strict compliance with tactical execution rules. 1. Require decisive, high-volume technical reclamations of the 50-day and 200-day moving averages across the S&P 500 and NASDAQ Composite before expanding net portfolio equity exposure. 2. Enforce immediate 7% to 8% stop-loss sell rules upon technical pattern invalidation, as demonstrated in CareDx, without waiting for fundamental news confirmation. 3. Calibrate portfolio position sizing using Average True Range (ATR) metrics, balancing high-beta growth setups with lower-ATR defensive growth anchors such as McKesson. 4. Maintain sector diversification across multiple industry groups rather than over-concentrating capital within a single top-performing industry segment. 5. Monitor key benchmark pivot boundaries—specifically the 24,262 intraday low on the NASDAQ Composite—as systemic risk thresholds governing gross exposure."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-22T20:00:00+00:00",
     "header": "Tuesday, December 22, 2026's Report",
     "headline": "The December 22 trading session presented a pivotal technical test across major equity benchmarks.",
