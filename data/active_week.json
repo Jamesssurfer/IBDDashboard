@@ -1,5 +1,311 @@
 [
   {
+    "timestamp": "2026-12-24T20:00:00+00:00",
+    "header": "Thursday, December 24, 2026's Report",
+    "headline": "The holiday-shortened Christmas Eve trading session on Thursday, December 24, delivered broad-based gains across major equity benchmarks, extending a robust seven-day rally for the S&P 500 and the broader stock market.",
+    "summary": "The holiday-shortened Christmas Eve trading session on Thursday, December 24, delivered broad-based gains across major equity benchmarks, extending a robust seven-day rally for the S&P 500 and the broader stock market. Hosted by Ken Shreve with commentary from news editor Ed Carson on Investor's Business Daily's Stock Market Today, the session highlighted a significant technical milestone: the S&P 500 successfully retook its 50-day moving average. Although light holiday volume urges cautious interpretation, expanding market breadth across NYSE-listed equities, notable strength in blue-chip industrial components, and resilient action in defensive growth and software sectors provide an encouraging framework heading into the final week of trading.",
+    "indexes": [
+      {
+        "name": "Equal-Weight S&P 500 (RSP)",
+        "pct": "",
+        "action": "Substantial Advance\tPositioned clearly above 200-day and 50-day moving averages\tNYSE breadth approached 4:1 positive; broad participation."
+      },
+      {
+        "name": "Equal-Weight NASDAQ 100 (QQQE)",
+        "pct": "+0.5%",
+        "action": "+0.5%\tPositioned above all short-term moving averages\tNASDAQ breadth slightly above 2:1 positive; in line with QQQ The NASDAQ Composite advanced six-tenths of a percent, building on its leadership earlier in the week when it became the first major index to reclaim its 50-day moving average. Although the NASDAQ closed slightly off its session highs, its structure remains constructive as it targets its 200-day moving average. The small-cap Russell 2000 gained half a percent; while it has reclaimed its short-term moving averages, it continues to lag the large-cap indexes and remains well below both its 50-day and 200-day lines. Market breadth measurements further validate the quality of the current advance. On the New York Stock Exchange, advancing issues outpaced decliners by nearly a four-to-one margin (approximately 3.5:1 to 4:1). This expansion was reflected in the Equal-Weighted S&P 500 ETF (RSP), which has rebounded sharply after undercutting prior lows two to three weeks ago. RSP immediately retook its 200-day moving average and has now pushed decisively above its 50-day line. On the NASDAQ exchange, breadth registered just above two-to-one positive, while the Equal-Weighted NASDAQ 100 ETF (QQQE) advanced half a percent, mirroring the NASDAQ 100 (QQQ) and moving above all short-term moving averages."
+      },
+      {
+        "name": "Dow Jones Industrial Average",
+        "pct": "+0.9%",
+        "action": "+0.9% equity benchmark proxy: Dow Jones Industrial Average | session performance: +0.9% | primary technical moving average structure: Reclaimed round 50,000 level; progressing toward 50-day and 200-day lines | market breadth relative position: Outperformed major indexes; strong blue-chip relative strength."
+      },
+      {
+        "name": "S&P 500 Index",
+        "pct": "+0.7%",
+        "action": "+0.7% equity benchmark proxy: S&P 500 Index | session performance: +0.7% | primary technical moving average structure: Cleared 50-day moving average on a 7-day market rally | market breadth relative position: Broad-based advance; first trade above 50-day line in months."
+      },
+      {
+        "name": "NASDAQ Composite",
+        "pct": "+0.6%",
+        "action": "+0.6% equity benchmark proxy: NASDAQ Composite | session performance: +0.6% | primary technical moving average structure: Reclaimed 50-day line earlier in week; targeting 200-day moving average | market breadth relative position: Rebounded off intraday lows; tech leadership challenged by chips."
+      },
+      {
+        "name": "Russell 2000 Index",
+        "pct": "+0.5%",
+        "action": "+0.5% equity benchmark proxy: Russell 2000 Index | session performance: +0.5% | primary technical moving average structure: Positioned above short-term moving averages; below 50-day & 200-day lines | market breadth relative position: Lagging major benchmarks; substantial overhead technical work remains."
+      }
+    ],
+    "macro": [
+      {
+        "title": "",
+        "text": "Prepare for fourth-quarter corporate earnings season—initiating in mid-February with major financial institutions followed by technology leaders—by reviewing corporate revenue acceleration metrics. Target setups with strong fundamental earnings growth projected for 2027 and favorable pre-earnings base structures."
+      }
+    ],
+    "sectors": [
+      {
+        "name": "",
+        "tickers": [
+          "CIBR",
+          "SMH"
+        ],
+        "pct": "",
+        "action": "Industry group analysis reveals a sharp divergence within the technology sector. Cybersecurity equities have emerged as the premier growth area in the market, whereas semiconductor stocks continue to grapple with heavy institutional overhead. Cybersecurity Group Acceleration Cybersecurity ETFs—including CIBR, HACK, and BUG—have demonstrated exceptional relative strength following recent gap-up price action. The First Trust Nasdaq Cybersecurity ETF (CIBR) successfully cleared its $110.15 pivot level and has held its gains constructively. According to Ed Carson's sector analysis on Investor's Business Daily, ongoing high-profile cyber breaches across public agencies and corporate enterprises are driving sustained budget allocations. Financial institutions, insurance carriers, 401(k) custodians, and trading exchanges are expected to maintain heavy cybersecurity capital expenditures into 2027, underpinning strong fundamental demand for top-tier security providers. Semiconductor Overhead and Macro Implications Conversely, the iShares Semiconductor ETF (SMH) presents a more complex technical picture. Semiconductor equities suffered severe institutional selling during the market's prior correction. While SMH recently exhibited a high-volume gap-up rebound followed by a light-volume pullback holding key support, it remains constrained by a downward-sloping 50-day moving average. Sector ETF / Group\tPrimary Technical Structure\tInstitutional Volume & Trend Characteristics\tKey Sector & Macro Drivers Cybersecurity (CIBR / HACK / BUG)\tGapped up above $110.15 pivot; holding high-level consolidation\tSustained institutional buying; leading growth sector in market\tHigh-profile cyber attacks driving enterprise/financial budget tailwinds."
+      },
+      {
+        "name": "Semiconductors (SMH)",
+        "tickers": [
+          "SMH"
+        ],
+        "pct": "",
+        "action": "Holding support on light volume; facing downward-sloping 50-day line\tPrior heavy institutional selling; requires heavy volume buying to repair\tHeavyweights (Nvidia, TSM, Broadcom) must participate for market progress Ed Carson emphasized that while chip stocks do not necessarily need to be the market's primary leaders, they must at least participate and reclaim their 50-day moving averages. Due to the massive market capitalization of industry heavyweights such as Nvidia, Taiwan Semiconductor, and Broadcom, as well as the broad reliance of end-user industries on semiconductor hardware, prolonged stagnation in chips would create structural friction for the overall market uptrend."
+      },
+      {
+        "name": "Cybersecurity (CIBR / HACK / BUG)",
+        "tickers": [],
+        "pct": "",
+        "action": "sector etf group: Cybersecurity (CIBR / HACK / BUG) | primary technical structure: Gapped up above $110.15 pivot; holding high-level consolidation | institutional volume trend characteristics: Sustained institutional buying; leading growth sector in market | key sector macro drivers: High-profile cyber attacks driving enterprise/financial budget tailwinds."
+      },
+      {
+        "name": "",
+        "tickers": [
+          "SMH"
+        ],
+        "pct": "",
+        "action": "Closely observe trading volume and price behavior in the iShares Semiconductor ETF (SMH) near its downward-sloping 50-day line. Ensure that semiconductor pullbacks occur on below-average volume and hold established support levels before increasing overall market exposure."
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "AMZN",
+        "tickers": [
+          "AMZN"
+        ],
+        "company": "Amazon.com Inc.",
+        "pct": "",
+        "action": "Technical Structure: Reclaiming all key moving averages during a six-day rally, Amazon is approaching its critical $275 pivot point, which matches the buy point of a prior base. A low-volume pause or consolidation at $275 would offer a favorable entry framework."
+      },
+      {
+        "ticker": "AMZN",
+        "tickers": [
+          "AMZN"
+        ],
+        "company": "Amazon.com Inc.",
+        "pct": "",
+        "action": "Amazon is demonstrating robust recovery momentum, recording six consecutive up sessions and reclaiming all major moving averages. Its relative strength line has improved steadily over the past one to two months, reaching multi-month highs. | Technical Pivot: The $275 level represents critical resistance and a key buy point, matching the pivot of a prior base on the chart's left side. | Volume & Price Action: Analysts anticipate a potential low-volume pullback or tight consolidation near $275, which would offer an optimal entry setup. | Fundamental Drivers: Amazon Web Services (AWS) continues to generate the bulk of corporate operating profit, while early holiday retail sales figures ahead of late-January earnings provide near-term fundamental catalysts."
+      },
+      {
+        "ticker": "BIIB",
+        "tickers": [
+          "BIIB"
+        ],
+        "company": "Biogen Inc.",
+        "pct": "",
+        "action": "Large-cap biotechnology provider Biogen exemplifies the expanding market leadership into defensive growth and medical sectors. | Chart Pattern: Following a massive gap-up above the $300 level, Biogen has traded in a tight, high-level consolidation, forming a three-weeks tight pattern directly around $300. | Entry Trigger: A trendline breakout above the high of this tight three-week range offers an early low-risk entry opportunity. | Clinical & Financial Catalysts: The stock's gap-up was driven by positive clinical trial data for its lupus drug pipeline. Biogen shows accelerating revenue growth, choppy near-term earnings, and strong profit expansion projected for the coming year, alongside ongoing development in its schizophrenia pipeline."
+      },
+      {
+        "ticker": "GNRC",
+        "tickers": [
+          "GNRC"
+        ],
+        "company": "Generac Holdings Inc.",
+        "pct": "6%",
+        "action": "Generac Holdings appeared on Investor's Business Daily's \"Stocks on the Move\" scanner after surging 6% on more than double its average daily trading volume. | Technical Structure: Generac is clearing a bottoming structure and a mini cup-with-handle consolidation near its 200-day moving average, positioning it on the right side of its major trendlines. | Regulatory & Strategic Catalysts: Buying volume was sparked by Department of Energy regulatory clarifications permitting Generac to continue importing Chinese components for data center generators. Additionally, Generac recently secured a high-profile data center power deal with Amazon, unlocking a major new growth vector in artificial intelligence power infrastructure."
+      }
+    ],
+    "strategy": [
+      {
+        "title": "",
+        "text": "To navigate current market conditions, portfolio managers must implement disciplined position-sizing and risk-control rules during the holiday period."
+      },
+      {
+        "title": "",
+        "text": "Utilize the three-day holiday weekend to conduct systematic screening across expanding market sectors. Focus watch list selection on equities exhibiting tight price consolidation (such as Biogen's three-weeks tight pattern) or bottoming reclamations above major moving averages (such as Generac and Amazon)."
+      }
+    ],
+    "sections": [
+      {
+        "number": 1,
+        "title": "Benchmark Technical Reclamations and Market Breadth Expansion",
+        "kind": "indexes",
+        "items": [
+          {
+            "title": "",
+            "text": "During the shortened session, equity benchmarks exhibited positive momentum across the board, recovering from earlier intraday hesitation and building upon the powerful three-day reversal that capped the prior week. The Dow Jones Industrial Average led benchmark performance, rising nine-tenths of a percent. This gain extended the blue-chip index's momentum after it reclaimed the round-number 50,000 level in the preceding session, bringing it closer to its 50-day and 200-day moving averages. The S&P 500 registered the day's most noteworthy technical maneuver, advancing seven-tenths of a percent and clearing its 50-day moving average. Prior to this session, technical analysts cautioned that the 50-day line might act as overhead resistance, particularly given the absence of institutional volume on a half-day of trading. However, the S&P 500 moved cleanly through this barrier, marking its first trade above the 50-day moving average in several months. Equity Benchmark / Proxy\tSession Performance\tPrimary Technical & Moving Average Structure\tMarket Breadth & Relative Position Dow Jones Industrial Average\t+0.9%\tReclaimed round 50,000 level; progressing toward 50-day and 200-day lines\tOutperformed major indexes; strong blue-chip relative strength S&P 500 Index\t+0.7%\tCleared 50-day moving average on a 7-day market rally\tBroad-based advance; first trade above 50-day line in months NASDAQ Composite\t+0.6%\tReclaimed 50-day line earlier in week; targeting 200-day moving average\tRebounded off intraday lows; tech leadership challenged by chips Russell 2000 Index\t+0.5%\tPositioned above short-term moving averages; below 50-day & 200-day lines\tLagging major benchmarks; substantial overhead technical work remains."
+          },
+          {
+            "title": "Equal-Weight S&P 500 (RSP)",
+            "text": "Substantial Advance\tPositioned clearly above 200-day and 50-day moving averages\tNYSE breadth approached 4:1 positive; broad participation."
+          },
+          {
+            "title": "Equal-Weight NASDAQ 100 (QQQE)",
+            "text": "+0.5%\tPositioned above all short-term moving averages\tNASDAQ breadth slightly above 2:1 positive; in line with QQQ The NASDAQ Composite advanced six-tenths of a percent, building on its leadership earlier in the week when it became the first major index to reclaim its 50-day moving average. Although the NASDAQ closed slightly off its session highs, its structure remains constructive as it targets its 200-day moving average. The small-cap Russell 2000 gained half a percent; while it has reclaimed its short-term moving averages, it continues to lag the large-cap indexes and remains well below both its 50-day and 200-day lines. Market breadth measurements further validate the quality of the current advance. On the New York Stock Exchange, advancing issues outpaced decliners by nearly a four-to-one margin (approximately 3.5:1 to 4:1). This expansion was reflected in the Equal-Weighted S&P 500 ETF (RSP), which has rebounded sharply after undercutting prior lows two to three weeks ago. RSP immediately retook its 200-day moving average and has now pushed decisively above its 50-day line. On the NASDAQ exchange, breadth registered just above two-to-one positive, while the Equal-Weighted NASDAQ 100 ETF (QQQE) advanced half a percent, mirroring the NASDAQ 100 (QQQ) and moving above all short-term moving averages."
+          },
+          {
+            "title": "Dow Jones Industrial Average",
+            "text": "+0.9% equity benchmark proxy: Dow Jones Industrial Average | session performance: +0.9% | primary technical moving average structure: Reclaimed round 50,000 level; progressing toward 50-day and 200-day lines | market breadth relative position: Outperformed major indexes; strong blue-chip relative strength."
+          },
+          {
+            "title": "S&P 500 Index",
+            "text": "+0.7% equity benchmark proxy: S&P 500 Index | session performance: +0.7% | primary technical moving average structure: Cleared 50-day moving average on a 7-day market rally | market breadth relative position: Broad-based advance; first trade above 50-day line in months."
+          },
+          {
+            "title": "NASDAQ Composite",
+            "text": "+0.6% equity benchmark proxy: NASDAQ Composite | session performance: +0.6% | primary technical moving average structure: Reclaimed 50-day line earlier in week; targeting 200-day moving average | market breadth relative position: Rebounded off intraday lows; tech leadership challenged by chips."
+          },
+          {
+            "title": "Russell 2000 Index",
+            "text": "+0.5% equity benchmark proxy: Russell 2000 Index | session performance: +0.5% | primary technical moving average structure: Positioned above short-term moving averages; below 50-day & 200-day lines | market breadth relative position: Lagging major benchmarks; substantial overhead technical work remains."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Sector Leadership Divergence: Cybersecurity Acceleration vs. Semiconductor Friction",
+        "kind": "sectors",
+        "items": [
+          {
+            "title": "",
+            "text": "Industry group analysis reveals a sharp divergence within the technology sector. Cybersecurity equities have emerged as the premier growth area in the market, whereas semiconductor stocks continue to grapple with heavy institutional overhead. Cybersecurity Group Acceleration Cybersecurity ETFs—including CIBR, HACK, and BUG—have demonstrated exceptional relative strength following recent gap-up price action. The First Trust Nasdaq Cybersecurity ETF (CIBR) successfully cleared its $110.15 pivot level and has held its gains constructively. According to Ed Carson's sector analysis on Investor's Business Daily, ongoing high-profile cyber breaches across public agencies and corporate enterprises are driving sustained budget allocations. Financial institutions, insurance carriers, 401(k) custodians, and trading exchanges are expected to maintain heavy cybersecurity capital expenditures into 2027, underpinning strong fundamental demand for top-tier security providers. Semiconductor Overhead and Macro Implications Conversely, the iShares Semiconductor ETF (SMH) presents a more complex technical picture. Semiconductor equities suffered severe institutional selling during the market's prior correction. While SMH recently exhibited a high-volume gap-up rebound followed by a light-volume pullback holding key support, it remains constrained by a downward-sloping 50-day moving average. Sector ETF / Group\tPrimary Technical Structure\tInstitutional Volume & Trend Characteristics\tKey Sector & Macro Drivers Cybersecurity (CIBR / HACK / BUG)\tGapped up above $110.15 pivot; holding high-level consolidation\tSustained institutional buying; leading growth sector in market\tHigh-profile cyber attacks driving enterprise/financial budget tailwinds."
+          },
+          {
+            "title": "Semiconductors (SMH)",
+            "text": "Holding support on light volume; facing downward-sloping 50-day line\tPrior heavy institutional selling; requires heavy volume buying to repair\tHeavyweights (Nvidia, TSM, Broadcom) must participate for market progress Ed Carson emphasized that while chip stocks do not necessarily need to be the market's primary leaders, they must at least participate and reclaim their 50-day moving averages. Due to the massive market capitalization of industry heavyweights such as Nvidia, Taiwan Semiconductor, and Broadcom, as well as the broad reliance of end-user industries on semiconductor hardware, prolonged stagnation in chips would create structural friction for the overall market uptrend."
+          },
+          {
+            "title": "Cybersecurity (CIBR / HACK / BUG)",
+            "text": "sector etf group: Cybersecurity (CIBR / HACK / BUG) | primary technical structure: Gapped up above $110.15 pivot; holding high-level consolidation | institutional volume trend characteristics: Sustained institutional buying; leading growth sector in market | key sector macro drivers: High-profile cyber attacks driving enterprise/financial budget tailwinds."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Individual Equity Technical Setups and Fundamental Growth Drivers",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "",
+            "text": "Despite broad index resistance, several high-quality equities across mega-cap tech, defensive healthcare, and industrial power infrastructure are displaying actionable chart setups."
+          },
+          {
+            "title": "Amazon.com Inc. (AMZN)",
+            "text": "Technical Structure: Reclaiming all key moving averages during a six-day rally, Amazon is approaching its critical $275 pivot point, which matches the buy point of a prior base. A low-volume pause or consolidation at $275 would offer a favorable entry framework."
+          },
+          {
+            "title": "Amazon.com Inc. (AMZN)",
+            "text": "Amazon is demonstrating robust recovery momentum, recording six consecutive up sessions and reclaiming all major moving averages. Its relative strength line has improved steadily over the past one to two months, reaching multi-month highs."
+          },
+          {
+            "title": "Technical Pivot",
+            "text": "The $275 level represents critical resistance and a key buy point, matching the pivot of a prior base on the chart's left side."
+          },
+          {
+            "title": "Volume & Price Action",
+            "text": "Analysts anticipate a potential low-volume pullback or tight consolidation near $275, which would offer an optimal entry setup."
+          },
+          {
+            "title": "Fundamental Drivers",
+            "text": "Amazon Web Services (AWS) continues to generate the bulk of corporate operating profit, while early holiday retail sales figures ahead of late-January earnings provide near-term fundamental catalysts."
+          },
+          {
+            "title": "Biogen Inc. (BIIB)",
+            "text": "Large-cap biotechnology provider Biogen exemplifies the expanding market leadership into defensive growth and medical sectors."
+          },
+          {
+            "title": "Chart Pattern",
+            "text": "Following a massive gap-up above the $300 level, Biogen has traded in a tight, high-level consolidation, forming a three-weeks tight pattern directly around $300."
+          },
+          {
+            "title": "Entry Trigger",
+            "text": "A trendline breakout above the high of this tight three-week range offers an early low-risk entry opportunity."
+          },
+          {
+            "title": "Clinical & Financial Catalysts",
+            "text": "The stock's gap-up was driven by positive clinical trial data for its lupus drug pipeline. Biogen shows accelerating revenue growth, choppy near-term earnings, and strong profit expansion projected for the coming year, alongside ongoing development in its schizophrenia pipeline."
+          },
+          {
+            "title": "Generac Holdings Inc. (GNRC)",
+            "text": "Generac Holdings appeared on Investor's Business Daily's \"Stocks on the Move\" scanner after surging 6% on more than double its average daily trading volume."
+          },
+          {
+            "title": "Technical Structure",
+            "text": "Generac is clearing a bottoming structure and a mini cup-with-handle consolidation near its 200-day moving average, positioning it on the right side of its major trendlines."
+          },
+          {
+            "title": "Regulatory & Strategic Catalysts",
+            "text": "Buying volume was sparked by Department of Energy regulatory clarifications permitting Generac to continue importing Chinese components for data center generators. Additionally, Generac recently secured a high-profile data center power deal with Amazon, unlocking a major new growth vector in artificial intelligence power infrastructure."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Institutional Risk Management and Portfolio Strategy",
+        "kind": "strategy",
+        "items": [
+          {
+            "title": "",
+            "text": "To navigate current market conditions, portfolio managers must implement disciplined position-sizing and risk-control rules during the holiday period."
+          }
+        ]
+      },
+      {
+        "number": 1,
+        "title": "Weekend Watch List Preparation and Broad Screening",
+        "kind": "strategy",
+        "items": [
+          {
+            "title": "",
+            "text": "Utilize the three-day holiday weekend to conduct systematic screening across expanding market sectors. Focus watch list selection on equities exhibiting tight price consolidation (such as Biogen's three-weeks tight pattern) or bottoming reclamations above major moving averages (such as Generac and Amazon)."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Technical Moving Average Invalidation Oversight",
+        "kind": "other",
+        "items": [
+          {
+            "title": "",
+            "text": "Track key overhead benchmark levels, specifically the S&P 500's ability to hold above its 50-day line and the NASDAQ Composite's progress toward its 200-day moving average. Maintain defensive cash reserves if major indexes encounter resistance and reverse lower, recognizing that light holiday volume can exaggerate initial breakout signals."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Heavyweight Sector Participation Monitoring",
+        "kind": "sectors",
+        "items": [
+          {
+            "title": "",
+            "text": "Closely observe trading volume and price behavior in the iShares Semiconductor ETF (SMH) near its downward-sloping 50-day line. Ensure that semiconductor pullbacks occur on below-average volume and hold established support levels before increasing overall market exposure."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Controlled Exposure Scaling",
+        "kind": "other",
+        "items": [
+          {
+            "title": "",
+            "text": "Scale equity exposure incrementally as technical breakouts are confirmed by follow-through volume in the post-holiday sessions. Avoid aggressive capital deployment until benchmarks demonstrate sustained holding power above key resistance levels."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Catalyst and Earnings Season Readiness",
+        "kind": "macro",
+        "items": [
+          {
+            "title": "",
+            "text": "Prepare for fourth-quarter corporate earnings season—initiating in mid-February with major financial institutions followed by technology leaders—by reviewing corporate revenue acceleration metrics. Target setups with strong fundamental earnings growth projected for 2027 and favorable pre-earnings base structures."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-23T20:00:00+00:00",
     "header": "Wednesday, December 23, 2026's Report",
     "headline": "The December 23 trading session delivered a decisive broad-market rebound, placing Tuesday's intraday sell-off into technical context as equity benchmarks staged a late-afternoon surge.",
