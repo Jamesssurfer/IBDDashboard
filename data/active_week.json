@@ -1,5 +1,334 @@
 [
   {
+    "timestamp": "2026-12-28T20:00:00+00:00",
+    "header": "Monday, December 28, 2026's Report",
+    "headline": "The holiday-shortened trading session on Monday, December 28, marked the official launch of the Santa Claus rally week.",
+    "summary": "The holiday-shortened trading session on Monday, December 28, marked the official launch of the Santa Claus rally week. Following an initial morning gap-down triggered by geopolitical developments in Cuba and domestic semiconductor legislation announcements, major U.S. equity benchmarks demonstrated resilient intraday buying to finish significantly off their lows. Hosted by Alyssa Coram alongside IBD market strategist Justin Nielsen on Investor's Business Daily's Stock Market Today, the market commentary emphasized that while trading volume remains light—typical of year-end sessions—the benchmarks are battling at critical technical inflection points. The S&P 500 and NASDAQ Composite are testing key moving average convergences and early-December highs, creating a decisive backdrop for equity exposure adjustments as institutions position for 2027.",
+    "indexes": [
+      {
+        "name": "The S&P 500 ETF proxy (VO)",
+        "pct": "-0.4%",
+        "action": "recorded a minor decline of less than 0.2%, closing at $679 and change. This price action marked a successful test of retaken technical support directly at its 200-day moving average line of $678 and change, where its 50-day line and early-December peak levels also converge. As noted by IBD senior market strategist Mike Webster, while growth investors track the NASDAQ Composite closely for speculative sentiment, the S&P 500 serves as the primary benchmark for institutional capital. Holding above this multi-line technical intersection prevents an immediate technical rejection at overhead resistance. Benchmark / ETF Proxy\tSession Performance\tPrimary Technical & Moving Average Structure\tMarket Breadth & Trend Assessment NASDAQ Composite\t-0.4%\tClosed at 93% session range after 1.2% drop; 50-day line retaken, 200-day line ahead\tIntraday recovery off lows; 50-day moving average still in downward slope."
+      },
+      {
+        "name": "S&P 500 ETF (VO)",
+        "pct": "0.2%",
+        "action": "0.2%\tClosed at $679+; successfully tested 200-day line ($678+) and 50-day line confluence\tKey institutional benchmark holding retaken early-December resistance levels."
+      },
+      {
+        "name": "Dow Jones Industrial Average (DIA)",
+        "pct": "-0.5%",
+        "action": "0.1%\tDouble-bottom structure after undercutting Nov lows; testing DIA 514 resistance\tResilient recovery; 50-day and 200-day moving average lines connected overhead Russell 2000 Index\t-0.5%\tLagging large-cap benchmarks; consolidating near short-term moving averages\tSmall-cap participation remains muted relative to broader market proxies."
+      },
+      {
+        "name": "Equal-Weight S&P 500 (RSP)",
+        "pct": "",
+        "action": "Constructive Hold\tHeld decisively above 50-day line following breakout from multi-week lows\tExpanding market breadth across non-technology sector components."
+      },
+      {
+        "name": "Equal-Weight NASDAQ 100 (QQQE)",
+        "pct": "0.3%",
+        "action": "0.3%\tPositioned above short-term support lines in lockstep with tech benchmarks\tMuted tech breadth, tracking QQQ performance The Dow Jones Industrial Average dropped just 0.1% on the session. Unlike the NASDAQ and S&P 500—which held above their November lows during the prior market pullback—the Dow undercut its November lows before staging a strong double-bottom reversal. The DIA ETF now faces a technical hurdle at its 514 resistance level, where its 50-day and 200-day moving averages converge. Meanwhile, the Equal-Weighted S&P 500 ETF (RSP) demonstrated solid market breadth, holding above its 50-day line after breaking out above early-December resistance. Market analysts Brian Shannon and Amry Band highlight that tracking month-end, quarter-end, and year-end anchored technical levels provides critical visibility into institutional accumulation during transition periods."
+      },
+      {
+        "name": "NASDAQ Composite",
+        "pct": "-0.4%",
+        "action": "-0.4% benchmark etf proxy: NASDAQ Composite | session performance: -0.4% | primary technical moving average structure: Closed at 93% session range after 1.2% drop; 50-day line retaken, 200-day line ahead | market breadth trend assessment: Intraday recovery off lows; 50-day moving average still in downward slope."
+      },
+      {
+        "name": "Russell 2000 Index",
+        "pct": "-0.5%",
+        "action": "-0.5% benchmark etf proxy: Russell 2000 Index | session performance: -0.5% | primary technical moving average structure: Lagging large-cap benchmarks; consolidating near short-term moving averages | market breadth trend assessment: Small-cap participation remains muted relative to broader market proxies."
+      }
+    ],
+    "macro": [],
+    "sectors": [
+      {
+        "name": "",
+        "tickers": [],
+        "pct": "",
+        "action": "Sector analysis reveals that current market strength is extending beyond the concentrated \"Magnificent Seven\" mega-cap technology stocks into retail, medical research, and maritime transportation. However, headline risks created brief sector disruptions."
+      },
+      {
+        "name": "The Aerospace and Defense ETF (ITA)",
+        "tickers": [
+          "ITA"
+        ],
+        "pct": "3%",
+        "action": "spiked initially in response to the geopolitical developments in Cuba but failed to hold its high, closing with muted gains. Conversely, the iShares Semiconductor ETF (SMH) demonstrated notable relative strength. Despite opening down between 3% and 4% in pre-market action following White House announcements on semiconductor legislation, SMH staged a powerful intraday reversal to finish as one of the top-performing equity ETFs of the day. Staples Resistance vs. Growth Rotation Mechanics [ Defensive Hiding Place ] [ Growth & Broad Market ]."
+      },
+      {
+        "name": "Staples (XLP / RSPS)",
+        "tickers": [
+          "XLP",
+          "RSPS"
+        ],
+        "pct": "",
+        "action": "RSP / Growth 250 | | Rejection at 50-Day Line Breakout & Accumulation (Money Exits Safe Havens) ---> (Capital Allocates to Growth) Monitoring defensive sectors provides valuable signals regarding institutional sentiment. Consumer Staples ETFs—including the SPDR Consumer Staples ETF (XLP) and the Equal-Weight Staples ETF (RSPS)—were among the top daily performers. Historically, institutions rotate into consumer staples as a defensive refuge when hesitant to commit capital to growth equities. Institutional strategy dictates that for a sustained risk-on growth rally to unfold, defensive staples should hit technical resistance at their 50-day moving averages and turn lower, encouraging capital re-allocation back into expanding market leaders."
+      },
+      {
+        "name": "[ Defensive Hiding Place ]",
+        "tickers": [],
+        "pct": "",
+        "action": "[ Growth & Broad Market ]."
+      },
+      {
+        "name": "Rejection at 50-Day Line",
+        "tickers": [],
+        "pct": "",
+        "action": "Breakout & Accumulation."
+      },
+      {
+        "name": "(Money Exits Safe Havens)",
+        "tickers": [],
+        "pct": "",
+        "action": "---> | (Capital Allocates to Growth)."
+      },
+      {
+        "name": "",
+        "tickers": [],
+        "pct": "",
+        "action": "Track relative strength performance in consumer staples ETFs (XLP and RSPS). Require defensive groups to encounter resistance at their 50-day moving averages as confirmation that institutional liquidity is shifting toward growth leaders."
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "TRMD",
+        "tickers": [
+          "TRMD"
+        ],
+        "company": "Torm plc",
+        "pct": "+3.6%",
+        "action": "Torm plc, an international maritime shipping and transportation provider highlighted from IBD's Growth 250 list, advanced 3.6% during the session. | Technical Structure: TRMD cleared an early entry within a developing base, forcefully penetrating its prior $38.27 resistance level. | Volume Confirmation: Daily volume exceeded its 50-day moving average by 8%, an unusually high level of institutional accumulation for a holiday trading session. | Fundamental Growth: EPS surged from $0.77 in the prior-year quarter to $1.94, with consensus estimates calling for $0.87 in the upcoming quarter and $4.74 for the full year. Revenue growth remains equally robust. | Valuation Dynamics: TRMD trades at a trailing price-to-earnings ratio of 5. On IBD's weekly 20 P/E scaled earnings chart, the stock's earnings line sits far above its price line, signaling substantial fundamental undervaluation despite geopolitical and shipping rate cyclicality."
+      },
+      {
+        "ticker": "ANF",
+        "tickers": [
+          "ANF"
+        ],
+        "company": "Abercrombie & Fitch Co.",
+        "pct": "",
+        "action": "Apparel retailer Abercrombie & Fitch demonstrated strong post-holiday relative strength, emerging as a key leader within the retail group alongside discount merchants Dollar Tree, Dollar General, and Ollie's Bargain Outlet. | Technical Structure: ANF continues to hold tightly above its 50-day and 10-week moving average lines. The stock is testing its May 2024 peak near $195 while clearing recent overhead resistance at $193.48. Its relative strength line remains in a steep uptrend. | Institutional Positioning: ANF is currently held on IBD's SwingTrader platform with an established profit cushion. | Earnings Line Synergy: After a flat fundamental period, ANF's multi-timeframe earnings line has turned sharply upward. Multi-period forward estimates (visualized via fan-out projections) confirm accelerating earnings momentum that aligns directly with technical price breakouts."
+      },
+      {
+        "ticker": "TMO",
+        "tickers": [
+          "TMO"
+        ],
+        "company": "Thermo Fisher Scientific Inc.",
+        "pct": "4%",
+        "action": "Life sciences and medical research instrument manufacturer Thermo Fisher Scientific presents a classic technical breakout setup at major multi-year resistance. | Technical Structure: TMO is testing major overhead resistance dating back to its 2021 post-COVID high. While the stock lagged during the initial artificial intelligence wave, its relative strength line has turned upward in recent weeks. | Sector Support: TMO benefits from accelerating capital expenditures across biotech and pharmaceutical research. Medical research and biotech groups (tracked via the XLV and IBB ETFs) continue to show broad-based structural accumulation. | Fundamental Profile: Although TMO's 3-year EPS growth rate remains moderate at 4%, price action is beginning to discount accelerating instrument demand following the post-COVID hangover, positioning the stock directly at a critical technical resistance wall."
+      }
+    ],
+    "strategy": [
+      {
+        "title": "",
+        "text": "To navigate technical inflection points near major moving average convergences, portfolio managers should implement a disciplined multi-step exposure model as U.S. markets transition into 2027."
+      }
+    ],
+    "sections": [
+      {
+        "number": 1,
+        "title": "Benchmark Technical Inflections and Holiday Market Dynamics",
+        "kind": "indexes",
+        "items": [
+          {
+            "title": "",
+            "text": "Intraday price action across U.S. indexes displayed a classic pattern of technical digestion. The NASDAQ Composite opened with sharp selling, dropping as much as 1.2% in early trading following news of military actions involving U.S. strikes in Cuba and statements from the White House regarding the CHIP bill. However, institutional buyers stepped in at key technical levels, driving a 93% intraday closing range (and a 69% true range measured from the prior session's close) to limit the NASDAQ's final loss to just 0.4%. While the NASDAQ remains above its 50-day moving average line, the 50-day moving average itself continues to slope downward, presenting overhead friction alongside the approaching 200-day moving average line."
+          },
+          {
+            "title": "The S&P 500 ETF proxy (VO)",
+            "text": "recorded a minor decline of less than 0.2%, closing at $679 and change. This price action marked a successful test of retaken technical support directly at its 200-day moving average line of $678 and change, where its 50-day line and early-December peak levels also converge. As noted by IBD senior market strategist Mike Webster, while growth investors track the NASDAQ Composite closely for speculative sentiment, the S&P 500 serves as the primary benchmark for institutional capital. Holding above this multi-line technical intersection prevents an immediate technical rejection at overhead resistance. Benchmark / ETF Proxy\tSession Performance\tPrimary Technical & Moving Average Structure\tMarket Breadth & Trend Assessment NASDAQ Composite\t-0.4%\tClosed at 93% session range after 1.2% drop; 50-day line retaken, 200-day line ahead\tIntraday recovery off lows; 50-day moving average still in downward slope."
+          },
+          {
+            "title": "S&P 500 ETF (VO)",
+            "text": "0.2%\tClosed at $679+; successfully tested 200-day line ($678+) and 50-day line confluence\tKey institutional benchmark holding retaken early-December resistance levels."
+          },
+          {
+            "title": "Dow Jones Industrial Average (DIA)",
+            "text": "0.1%\tDouble-bottom structure after undercutting Nov lows; testing DIA 514 resistance\tResilient recovery; 50-day and 200-day moving average lines connected overhead Russell 2000 Index\t-0.5%\tLagging large-cap benchmarks; consolidating near short-term moving averages\tSmall-cap participation remains muted relative to broader market proxies."
+          },
+          {
+            "title": "Equal-Weight S&P 500 (RSP)",
+            "text": "Constructive Hold\tHeld decisively above 50-day line following breakout from multi-week lows\tExpanding market breadth across non-technology sector components."
+          },
+          {
+            "title": "Equal-Weight NASDAQ 100 (QQQE)",
+            "text": "0.3%\tPositioned above short-term support lines in lockstep with tech benchmarks\tMuted tech breadth, tracking QQQ performance The Dow Jones Industrial Average dropped just 0.1% on the session. Unlike the NASDAQ and S&P 500—which held above their November lows during the prior market pullback—the Dow undercut its November lows before staging a strong double-bottom reversal. The DIA ETF now faces a technical hurdle at its 514 resistance level, where its 50-day and 200-day moving averages converge. Meanwhile, the Equal-Weighted S&P 500 ETF (RSP) demonstrated solid market breadth, holding above its 50-day line after breaking out above early-December resistance. Market analysts Brian Shannon and Amry Band highlight that tracking month-end, quarter-end, and year-end anchored technical levels provides critical visibility into institutional accumulation during transition periods."
+          },
+          {
+            "title": "NASDAQ Composite",
+            "text": "-0.4% benchmark etf proxy: NASDAQ Composite | session performance: -0.4% | primary technical moving average structure: Closed at 93% session range after 1.2% drop; 50-day line retaken, 200-day line ahead | market breadth trend assessment: Intraday recovery off lows; 50-day moving average still in downward slope."
+          },
+          {
+            "title": "Russell 2000 Index",
+            "text": "-0.5% benchmark etf proxy: Russell 2000 Index | session performance: -0.5% | primary technical moving average structure: Lagging large-cap benchmarks; consolidating near short-term moving averages | market breadth trend assessment: Small-cap participation remains muted relative to broader market proxies."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Sector Breadth and Defensive Group Dynamics",
+        "kind": "sectors",
+        "items": [
+          {
+            "title": "",
+            "text": "Sector analysis reveals that current market strength is extending beyond the concentrated \"Magnificent Seven\" mega-cap technology stocks into retail, medical research, and maritime transportation. However, headline risks created brief sector disruptions."
+          },
+          {
+            "title": "The Aerospace and Defense ETF (ITA)",
+            "text": "spiked initially in response to the geopolitical developments in Cuba but failed to hold its high, closing with muted gains. Conversely, the iShares Semiconductor ETF (SMH) demonstrated notable relative strength. Despite opening down between 3% and 4% in pre-market action following White House announcements on semiconductor legislation, SMH staged a powerful intraday reversal to finish as one of the top-performing equity ETFs of the day. Staples Resistance vs. Growth Rotation Mechanics [ Defensive Hiding Place ] [ Growth & Broad Market ]."
+          },
+          {
+            "title": "Staples (XLP / RSPS)",
+            "text": "RSP / Growth 250 | | Rejection at 50-Day Line Breakout & Accumulation (Money Exits Safe Havens) ---> (Capital Allocates to Growth) Monitoring defensive sectors provides valuable signals regarding institutional sentiment. Consumer Staples ETFs—including the SPDR Consumer Staples ETF (XLP) and the Equal-Weight Staples ETF (RSPS)—were among the top daily performers. Historically, institutions rotate into consumer staples as a defensive refuge when hesitant to commit capital to growth equities. Institutional strategy dictates that for a sustained risk-on growth rally to unfold, defensive staples should hit technical resistance at their 50-day moving averages and turn lower, encouraging capital re-allocation back into expanding market leaders."
+          },
+          {
+            "title": "[ Defensive Hiding Place ]",
+            "text": "[ Growth & Broad Market ]."
+          },
+          {
+            "title": "Rejection at 50-Day Line",
+            "text": "Breakout & Accumulation."
+          },
+          {
+            "title": "(Money Exits Safe Havens)",
+            "text": "---> | (Capital Allocates to Growth)."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Individual Equity Technical Setups and Fundamental Growth Drivers",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "",
+            "text": "Despite overall holiday volume contraction, several equities across shipping, retail, and life sciences research displayed actionable technical breakouts backed by strong fundamental earnings expansion."
+          },
+          {
+            "title": "Torm plc (TRMD)",
+            "text": "Torm plc, an international maritime shipping and transportation provider highlighted from IBD's Growth 250 list, advanced 3.6% during the session."
+          },
+          {
+            "title": "Technical Structure",
+            "text": "TRMD cleared an early entry within a developing base, forcefully penetrating its prior $38.27 resistance level."
+          },
+          {
+            "title": "Volume Confirmation",
+            "text": "Daily volume exceeded its 50-day moving average by 8%, an unusually high level of institutional accumulation for a holiday trading session."
+          },
+          {
+            "title": "Fundamental Growth",
+            "text": "EPS surged from $0.77 in the prior-year quarter to $1.94, with consensus estimates calling for $0.87 in the upcoming quarter and $4.74 for the full year. Revenue growth remains equally robust."
+          },
+          {
+            "title": "Valuation Dynamics",
+            "text": "TRMD trades at a trailing price-to-earnings ratio of 5. On IBD's weekly 20 P/E scaled earnings chart, the stock's earnings line sits far above its price line, signaling substantial fundamental undervaluation despite geopolitical and shipping rate cyclicality."
+          },
+          {
+            "title": "Abercrombie & Fitch Co. (ANF)",
+            "text": "Apparel retailer Abercrombie & Fitch demonstrated strong post-holiday relative strength, emerging as a key leader within the retail group alongside discount merchants Dollar Tree, Dollar General, and Ollie's Bargain Outlet."
+          },
+          {
+            "title": "Technical Structure",
+            "text": "ANF continues to hold tightly above its 50-day and 10-week moving average lines. The stock is testing its May 2024 peak near $195 while clearing recent overhead resistance at $193.48. Its relative strength line remains in a steep uptrend."
+          },
+          {
+            "title": "Institutional Positioning",
+            "text": "ANF is currently held on IBD's SwingTrader platform with an established profit cushion."
+          },
+          {
+            "title": "Earnings Line Synergy",
+            "text": "After a flat fundamental period, ANF's multi-timeframe earnings line has turned sharply upward. Multi-period forward estimates (visualized via fan-out projections) confirm accelerating earnings momentum that aligns directly with technical price breakouts."
+          },
+          {
+            "title": "Thermo Fisher Scientific Inc. (TMO)",
+            "text": "Life sciences and medical research instrument manufacturer Thermo Fisher Scientific presents a classic technical breakout setup at major multi-year resistance."
+          },
+          {
+            "title": "Technical Structure",
+            "text": "TMO is testing major overhead resistance dating back to its 2021 post-COVID high. While the stock lagged during the initial artificial intelligence wave, its relative strength line has turned upward in recent weeks."
+          },
+          {
+            "title": "Sector Support",
+            "text": "TMO benefits from accelerating capital expenditures across biotech and pharmaceutical research. Medical research and biotech groups (tracked via the XLV and IBB ETFs) continue to show broad-based structural accumulation."
+          },
+          {
+            "title": "Fundamental Profile",
+            "text": "Although TMO's 3-year EPS growth rate remains moderate at 4%, price action is beginning to discount accelerating instrument demand following the post-COVID hangover, positioning the stock directly at a critical technical resistance wall."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Institutional Risk Management and Portfolio Execution Strategy",
+        "kind": "strategy",
+        "items": [
+          {
+            "title": "",
+            "text": "To navigate technical inflection points near major moving average convergences, portfolio managers should implement a disciplined multi-step exposure model as U.S. markets transition into 2027."
+          }
+        ]
+      },
+      {
+        "number": 1,
+        "title": "Benchmark Inflection Level Validation",
+        "kind": "indexes",
+        "items": [
+          {
+            "title": "",
+            "text": "Continuously monitor the S&P 500 ETF (VO) around its retaken $678 200-day line and 50-day moving average confluence, alongside the NASDAQ Composite's 200-day moving average line. Maintain defensive cash reserves if benchmarks fail to hold early-December high levels on expanding volume."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Defensive Rotation Filtering",
+        "kind": "sectors",
+        "items": [
+          {
+            "title": "",
+            "text": "Track relative strength performance in consumer staples ETFs (XLP and RSPS). Require defensive groups to encounter resistance at their 50-day moving averages as confirmation that institutional liquidity is shifting toward growth leaders."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Holiday Volume Breakdown Guardrails",
+        "kind": "other",
+        "items": [
+          {
+            "title": "",
+            "text": "Demand above-average volume confirmation (such as Torm's 8% volume expansion) before trusting breakouts during low-liquidity holiday periods. Avoid chasing thin breakouts that lack institutional volume backing."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Multi-Timeframe Earnings Line Confluence",
+        "kind": "other",
+        "items": [
+          {
+            "title": "",
+            "text": "Cross-reference technical chart setups against IBD's 20 P/E scaled earnings lines and forward estimate fan-out trajectories. Prioritize entries in stocks like ANF and TRMD where accelerating fundamental earnings lines confirm technical price breakouts."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Incremental Position Sizing and Forward Research Alignment",
+        "kind": "other",
+        "items": [
+          {
+            "title": "",
+            "text": "Build watch lists focused on transportation, retail, and medical research leaders consolidating near key technical levels. Align position scaling with comprehensive multi-year trend analysis (such as David Hatman Chung's synthesis of 2026 data projecting into 2027), scaling exposure incrementally via pullback entries and early base triggers rather than initiating full position sizes at primary resistance walls."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-24T20:00:00+00:00",
     "header": "Thursday, December 24, 2026's Report",
     "headline": "The holiday-shortened Christmas Eve trading session on Thursday, December 24, delivered broad-based gains across major equity benchmarks, extending a robust seven-day rally for the S&P 500 and the broader stock market.",
