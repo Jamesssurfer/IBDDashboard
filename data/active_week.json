@@ -1,5 +1,258 @@
 [
   {
+    "timestamp": "2026-12-29T20:00:00+00:00",
+    "header": "Tuesday, December 29, 2026's Report",
+    "headline": "The holiday-shortened trading session on Tuesday, December 29, 2026, delivered modest declines across major U.S. equity benchmarks, led by persistent selling in semiconductor hardware and chip equipment equities.",
+    "summary": "The holiday-shortened trading session on Tuesday, December 29, 2026, delivered modest declines across major U.S. equity benchmarks, led by persistent selling in semiconductor hardware and chip equipment equities. Hosted by Alyssa Coram with expert technical commentary from Ken Shrieve on Investor's Business Daily's Stock Market Today, the session highlighted a quiet, low-volume environment as institutional market participants count down the final two trading sessions of 2026. While the NASDAQ Composite faced overhead resistance below key moving averages, technical support levels across the S&P 500 and equal-weighted proxies continue to hold, establishing a pivotal consolidation framework heading into the upcoming 2027 corporate earnings season.",
+    "indexes": [
+      {
+        "name": "Russell 2000 (IWM)",
+        "pct": "0.3%",
+        "action": "0.3%\tConstrained below 21-day moving average; well below 50-day & 200-day lines\tWeakest index proxy; lagging off lows due to high interest rates."
+      },
+      {
+        "name": "Equal-Weight S&P 500 (RSP)",
+        "pct": "",
+        "action": "Minor Decline\tPositioned securely above 50-day moving average\tDouble-bottom trendline tightening; solid underlying breadth."
+      },
+      {
+        "name": "The small-cap Russell 2000 ETF (IWM)",
+        "pct": "-0.3%",
+        "action": "fell 0.3%, remaining the weakest index proxy. IWM continues to hit resistance at its short-term 21-day moving average, positioned significantly below its major 50-day and 200-day lines. Conversely, the Equal-Weighted S&P 500 ETF (RSP) presents a constructive technical setup, tightening up in a double-bottom pattern directly above its 50-day moving average. Market breadth registered slightly worse than 3-to-2 negative on both the New York Stock Exchange and NASDAQ, representing orderly consolidation rather than systemic distribution."
+      },
+      {
+        "name": "NASDAQ Composite",
+        "pct": "-0.6%",
+        "action": "-0.6% equity benchmark proxy: NASDAQ Composite | session performance: -0.6% | key technical moving average structure: Holding above 50-day line; constrained below 200-day line at round 25,000 level | market breadth relative position: Led benchmark declines; weighed down by semiconductor hardware."
+      },
+      {
+        "name": "S&P 500 Index",
+        "pct": "-0.3%",
+        "action": "-0.3% equity benchmark proxy: S&P 500 Index | session performance: -0.3% | key technical moving average structure: Testing converged 50-day & 200-day support around 7,393–7,398 | market breadth relative position: Pausing below recent 7,427 marked highs; critical support juncture."
+      },
+      {
+        "name": "Dow Jones Industrial Average",
+        "pct": "-0.1%",
+        "action": "-0.1% equity benchmark proxy: Dow Jones Industrial Average | session performance: <-0.1% | key technical moving average structure: Holding recent gains near 50,000; 50-day & 200-day lines overhead | market breadth relative position: Outperformed major benchmarks; tight blue-chip consolidation."
+      }
+    ],
+    "macro": [
+      {
+        "title": "",
+        "text": "Macroeconomic headlines centered on elevated fixed-income yields and monetary policy expectations heading into the new year. The 10-year Treasury yield advanced to 5.06%, after touching 5.10% in pre-market trading. This high-yield environment acts as a primary headwind for small-cap equities, as debt-refinancing costs disproportionately burden Russell 2000 balance sheets. Market expectations anticipate a leaning hawkish stance from the Federal Reserve, with potential interest rate hike considerations slated for late January 2027. Investors are also monitoring the upcoming release of the Federal Open Market Committee (FOMC) meeting minutes at 2:00 PM Eastern. Looking ahead, market commentary from IBD Live highlights that January historical returns exhibit dual characteristics—alternating between powerful momentum rallies and heightened volatility. The Q4 corporate earnings cycle kicks off in mid-January with major financial institutions, followed by technology leaders in the second half of the month, providing the essential fundamental catalysts required to resolve current index consolidations."
+      }
+    ],
+    "sectors": [
+      {
+        "name": "",
+        "tickers": [],
+        "pct": "",
+        "action": "Industry sector analysis underscores a stark performance split between semiconductor hardware manufacturers and security software providers. Semiconductor Downtrends and Institutional Profit-Taking."
+      },
+      {
+        "name": "The iShares Semiconductor ETF (SMH)",
+        "tickers": [
+          "SMH"
+        ],
+        "pct": "-1.7%",
+        "action": "tumbled 1.7%, marking semiconductors and chip equipment as the hardest-hit industry group of the session. Heavyweight equipment makers such as Lam Research and KLA Corporation suffered sharp pullbacks within the NASDAQ 100, while chip designers and memory/DRAM stocks experienced widespread selling. As noted during Investor's Business Daily's technical coverage, institutional fund managers have actively liquidated former 2025 market leaders, causing many high-flying hardware names to fall 40% to 60% off their peak highs on high volume. Both SMH and memory benchmark proxies remain trapped in downward-sloping technical trends below short-term moving averages. Because of the massive market capitalization of semiconductor heavyweights, the NASDAQ Composite is unlikely to achieve a sustained breakout without a surge of heavy-volume buying or blowout earnings in January to repair chip charts. Cybersecurity Group Acceleration and Energy Rotations In contrast, cybersecurity equities continue to operate as premier growth leaders during the expansion of artificial intelligence infrastructure. ETFs such as First Trust Nasdaq Cybersecurity (CIBR) and Amplify Cybersecurity (BUG) demonstrate rising moving averages and strong relative strength. Driven by high-profile cyber breaches across corporate networks, financial institutions, and public platforms, institutional capital expenditure into cybersecurity is expanding. However, with ETFs like BUG becoming short-term extended above their 50-day lines, active investors are advised to avoid chasing performance and instead await low-risk pullbacks to 21-day or 50-day support lines. Elsewhere, crude oil tanker shipping and energy equities attracted notable institutional buying during the session. Sector ETF / Group\tSession Performance\tPrimary Technical Structure\tKey Sector & Fundamental Drivers."
+      },
+      {
+        "name": "Semiconductors (SMH)",
+        "tickers": [
+          "SMH"
+        ],
+        "pct": "1.7%",
+        "action": "1.7%\tDowntrend below short-term moving averages; heavy overhead\tEquipment & DRAM selling; requires heavy-volume repair."
+      },
+      {
+        "name": "Cybersecurity (CIBR / BUG)",
+        "tickers": [
+          "CIBR",
+          "BUG"
+        ],
+        "pct": "",
+        "action": "Outperforming\tRising moving averages acting as technical support\tEnterprise AI security threats & corporate budget expansion."
+      },
+      {
+        "name": "Oil & Gas Shipping (INSW)",
+        "tickers": [
+          "INSW"
+        ],
+        "pct": "+6.0%",
+        "action": "+6.0%+ Surge\tClearing base entry near 52-week all-time highs\tCyclical freight demand & triple-digit earnings growth."
+      }
+    ],
+    "stocks": [
+      {
+        "ticker": "XMTR",
+        "tickers": [
+          "XMTR"
+        ],
+        "company": "Zometry Inc.",
+        "pct": "",
+        "action": "Zometry operates as an AI-enabled contract manufacturing platform connecting corporate clients with machine shop networks for custom 3D printing and precision metal components. | Technical Structure: The stock is forming a tight handle on a base structure near the $120 price level, with trading volume drying up constructively while holding support at its 10-day moving average. | Fundamental & RS Metrics: Zometry demonstrates accelerating quarterly revenue and earnings growth line metrics, supported by a highly bullish Relative Strength (RS) line. On monthly long-term charts, the stock shows psychological interest near the $100 round-number level."
+      },
+      {
+        "ticker": "VRSN",
+        "tickers": [
+          "VRSN"
+        ],
+        "company": "Verisign Inc.",
+        "pct": "+1.7%",
+        "action": "Verisign represents a large-cap security software provider exhibiting steady technical accumulation within the outperforming cybersecurity group. | Technical Breakdown: The stock advanced 1.7% during the session, completing an ascending base breakout into an actionable buy zone accompanied by an RS line Blue Dot. | Rating & Accumulation Profile: Verisign carries a 97 Composite Rating and a solid Accumulation/Distribution rating, trending steadily above its 10-week moving average."
+      },
+      {
+        "ticker": "INSW",
+        "tickers": [
+          "INSW"
+        ],
+        "company": "International Seaways Inc.",
+        "pct": "6%",
+        "action": "International Seaways is an energy transportation carrier operating crude oil and refined petroleum tankers. | Chart Action & Entry: INSW surged over 6% on the day, breaking out above marked base resistance near its 52-week all-time high on its third consecutive weekly gain with an RS Blue Dot. | Turnaround Fundamentals: The company has delivered a dramatic fundamental turnaround, posting triple-digit quarterly earnings growth after prior cyclical downturns, with its stock price directly tracking a rising earnings line. Contextual Benchmark Reference: Palo Alto Networks (PANW) Palo Alto Networks provides a historical benchmark for CAN SLIM execution. Following the S&P 500 follow-through day on April 8, Palo Alto launched a textbook base breakout in May, trending higher without breaching key support and recently completing a secondary base breakout."
+      }
+    ],
+    "strategy": [
+      {
+        "title": "",
+        "text": "To maintain capital protection while preparing for upcoming market catalysts, portfolio managers should apply the following tactical guidelines: 1. Monitor Benchmark Convergence Zones and Volume Signatures Track index behavior at key technical junctions, specifically the S&P 500's test of its converged 50-day and 200-day moving averages near 7,393 and the NASDAQ Composite's 200-day line resistance at 25,000. Ensure that light holiday volume is taken into account before committing capital to initial breakouts. 2. Enforce Strict Non-Chasing Rules on Extended Group Leaders Avoid buying growth stocks or sector ETFs (such as cybersecurity funds CIBR and BUG) when they become short-term extended from their 50-day moving averages. Establish watch lists to enter positions exclusively on orderly pullbacks to 21-day or 50-day support lines. 3. Avoid Re-entering Liquidated Legacy Leaders Resist the temptation to purchase severely damaged former market leaders that have declined 40% to 60% off their highs on heavy institutional selling. Recognize that institutional fund managers often rotate out of older leaders, leaving them stagnant at lower levels for extended periods. 4. Evaluate Monthly Context Without Trading Off Long-Term Charts Utilize monthly long-term charts solely to identify psychological round-number support and resistance levels (such as Zometry's $100 mark). Always execute entry buy points and stop-loss risk parameters using daily and weekly chart setups. 5. Prepare Portfolio Exposure for Q4 Earnings Season Volatility Maintain controlled position sizing ahead of mid-January financial and technology earnings reports. Require new position entries to showcase strong fundamental earnings acceleration and tight pre-earnings consolidation before increasing net portfolio exposure."
+      }
+    ],
+    "sections": [
+      {
+        "number": 1,
+        "title": "Benchmark Moving Average Inflections and Market Breadth Mechanics",
+        "kind": "indexes",
+        "items": [
+          {
+            "title": "",
+            "text": "Equity benchmarks exhibited narrow trading ranges during the session, holding roughly at or slightly above their prior-session intraday lows despite moderate broad-market selling. The NASDAQ Composite led benchmark declines, falling 0.6% on the day. From a structural perspective, the NASDAQ continues to buy time directly underneath its 200-day moving average while maintaining support above its 50-day moving average. Technical analysts note that the NASDAQ is hovering near the psychologically important 25,000 round-number level—a key inflection zone throughout 2026—making a year-end power breakout above the 200-day line unlikely prior to January. The S&P 500 slipped 0.3% to close between 7,393 and 7,398, testing a crucial convergence zone where its 50-day and 200-day moving averages have merged just below the recent marked highs near 7,427. Although the index closed fractionally below its 200-day moving average, analysts treat the price action as an ongoing technical support test. Meanwhile, the Dow Jones Industrial Average showed resilient relative strength, dropping less than 0.1% while holding firmly onto recent gains above the 50,000 mark as it builds structure below its 50-day and 200-day lines. Equity Benchmark / Proxy\tSession Performance\tKey Technical & Moving Average Structure\tMarket Breadth & Relative Position NASDAQ Composite\t-0.6%\tHolding above 50-day line; constrained below 200-day line at round 25,000 level\tLed benchmark declines; weighed down by semiconductor hardware S&P 500 Index\t-0.3%\tTesting converged 50-day & 200-day support around 7,393–7,398\tPausing below recent 7,427 marked highs; critical support juncture Dow Jones Industrial Average\t<-0.1%\tHolding recent gains near 50,000; 50-day & 200-day lines overhead\tOutperformed major benchmarks; tight blue-chip consolidation."
+          },
+          {
+            "title": "Russell 2000 (IWM)",
+            "text": "0.3%\tConstrained below 21-day moving average; well below 50-day & 200-day lines\tWeakest index proxy; lagging off lows due to high interest rates."
+          },
+          {
+            "title": "Equal-Weight S&P 500 (RSP)",
+            "text": "Minor Decline\tPositioned securely above 50-day moving average\tDouble-bottom trendline tightening; solid underlying breadth."
+          },
+          {
+            "title": "The small-cap Russell 2000 ETF (IWM)",
+            "text": "fell 0.3%, remaining the weakest index proxy. IWM continues to hit resistance at its short-term 21-day moving average, positioned significantly below its major 50-day and 200-day lines. Conversely, the Equal-Weighted S&P 500 ETF (RSP) presents a constructive technical setup, tightening up in a double-bottom pattern directly above its 50-day moving average. Market breadth registered slightly worse than 3-to-2 negative on both the New York Stock Exchange and NASDAQ, representing orderly consolidation rather than systemic distribution."
+          },
+          {
+            "title": "NASDAQ Composite",
+            "text": "-0.6% equity benchmark proxy: NASDAQ Composite | session performance: -0.6% | key technical moving average structure: Holding above 50-day line; constrained below 200-day line at round 25,000 level | market breadth relative position: Led benchmark declines; weighed down by semiconductor hardware."
+          },
+          {
+            "title": "S&P 500 Index",
+            "text": "-0.3% equity benchmark proxy: S&P 500 Index | session performance: -0.3% | key technical moving average structure: Testing converged 50-day & 200-day support around 7,393–7,398 | market breadth relative position: Pausing below recent 7,427 marked highs; critical support juncture."
+          },
+          {
+            "title": "Dow Jones Industrial Average",
+            "text": "-0.1% equity benchmark proxy: Dow Jones Industrial Average | session performance: <-0.1% | key technical moving average structure: Holding recent gains near 50,000; 50-day & 200-day lines overhead | market breadth relative position: Outperformed major benchmarks; tight blue-chip consolidation."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Sector Divergence: Semiconductor Overhead vs. Cybersecurity Acceleration",
+        "kind": "sectors",
+        "items": [
+          {
+            "title": "",
+            "text": "Industry sector analysis underscores a stark performance split between semiconductor hardware manufacturers and security software providers. Semiconductor Downtrends and Institutional Profit-Taking."
+          },
+          {
+            "title": "The iShares Semiconductor ETF (SMH)",
+            "text": "tumbled 1.7%, marking semiconductors and chip equipment as the hardest-hit industry group of the session. Heavyweight equipment makers such as Lam Research and KLA Corporation suffered sharp pullbacks within the NASDAQ 100, while chip designers and memory/DRAM stocks experienced widespread selling. As noted during Investor's Business Daily's technical coverage, institutional fund managers have actively liquidated former 2025 market leaders, causing many high-flying hardware names to fall 40% to 60% off their peak highs on high volume. Both SMH and memory benchmark proxies remain trapped in downward-sloping technical trends below short-term moving averages. Because of the massive market capitalization of semiconductor heavyweights, the NASDAQ Composite is unlikely to achieve a sustained breakout without a surge of heavy-volume buying or blowout earnings in January to repair chip charts. Cybersecurity Group Acceleration and Energy Rotations In contrast, cybersecurity equities continue to operate as premier growth leaders during the expansion of artificial intelligence infrastructure. ETFs such as First Trust Nasdaq Cybersecurity (CIBR) and Amplify Cybersecurity (BUG) demonstrate rising moving averages and strong relative strength. Driven by high-profile cyber breaches across corporate networks, financial institutions, and public platforms, institutional capital expenditure into cybersecurity is expanding. However, with ETFs like BUG becoming short-term extended above their 50-day lines, active investors are advised to avoid chasing performance and instead await low-risk pullbacks to 21-day or 50-day support lines. Elsewhere, crude oil tanker shipping and energy equities attracted notable institutional buying during the session. Sector ETF / Group\tSession Performance\tPrimary Technical Structure\tKey Sector & Fundamental Drivers."
+          },
+          {
+            "title": "Semiconductors (SMH)",
+            "text": "1.7%\tDowntrend below short-term moving averages; heavy overhead\tEquipment & DRAM selling; requires heavy-volume repair."
+          },
+          {
+            "title": "Cybersecurity (CIBR / BUG)",
+            "text": "Outperforming\tRising moving averages acting as technical support\tEnterprise AI security threats & corporate budget expansion."
+          },
+          {
+            "title": "Oil & Gas Shipping (INSW)",
+            "text": "+6.0%+ Surge\tClearing base entry near 52-week all-time highs\tCyclical freight demand & triple-digit earnings growth."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Macroeconomic Rate Pressures, Treasury Yield Dynamics, and Corporate Earnings Catalysts",
+        "kind": "macro",
+        "items": [
+          {
+            "title": "",
+            "text": "Macroeconomic headlines centered on elevated fixed-income yields and monetary policy expectations heading into the new year. The 10-year Treasury yield advanced to 5.06%, after touching 5.10% in pre-market trading. This high-yield environment acts as a primary headwind for small-cap equities, as debt-refinancing costs disproportionately burden Russell 2000 balance sheets. Market expectations anticipate a leaning hawkish stance from the Federal Reserve, with potential interest rate hike considerations slated for late January 2027. Investors are also monitoring the upcoming release of the Federal Open Market Committee (FOMC) meeting minutes at 2:00 PM Eastern. Looking ahead, market commentary from IBD Live highlights that January historical returns exhibit dual characteristics—alternating between powerful momentum rallies and heightened volatility. The Q4 corporate earnings cycle kicks off in mid-January with major financial institutions, followed by technology leaders in the second half of the month, providing the essential fundamental catalysts required to resolve current index consolidations."
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Individual Equity Technical Setups and Fundamental Growth Drivers",
+        "kind": "stocks",
+        "items": [
+          {
+            "title": "",
+            "text": "Despite overall market quietness, selective chart setups in custom manufacturing, security software, and energy transportation are displaying actionable characteristics."
+          },
+          {
+            "title": "Zometry Inc. (XMTR)",
+            "text": "Zometry operates as an AI-enabled contract manufacturing platform connecting corporate clients with machine shop networks for custom 3D printing and precision metal components."
+          },
+          {
+            "title": "Technical Structure",
+            "text": "The stock is forming a tight handle on a base structure near the $120 price level, with trading volume drying up constructively while holding support at its 10-day moving average."
+          },
+          {
+            "title": "Fundamental & RS Metrics",
+            "text": "Zometry demonstrates accelerating quarterly revenue and earnings growth line metrics, supported by a highly bullish Relative Strength (RS) line. On monthly long-term charts, the stock shows psychological interest near the $100 round-number level."
+          },
+          {
+            "title": "Verisign Inc. (VRSN)",
+            "text": "Verisign represents a large-cap security software provider exhibiting steady technical accumulation within the outperforming cybersecurity group."
+          },
+          {
+            "title": "Technical Breakdown",
+            "text": "The stock advanced 1.7% during the session, completing an ascending base breakout into an actionable buy zone accompanied by an RS line Blue Dot."
+          },
+          {
+            "title": "Rating & Accumulation Profile",
+            "text": "Verisign carries a 97 Composite Rating and a solid Accumulation/Distribution rating, trending steadily above its 10-week moving average."
+          },
+          {
+            "title": "International Seaways Inc. (INSW)",
+            "text": "International Seaways is an energy transportation carrier operating crude oil and refined petroleum tankers."
+          },
+          {
+            "title": "Chart Action & Entry",
+            "text": "INSW surged over 6% on the day, breaking out above marked base resistance near its 52-week all-time high on its third consecutive weekly gain with an RS Blue Dot."
+          },
+          {
+            "title": "Turnaround Fundamentals",
+            "text": "The company has delivered a dramatic fundamental turnaround, posting triple-digit quarterly earnings growth after prior cyclical downturns, with its stock price directly tracking a rising earnings line. Contextual Benchmark Reference: Palo Alto Networks (PANW) Palo Alto Networks provides a historical benchmark for CAN SLIM execution. Following the S&P 500 follow-through day on April 8, Palo Alto launched a textbook base breakout in May, trending higher without breaching key support and recently completing a secondary base breakout."
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Institutional Risk Protocols and Capital Allocation Strategy",
+        "kind": "strategy",
+        "items": [
+          {
+            "title": "",
+            "text": "To maintain capital protection while preparing for upcoming market catalysts, portfolio managers should apply the following tactical guidelines: 1. Monitor Benchmark Convergence Zones and Volume Signatures Track index behavior at key technical junctions, specifically the S&P 500's test of its converged 50-day and 200-day moving averages near 7,393 and the NASDAQ Composite's 200-day line resistance at 25,000. Ensure that light holiday volume is taken into account before committing capital to initial breakouts. 2. Enforce Strict Non-Chasing Rules on Extended Group Leaders Avoid buying growth stocks or sector ETFs (such as cybersecurity funds CIBR and BUG) when they become short-term extended from their 50-day moving averages. Establish watch lists to enter positions exclusively on orderly pullbacks to 21-day or 50-day support lines. 3. Avoid Re-entering Liquidated Legacy Leaders Resist the temptation to purchase severely damaged former market leaders that have declined 40% to 60% off their highs on heavy institutional selling. Recognize that institutional fund managers often rotate out of older leaders, leaving them stagnant at lower levels for extended periods. 4. Evaluate Monthly Context Without Trading Off Long-Term Charts Utilize monthly long-term charts solely to identify psychological round-number support and resistance levels (such as Zometry's $100 mark). Always execute entry buy points and stop-loss risk parameters using daily and weekly chart setups. 5. Prepare Portfolio Exposure for Q4 Earnings Season Volatility Maintain controlled position sizing ahead of mid-January financial and technology earnings reports. Require new position entries to showcase strong fundamental earnings acceleration and tight pre-earnings consolidation before increasing net portfolio exposure."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-28T20:00:00+00:00",
     "header": "Monday, December 28, 2026's Report",
     "headline": "The holiday-shortened trading session on Monday, December 28, marked the official launch of the Santa Claus rally week.",
